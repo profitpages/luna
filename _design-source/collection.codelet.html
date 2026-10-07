@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+ <head><script src="/codelet/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..Ep5fseckvcwQ8jy9.eiXAYj0lUo3cAFumedTzZcpXua-iN6qm1_duqnoDGoD2J2V3s5VjHIke-u_tsMBMNei3jweAZ01Az9wRk_Tc1mXxiY9ks4S_Wk9sG5CIQ_Y0RoVTHeCpsFquJdcWe345BpFTU5xNR7TI2wHnqZxjhurKQHWjitYaurnw1IijWx0F8HTgQyBzRJLDX9mAgrR0LVaLnAHz8fKMM367_AkO0ANQT3dPSqox8Ds3TaDsZpTVdrHYWPP5fNs-wmnzyAcyiHokH0iajEVfnCXMr-dGHGyh_fR8lF5XFR1H2ka1zzDaDGW7OoGE-N0mxSWShbD6UQYFhwItsGMp_LFsXLF6aA8SxKQ_daTUd37B3GS2lOy-rTXkJJusUc-BRYV_HmbCmW3GCNOi74J-BB8c3mo1TvSarsuyPUh6kbVW5RJ0UFIB4zMIhAwD3a2Jx6bCjaaH9LxJ9sTDF2OiVlnyGeybFEKqIFf3ZflfQA.K1vVWQTcwKVIChgFpp50lw/telemetry_sdk.js?pin_id=498403c8c0ffa4700d066e79a7636092"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUNA FLEX — Leggings Collection</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root{--plum:#30152b;--plum2:#57264e;--sage:#aab9a5;--cloud:#f5f3ef;--ink:#25242a;--line:#dedad6;--cream:#fcfbf8}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--cloud)}
+    .display{font-family:Fraunces,serif}.shell{width:100%;overflow:hidden}.page-width{width:min(1400px,calc(100% - 48px));margin:auto}
+    button,a,select,input{font:inherit}button{cursor:pointer}.focus:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b56a9d;outline-offset:3px}
+    .announce{background:var(--plum);color:#fff}.notice-inner{min-height:37px;display:flex;align-items:center;justify-content:center;position:relative;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+    .notice-close{position:absolute;right:0;border:0;background:transparent;color:#fff;padding:7px}
+    .site-header{position:sticky;top:0;z-index:30;background:#fcfbf8eF;backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+    .head-inner{height:78px;display:flex;align-items:center;gap:26px}.logo{font-weight:700;letter-spacing:.16em;color:var(--plum);font-size:19px;text-decoration:none;white-space:nowrap}.nav{display:flex;gap:22px;margin-left:32px}.nav a,.foot-links a{color:inherit;text-decoration:none;font-size:13px}.nav a:hover,.foot-links a:hover{color:#8a416d}
+    .header-actions{margin-left:auto;display:flex;align-items:center;gap:8px}.icon-btn{border:0;background:transparent;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;position:relative}.icon-btn:hover{background:#ede8e7}.bubble{position:absolute;top:0;right:0;background:var(--plum);color:white;border-radius:20px;font-size:10px;min-width:17px;padding:2px}
+    .mobile-nav{display:none}.crumbs{padding:20px 0;color:#757078;font-size:12px}.crumbs span{margin:0 8px;color:#aaa}
+    .hero{background:linear-gradient(115deg,#e9e2df 0%,#f9f5ef 54%,#d1dacb 100%);border-radius:28px;min-height:430px;display:grid;grid-template-columns:1fr 1.05fr;position:relative;overflow:hidden;isolation:isolate}
+    .hero-copy{padding:64px 7vw;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.eyebrow{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#7d5271;font-weight:700}.hero h1{font-size:clamp(42px,5.2vw,77px);line-height:.96;margin:15px 0 20px;color:var(--plum);max-width:560px}.hero p{max-width:450px;color:#59555b;line-height:1.65;margin:0 0 27px}
+    .pill-link,.plum-btn{display:inline-flex;align-items:center;gap:8px;background:var(--plum);color:white;text-decoration:none;border:0;border-radius:999px;padding:13px 19px;font-size:13px;font-weight:700;box-shadow:0 10px 22px #3b1b3440;transition:.2s}.pill-link:hover,.plum-btn:hover{transform:translateY(-2px);background:#57264e}
+    .hero-media{position:relative;min-height:360px}.hero-orb{width:72%;height:84%;position:absolute;right:9%;top:10%;background:#c499b4;border-radius:48% 52% 45% 55%;transform:rotate(-8deg);box-shadow:inset 15px 12px 25px #fff5}.hero-image{position:absolute;width:62%;height:88%;right:15%;top:6%;object-fit:cover;border-radius:140px 140px 25px 25px;box-shadow:22px 24px 0 #30152b18,0 20px 36px #332a2b30}.float-tag{position:absolute;bottom:15%;left:6%;padding:13px 16px;background:#fcfbf8e9;border-radius:14px;box-shadow:0 12px 26px #352d3030;font-size:12px;font-weight:700;transform:rotate(-4deg)}
+    .collection-controls{padding:42px 0 18px}.tabs{display:flex;gap:10px;overflow:auto;padding-bottom:11px;border-bottom:1px solid var(--line)}.tab{white-space:nowrap;padding:10px 15px;border:1px solid transparent;border-radius:999px;background:transparent;font-size:13px}.tab.active,.tab:hover{background:#e8dce4;color:var(--plum);border-color:#d5b9ca}
+    .utility{display:flex;align-items:center;justify-content:space-between;padding:20px 0;gap:18px}.utility-copy{font-size:13px;color:#625e63}.utility-copy strong{color:var(--plum)}.utility-actions{display:flex;gap:10px}.select,.filter-open{border:1px solid var(--line);background:#fff;padding:10px 12px;border-radius:10px;font-size:13px}.filter-open{display:flex;gap:7px;align-items:center;font-weight:700}
+    .catalog-layout{display:grid;grid-template-columns:240px 1fr;gap:26px}.filter-panel{background:#f9f7f4;border:1px solid var(--line);border-radius:18px;height:max-content;padding:20px;position:sticky;top:100px}.filter-top{display:flex;justify-content:space-between;align-items:center}.filter-top h2{font-size:15px;margin:0}.clear{background:transparent;border:0;color:#875074;text-decoration:underline;font-size:12px}.filter-group{border-top:1px solid var(--line);padding:16px 0}.filter-group h3{font-size:13px;margin:0 0 11px}.checks{display:grid;gap:9px}.check{font-size:13px;display:flex;align-items:center;gap:8px}.check input{accent-color:var(--plum)}.range-row{display:flex;gap:8px}.range-row input{width:100%;border:1px solid var(--line);border-radius:8px;padding:9px;background:#fff;font-size:12px}
+    .products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.product{min-width:0}.product-photo{position:relative;aspect-ratio:4/5;background:#e6e1de;border-radius:17px;overflow:hidden;box-shadow:0 8px 18px #351f2a12;transition:transform .25s,box-shadow .25s}.product:hover .product-photo{transform:translateY(-5px);box-shadow:0 17px 30px #351f2a27}.product-photo img{width:100%;height:100%;object-fit:cover}.badge{position:absolute;top:10px;left:10px;border-radius:999px;background:#f8f4eb;padding:6px 9px;font-size:10px;font-weight:700;color:var(--plum)}.heart{position:absolute;right:9px;top:9px;background:#fffc;border:0;border-radius:50%;width:33px;height:33px;display:grid;place-items:center}.heart.active{color:#b3376c;background:#fff}.quick{position:absolute;bottom:10px;left:10px;right:10px;opacity:0;transform:translateY(7px);background:#fff;border:0;border-radius:10px;padding:10px;font-size:12px;font-weight:700;transition:.2s}.product:hover .quick{opacity:1;transform:none}.product-info{padding:11px 2px 18px}.product-title{font-weight:700;font-size:13px;margin:0 0 6px}.meta{font-size:12px;color:#68636b;display:flex;justify-content:space-between;gap:4px}.rating{color:#956d23}.swatches{display:flex;gap:5px;margin-top:9px}.swatch{width:15px;height:15px;border-radius:50%;border:1px solid #ffffff;box-shadow:0 0 0 1px #bbb}.swatch.selected{outline:2px solid var(--plum);outline-offset:2px}.product-add{width:100%;margin-top:11px;border:1px solid var(--plum);color:var(--plum);background:#fff;border-radius:9px;padding:9px;font-size:12px;font-weight:700}.product-add:hover{background:var(--plum);color:white}
+    .feature-banner{grid-column:1/-1;min-height:300px;background:linear-gradient(110deg,#30152b,#5d3156 62%,#94a58c);border-radius:24px;overflow:hidden;color:white;display:grid;grid-template-columns:1.15fr .85fr;margin:7px 0 14px}.feature-copy{padding:45px}.feature-copy h2{font-size:clamp(30px,4vw,53px);line-height:1;margin:10px 0}.feature-copy p{max-width:420px;color:#f3eaf0;line-height:1.55}.feature-media{position:relative}.feature-media img{position:absolute;width:54%;height:94%;object-fit:cover;border-radius:100px 100px 10px 10px;bottom:-12px;right:21%;box-shadow:20px 15px 0 #d8d0cc38;transform:rotate(5deg)}
+    .load-wrap{text-align:center;padding:24px 0 5px}.outline-btn{border:1px solid var(--plum);color:var(--plum);background:transparent;border-radius:999px;padding:12px 20px;font-size:13px;font-weight:700}.outline-btn:hover{background:var(--plum);color:#fff}
+    .section{padding:75px 0}.section-title{font-size:clamp(29px,3vw,43px);margin:0 0 25px;color:var(--plum)}.fit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.fit-card{border-radius:18px;padding:24px;background:#fff;border:1px solid var(--line);box-shadow:0 12px 25px #372a3010}.fit-card h3{font-size:22px;margin:0 0 10px}.fit-card dl{display:grid;grid-template-columns:auto 1fr;gap:8px;margin:18px 0;font-size:13px}.fit-card dt{color:#777}.fit-card dd{margin:0;font-weight:700}.text-link{color:var(--plum);font-size:13px;font-weight:700;border:0;background:transparent;padding:0;text-decoration:underline}
+    .recommended{background:#e7ebe2}.reco-head{display:flex;justify-content:space-between;align-items:center}.carousel-controls{display:flex;gap:8px}.carousel-controls button{width:37px;height:37px;border:1px solid #aaa;background:#fff;border-radius:50%}.carousel{display:flex;gap:18px;overflow:hidden;scroll-behavior:smooth}.reco-card{flex:0 0 calc(33.333% - 12px);background:#fff;border-radius:16px;overflow:hidden}.reco-card img{width:100%;height:255px;object-fit:cover}.reco-card div{padding:13px}.reco-card h3{font-size:14px;margin:0 0 5px}
+    .signup{background:var(--plum);color:white;border-radius:25px;padding:45px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.signup h2{font-size:clamp(31px,4vw,49px);line-height:1;margin:0}.signup p{color:#e6d7e0}.signup form{display:flex;gap:9px}.signup input{flex:1;min-width:0;border:0;border-radius:9px;padding:13px}.signup button{border:0;background:var(--sage);color:#243025;padding:13px 16px;border-radius:9px;font-weight:700}.form-message{font-size:12px;min-height:18px;margin:9px 0 0;color:#fff}
+    footer{background:#211e22;color:#eae5e8;margin-top:75px;padding:52px 0 22px}.footer-grid{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:30px}.footer-brand p{max-width:270px;color:#b9afb6;font-size:13px;line-height:1.6}.footer-grid h3{font-size:12px;text-transform:uppercase;letter-spacing:.12em}.foot-links{display:grid;gap:10px}.foot-links a{color:#cfc5cb}.foot-bottom{margin-top:45px;padding-top:20px;border-top:1px solid #4a4248;display:flex;justify-content:space-between;color:#aaa;font-size:12px}.payments{letter-spacing:.16em}
+    .drawer-backdrop,.modal-backdrop{position:fixed;inset:0;background:#21192277;z-index:60;display:none}.drawer{position:fixed;z-index:61;right:0;top:0;width:min(390px,92vw);height:calc(100 * min(var(--vh, 1vh), 1vh));background:#fcfbf8;padding:24px;overflow:auto;transform:translateX(100%);transition:.3s}.drawer.open{transform:none}.drawer-backdrop.show,.modal-backdrop.show{display:block}.drawer-head{display:flex;justify-content:space-between;align-items:center}.drawer .filter-panel{position:static;border:0;padding:18px 0;background:transparent}.apply{width:100%;margin-top:8px}
+    .modal{position:fixed;z-index:61;left:50%;top:50%;width:min(800px,94vw);background:#fcfbf8;border-radius:20px;transform:translate(-50%,-45%);opacity:0;pointer-events:none;transition:.25s;overflow:hidden}.modal.open{transform:translate(-50%,-50%);opacity:1;pointer-events:auto}.modal-grid{display:grid;grid-template-columns:1fr 1fr}.modal-img{width:100%;height:490px;object-fit:cover}.modal-info{padding:32px;position:relative}.modal-info h2{font-size:30px;line-height:1.05;margin:17px 0 9px;color:var(--plum)}.close-modal{position:absolute;right:15px;top:15px;border:0;background:#eee;border-radius:50%;width:35px;height:35px}.size-row{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0}.size-btn{border:1px solid #bbb;background:white;width:38px;height:36px;border-radius:8px;font-size:12px}.size-btn.selected{background:var(--plum);color:#fff}.qty{display:flex;border:1px solid var(--line);border-radius:8px;width:max-content;align-items:center}.qty button{border:0;background:#f2efec;width:35px;height:35px}.qty span{display:inline-block;width:34px;text-align:center;font-size:13px}.modal-error{color:#a51d49;font-size:12px;min-height:17px;margin:8px 0}.toast{position:fixed;z-index:80;bottom:22px;left:50%;transform:translate(-50%,120px);background:#30242c;color:#fff;padding:12px 18px;border-radius:999px;font-size:13px;box-shadow:0 10px 25px #0004;transition:.3s}.toast.show{transform:translate(-50%,0)}
+    @media(max-width:1050px){.products{grid-template-columns:repeat(3,1fr)}.catalog-layout{grid-template-columns:1fr}.filter-panel{display:none}.hero-copy{padding:48px}.hero h1{font-size:54px}}
+    @media(max-width:720px){.page-width{width:min(100% - 28px,1400px)}.nav,.desktop-action{display:none}.mobile-nav{display:grid}.head-inner{height:64px;gap:9px}.hero{grid-template-columns:1fr;border-radius:19px}.hero-copy{padding:42px 26px 30px}.hero h1{font-size:45px}.hero-media{min-height:280px}.hero-image{height:96%;width:55%;right:20%}.products{grid-template-columns:repeat(2,1fr);gap:11px}.quick{display:none}.feature-banner{grid-template-columns:1fr}.feature-media{height:260px}.feature-copy{padding:30px}.utility{align-items:flex-start}.utility-actions{flex-direction:column}.fit-grid,.signup,.footer-grid{grid-template-columns:1fr}.reco-card{flex-basis:82%}.signup{padding:30px}.signup form{flex-direction:column}.modal-grid{grid-template-columns:1fr}.modal-img{height:300px}.modal-info{padding:25px}.foot-bottom{flex-direction:column;gap:10px}.section{padding:52px 0}.product-info{padding-bottom:10px}.product-title{min-height:32px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+  </style>
+  <script src="https://cdn.tailwindcss.com/3.4.17" type="text/javascript"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js" type="text/javascript"></script>
+  <script src="/codelet/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..Ep5fseckvcwQ8jy9.eiXAYj0lUo3cAFumedTzZcpXua-iN6qm1_duqnoDGoD2J2V3s5VjHIke-u_tsMBMNei3jweAZ01Az9wRk_Tc1mXxiY9ks4S_Wk9sG5CIQ_Y0RoVTHeCpsFquJdcWe345BpFTU5xNR7TI2wHnqZxjhurKQHWjitYaurnw1IijWx0F8HTgQyBzRJLDX9mAgrR0LVaLnAHz8fKMM367_AkO0ANQT3dPSqox8Ds3TaDsZpTVdrHYWPP5fNs-wmnzyAcyiHokH0iajEVfnCXMr-dGHGyh_fR8lF5XFR1H2ka1zzDaDGW7OoGE-N0mxSWShbD6UQYFhwItsGMp_LFsXLF6aA8SxKQ_daTUd37B3GS2lOy-rTXkJJusUc-BRYV_HmbCmW3GCNOi74J-BB8c3mo1TvSarsuyPUh6kbVW5RJ0UFIB4zMIhAwD3a2Jx6bCjaaH9LxJ9sTDF2OiVlnyGeybFEKqIFf3ZflfQA.K1vVWQTcwKVIChgFpp50lw/data_sdk.js?pin_id=498403c8c0ffa4700d066e79a7636092" type="text/javascript"></script>
+  <script src="/codelet/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..Ep5fseckvcwQ8jy9.eiXAYj0lUo3cAFumedTzZcpXua-iN6qm1_duqnoDGoD2J2V3s5VjHIke-u_tsMBMNei3jweAZ01Az9wRk_Tc1mXxiY9ks4S_Wk9sG5CIQ_Y0RoVTHeCpsFquJdcWe345BpFTU5xNR7TI2wHnqZxjhurKQHWjitYaurnw1IijWx0F8HTgQyBzRJLDX9mAgrR0LVaLnAHz8fKMM367_AkO0ANQT3dPSqox8Ds3TaDsZpTVdrHYWPP5fNs-wmnzyAcyiHokH0iajEVfnCXMr-dGHGyh_fR8lF5XFR1H2ka1zzDaDGW7OoGE-N0mxSWShbD6UQYFhwItsGMp_LFsXLF6aA8SxKQ_daTUd37B3GS2lOy-rTXkJJusUc-BRYV_HmbCmW3GCNOi74J-BB8c3mo1TvSarsuyPUh6kbVW5RJ0UFIB4zMIhAwD3a2Jx6bCjaaH9LxJ9sTDF2OiVlnyGeybFEKqIFf3ZflfQA.K1vVWQTcwKVIChgFpp50lw/editing_sdk.js?pin_id=498403c8c0ffa4700d066e79a7636092" type="text/javascript"></script>
+  <script src="/codelet/eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..Ep5fseckvcwQ8jy9.eiXAYj0lUo3cAFumedTzZcpXua-iN6qm1_duqnoDGoD2J2V3s5VjHIke-u_tsMBMNei3jweAZ01Az9wRk_Tc1mXxiY9ks4S_Wk9sG5CIQ_Y0RoVTHeCpsFquJdcWe345BpFTU5xNR7TI2wHnqZxjhurKQHWjitYaurnw1IijWx0F8HTgQyBzRJLDX9mAgrR0LVaLnAHz8fKMM367_AkO0ANQT3dPSqox8Ds3TaDsZpTVdrHYWPP5fNs-wmnzyAcyiHokH0iajEVfnCXMr-dGHGyh_fR8lF5XFR1H2ka1zzDaDGW7OoGE-N0mxSWShbD6UQYFhwItsGMp_LFsXLF6aA8SxKQ_daTUd37B3GS2lOy-rTXkJJusUc-BRYV_HmbCmW3GCNOi74J-BB8c3mo1TvSarsuyPUh6kbVW5RJ0UFIB4zMIhAwD3a2Jx6bCjaaH9LxJ9sTDF2OiVlnyGeybFEKqIFf3ZflfQA.K1vVWQTcwKVIChgFpp50lw/resizing_sdk.js?pin_id=498403c8c0ffa4700d066e79a7636092" type="text/javascript"></script>
+ </head>
+ <body data-template-id="__page-root">
+  <div class="shell">
+   <div id="announcement" data-template-id="announcement-bar" class="canva-banner announce">
+    <div class="page-width notice-inner">
+     <span data-template-id="announcement-text" class="canva-text"></span><button id="dismissAnnouncement" class="notice-close focus" aria-label="Dismiss announcement"><i data-lucide="x" width="15"></i></button>
+    </div>
+   </div>
+   <header class="site-header">
+    <div class="page-width head-inner"><button id="mobileMenuButton" class="icon-btn mobile-nav focus" aria-label="Open navigation"><i data-lucide="menu"></i></button> <a href="#" data-template-id="brand-logo" class="canva-link logo">LUNA FLEX</a>
+     <nav class="nav" aria-label="Main navigation"><a data-template-id="nav-shop" class="canva-link" href="#collection">Shop</a><a data-template-id="nav-collections" class="canva-link" href="#collection">Collections</a><a data-template-id="nav-about" class="canva-link" href="#fits">About</a><a data-template-id="nav-journal" class="canva-link" href="#journal">Journal</a>
+     </nav>
+     <div class="header-actions"><button class="icon-btn desktop-action focus" aria-label="Search"><i data-lucide="search" width="19"></i></button> <button class="icon-btn desktop-action focus" aria-label="Account"><i data-lucide="user-round" width="19"></i></button> <button id="headerWishlist" class="icon-btn focus" aria-label="Wishlist"><i data-lucide="heart" width="19"></i><span id="wishlistCount" class="bubble">0</span></button> <button id="headerCart" class="icon-btn focus" aria-label="Shopping cart"><i data-lucide="shopping-bag" width="19"></i><span id="cartCount" class="bubble">0</span></button>
+     </div>
+    </div>
+   </header>
+   <main>
+    <div class="page-width">
+     <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="#">Home</a><span>/</span><a href="#">Collections</a><span>/</span><strong data-template-id="breadcrumb-current" class="canva-text"></strong>
+     </nav>
+     <section class="hero" aria-labelledby="collection-title">
+      <div class="hero-copy"><span data-template-id="hero-eyebrow" class="canva-text eyebrow"></span>
+       <h1 id="collection-title" data-template-id="hero-title" class="canva-text display"></h1>
+       <p data-template-id="hero-copy" class="canva-text"></p><a href="#collection" data-template-id="hero-cta" class="canva-button pill-link">Explore the edit <i data-lucide="arrow-down" width="16"></i></a>
+      </div>
+      <div class="hero-media">
+       <div class="hero-orb"></div><img data-template-id="hero-image" class="canva-image hero-image" loading="lazy">
+       <div data-template-id="hero-float-tag" class="canva-tag float-tag">
+        4-way stretch · all day ease
+       </div>
+      </div>
+     </section>
+     <section id="collection" class="collection-controls" aria-label="Leggings collection">
+      <div class="tabs" role="tablist" aria-label="Collection categories"><button class="tab active focus" data-category="all">All leggings</button><button class="tab focus" data-category="Everyday">Everyday</button><button class="tab focus" data-category="Training">Training</button><button class="tab focus" data-category="Studio">Studio</button><button class="tab focus" data-category="Lounge">Lounge</button><button class="tab focus" data-category="New">New arrivals</button>
+      </div>
+      <div class="utility">
+       <div id="resultSummary" class="utility-copy">
+        Showing <strong>12</strong> pieces · All leggings
+       </div>
+       <div class="utility-actions"><button id="filterOpen" class="filter-open focus"><i data-lucide="sliders-horizontal" width="15"></i> Filter</button> <label class="sr-only" for="sortSelect">Sort products</label> <select id="sortSelect" class="select focus" aria-label="Sort products"><option value="featured">Featured</option><option value="newest">Newest</option><option value="low">Price low to high</option><option value="high">Price high to low</option><option value="rating">Rating</option></select>
+       </div>
+      </div>
+     </section>
+     <div class="catalog-layout">
+      <aside class="filter-panel" aria-label="Product filters">
+       <div class="filter-top">
+        <h2>Filter by</h2><button class="clear focus" data-clear>Clear all</button>
+       </div>
+       <div id="desktopFilters"></div><button class="plum-btn apply focus" data-apply>Apply filters</button>
+      </aside>
+      <section aria-label="Products">
+       <div id="productGrid" class="products"></div>
+       <div class="load-wrap">
+        <button id="loadMore" data-template-id="load-more-button" class="canva-button outline-btn focus">Load more leggings</button>
+       </div>
+      </section>
+     </div>
+     <section id="fits" class="section" aria-labelledby="fits-title"><span data-template-id="fits-eyebrow" class="canva-text eyebrow"></span>
+      <h2 id="fits-title" data-template-id="fits-title" class="canva-text display section-title"></h2>
+      <div class="fit-grid">
+       <article class="fit-card">
+        <h3 data-template-id="fit-everyday-title" class="canva-text display"></h3>
+        <dl>
+         <dt>
+          Compression
+         </dt>
+         <dd>
+          Light
+         </dd>
+         <dt>
+          Rise
+         </dt>
+         <dd>
+          High
+         </dd>
+         <dt>
+          Length
+         </dt>
+         <dd>
+          25"
+         </dd>
+         <dt>
+          Best for
+         </dt>
+         <dd>
+          Everyday movement
+         </dd>
+        </dl><button class="text-link focus fit-filter" data-fit="Everyday">Shop Everyday</button>
+       </article>
+       <article class="fit-card">
+        <h3 data-template-id="fit-training-title" class="canva-text display"></h3>
+        <dl>
+         <dt>
+          Compression
+         </dt>
+         <dd>
+          High
+         </dd>
+         <dt>
+          Rise
+         </dt>
+         <dd>
+          High
+         </dd>
+         <dt>
+          Length
+         </dt>
+         <dd>
+          25"
+         </dd>
+         <dt>
+          Best for
+         </dt>
+         <dd>
+          Strength &amp; cardio
+         </dd>
+        </dl><button class="text-link focus fit-filter" data-fit="Training">Shop Training</button>
+       </article>
+       <article class="fit-card">
+        <h3 data-template-id="fit-studio-title" class="canva-text display"></h3>
+        <dl>
+         <dt>
+          Compression
+         </dt>
+         <dd>
+          Medium
+         </dd>
+         <dt>
+          Rise
+         </dt>
+         <dd>
+          High
+         </dd>
+         <dt>
+          Length
+         </dt>
+         <dd>
+          28"
+         </dd>
+         <dt>
+          Best for
+         </dt>
+         <dd>
+          Pilates &amp; yoga
+         </dd>
+        </dl><button class="text-link focus fit-filter" data-fit="Studio">Shop Studio</button>
+       </article>
+      </div>
+     </section>
+    </div>
+    <section class="recommended section" id="journal" aria-labelledby="recommended-title">
+     <div class="page-width">
+      <div class="reco-head">
+       <div>
+        <span data-template-id="recommended-eyebrow" class="canva-text eyebrow"></span>
+        <h2 id="recommended-title" data-template-id="recommended-title" class="canva-text display section-title"></h2>
+       </div>
+       <div class="carousel-controls">
+        <button id="prevReco" class="focus" aria-label="Previous recommendations"><i data-lucide="arrow-left" width="17"></i></button><button id="nextReco" class="focus" aria-label="Next recommendations"><i data-lucide="arrow-right" width="17"></i></button>
+       </div>
+      </div>
+      <div id="recommendCarousel" class="carousel">
+       <article class="reco-card">
+        <img data-template-id="recent-image-1" class="canva-image" loading="lazy">
+        <div>
+         <h3 data-template-id="recent-title-1" class="canva-text"></h3><span data-template-id="recent-price-1" class="canva-text">$78</span>
+        </div>
+       </article>
+       <article class="reco-card">
+        <img data-template-id="recent-image-2" class="canva-image" loading="lazy">
+        <div>
+         <h3 data-template-id="recent-title-2" class="canva-text"></h3><span data-template-id="recent-price-2" class="canva-text">$88</span>
+        </div>
+       </article>
+       <article class="reco-card">
+        <img data-template-id="recent-image-3" class="canva-image" loading="lazy">
+        <div>
+         <h3 data-template-id="recent-title-3" class="canva-text"></h3><span data-template-id="recent-price-3" class="canva-text">$82</span>
+        </div>
+       </article>
+      </div>
+     </div>
+    </section>
+    <section class="page-width section">
+     <div class="signup">
+      <div>
+       <span data-template-id="signup-eyebrow" class="canva-text eyebrow" style="color:#c4d1be"></span>
+       <h2 data-template-id="signup-title" class="canva-text display"></h2>
+       <p data-template-id="signup-copy" class="canva-text"></p>
+      </div>
+      <div>
+       <form id="newsletterForm">
+        <label class="sr-only" for="newsletterEmail">Email address</label><input id="newsletterEmail" type="email" required placeholder="Your email address"><button data-template-id="signup-button" class="canva-button focus" type="submit">Join the list</button>
+       </form>
+       <p id="newsletterMessage" class="form-message" aria-live="polite"></p>
+      </div>
+     </div>
+    </section>
+   </main>
+   <footer>
+    <div class="page-width">
+     <div class="footer-grid">
+      <div class="footer-brand">
+       <a href="#" class="logo" style="color:#fff">LUNA FLEX</a>
+       <p data-template-id="footer-copy" class="canva-text"></p>
+      </div>
+      <div>
+       <h3 data-template-id="footer-shop-title" class="canva-text"></h3>
+       <div class="foot-links">
+        <a href="#collection">Leggings</a><a href="#fits">Fit guide</a><a href="#journal">New arrivals</a>
+       </div>
+      </div>
+      <div>
+       <h3 data-template-id="footer-help-title" class="canva-text"></h3>
+       <div class="foot-links">
+        <a href="#">Shipping</a><a href="#">Returns</a><a href="#">Contact</a>
+       </div>
+      </div>
+      <div>
+       <h3 data-template-id="footer-about-title" class="canva-text"></h3>
+       <div class="foot-links">
+        <a href="#">Our story</a><a href="#">Journal</a><a href="#">Instagram</a>
+       </div>
+      </div>
+     </div>
+     <div class="foot-bottom">
+      <span data-template-id="copyright" class="canva-text"></span><span class="payments">VISA · MC · AMEX · APPLE PAY</span>
+     </div>
+    </div>
+   </footer>
+  </div>
+  <div id="drawerBackdrop" class="drawer-backdrop"></div>
+  <aside id="filterDrawer" class="drawer" aria-label="Filters" aria-hidden="true">
+   <div class="drawer-head">
+    <h2 class="display" style="font-size:28px;margin:0">Filter</h2><button id="filterClose" class="icon-btn focus" aria-label="Close filters"><i data-lucide="x"></i></button>
+   </div>
+   <div class="filter-panel">
+    <div class="filter-top">
+     <h2>Refine selection</h2><button class="clear focus" data-clear>Clear all</button>
+    </div>
+    <div id="mobileFilters"></div><button class="plum-btn apply focus" data-apply>Apply filters</button>
+   </div>
+  </aside>
+  <div id="modalBackdrop" class="modal-backdrop"></div>
+  <div id="quickModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalName">
+   <div class="modal-grid">
+    <img id="modalImage" class="modal-img" alt="">
+    <div class="modal-info">
+     <button id="modalClose" class="close-modal focus" aria-label="Close quick view"><i data-lucide="x" width="17"></i></button><span id="modalBadge" class="eyebrow"></span>
+     <h2 id="modalName" class="display"></h2>
+     <p id="modalPrice" style="font-weight:700"></p>
+     <div id="modalSwatches" class="swatches"></div>
+     <p style="font-size:13px;font-weight:700;margin:20px 0 8px">Select size</p>
+     <div id="modalSizes" class="size-row"></div>
+     <div class="qty">
+      <button id="qtyMinus" class="focus" aria-label="Decrease quantity">−</button><span id="qtyValue">1</span><button id="qtyPlus" class="focus" aria-label="Increase quantity">+</button>
+     </div>
+     <p id="modalError" class="modal-error" aria-live="polite"></p><button id="modalAdd" class="plum-btn focus" style="width:100%;justify-content:center">Add to cart</button><a href="#collection" class="text-link" style="display:block;margin-top:17px">View full product details</a>
+    </div>
+   </div>
+  </div>
+  <div id="toast" class="toast" aria-live="polite"></div>
+  <script>
+const products=[
+ {id:1,name:"SculptFlex High-Rise",price:88,rating:4.9,colors:["#32152c","#4b4b50","#aab9a5"],category:"Training",compression:"High",rise:"High",new:false,badge:"Best seller",img:"https://images.pexels.com/photos/15231709/pexels-photo-15231709.jpeg?auto=compress&cs=tinysrgb&w=800",alt:"Fit woman in sportswear standing with hands on hips in a studio"},
+ {id:2,name:"CloudForm 25” Legging",price:78,rating:4.8,colors:["#57264e","#e1ddd1"],category:"Studio",compression:"Medium",rise:"High",new:false,badge:"Loved",img:"https://images.pexels.com/photos/17283898/pexels-photo-17283898.jpeg?auto=compress&cs=tinysrgb&w=800",alt:"Woman in sportswear practicing yoga in a studio"},
+ {id:3,name:"Daybreak Pocket Legging",price:82,rating:4.7,colors:["#aab9a5","#242429"],category:"Everyday",compression:"Light",rise:"High",new:true,badge:"New",img:"https://images.pexels.com/photos/6454054/pexels-photo-6454054.jpeg?auto=compress&cs=tinysrgb&w=800",alt:"Woman stretching in sportswear in a light room"},
+ {id:4,name:"MotionLine Seamless",price:74,rating:4.6,colors:["#4b4b50","#d9d5cf"],category:"Training",compression:"High",rise:"Mid",new:false,badge:"",img:"https://images.pexels.com/photos/3621184/pexels-photo-3621184.jpeg?auto=compress&cs=tinysrgb&w=800",alt:"Woman in activewear tying sneakers outdoors"},
+ {id:5,name:"CoreForm 28” Legging",price:92,rating:4.9,colors:["#25242a","#57264e"],category:"Training",compression:"High",rise:"High",new:false,badge:"Best seller",img:"https://images.pexels.com/photos/3931227/pexels-photo-3931227.jpeg?auto=compress&cs=tinysrgb&w=800",alt:"Woman stretching in a gym near large windows"},
+ {id:6,name:"Align Studio Flare",price:86,rating:4.8,colors:["#8b324a","#aab9a5"],category:"Studio",compression:"Medium",rise:"High",new:true,badge:"New",img:"https://images.pexels.com/photos/4498574/pexels-photo-4498574.jpeg?auto=compress&cs=tinysrgb&w=800",alt:"Female athlete with fitness mat preparing for indoor workout"},
+ {id:7,name:"Stillness Soft Legging",price:72,rating:4.7,colors:["#33405a","#e9e4d9"],category:"Lounge",compression:"Light",rise:"High",new:false,badge:"",img:"https://images.pexels.com/photos/5262953/pexels-photo-5262953.jpeg?auto=compress&cs=tinysrgb&w=800",alt:"Sportswoman in blue leggings warming up in a gym"},
+ {id:8,name:"EaseMove 7/8 Legging",price:76,rating:4.6,colors:["#e7e0d4","#aab9a5"],category:"Everyday",compression:"Light",rise:"High",new:false,badge:"",img:"https://images.pexels.com/photos/19659084/pexels-photo-19659084.jpeg?auto=compress&cs=tinysrgb&w=800",alt:"Woman in athletic wear posing indoors with natural lighting"},
+ {id:9,name:"QuietForm Ribbed",price:80,rating:4.8,colors:["#77806a","#32152c"],category:"Studio",compression:"Medium",rise:"High",new:false,badge:"",img:"https://images.pexels.com/photos/6648802/pexels-photo-6648802.jpeg?auto=compress&cs=tinysrgb&w=800",alt:"Woman meditating indoors on a yoga mat"},
+ {id:10,name:"Pace Compression Tight",price:94,rating:4.7,colors:["#343438","#57264e"],category:"Training",compression:"High",rise:"High",new:false,badge:"",img:"https://images.pexels.com/photos/3768916/pexels-photo-3768916.jpeg?auto=compress&cs=tinysrgb&w=800",alt:"Fit woman running on a treadmill in a sports center"},
+ {id:11,name:"Barre Balance Legging",price:79,rating:4.8,colors:["#bd8192","#d9d5cf"],category:"Studio",compression:"Medium",rise:"High",new:true,badge:"New",img:"https://images.pexels.com/photos/4056723/pexels-photo-4056723.jpeg?auto=compress&cs=tinysrgb&w=800",alt:"Two women practicing yoga indoors"},
+ {id:12,name:"TrailLight Pocket Legging",price:84,rating:4.6,colors:["#35646c","#25242a"],category:"Everyday",compression:"Medium",rise:"High",new:false,badge:"",img:"https://images.pexels.com/photos/3601094/pexels-photo-3601094.jpeg?auto=compress&cs=tinysrgb&w=800",alt:"Woman running outdoors on a sunny park trail"}
+];
+let state={category:"all",size:[],color:[],compression:[],rise:[],available:false,min:"",max:"",sort:"featured",shown:8};
+let wishlist=JSON.parse(localStorage.getItem("lunaWishlist")||"[]"),cart=JSON.parse(localStorage.getItem("lunaCart")||"[]"),activeProduct=null,modalSize="",quantity=1;
+const filters=[["Size",["XS","S","M","L","XL"],"size"],["Color",["Deep Plum","Graphite","Soft Sage","Cloud"],"color"],["Compression",["Light","Medium","High"],"compression"],["Rise",["High","Mid"],"rise"]];
+function filterMarkup(){return filters.map(([title,items,key])=>`<div class="filter-group"><h3>${title}</h3><div class="checks">${items.map(x=>`<label class="check"><input type="checkbox" data-filter="${key}" value="${x}"> ${x}</label>`).join("")}</div></div>`).join("")+`<div class="filter-group"><h3>Price range</h3><div class="range-row"><input aria-label="Minimum price" data-price="min" type="number" placeholder="Min"><input aria-label="Maximum price" data-price="max" type="number" placeholder="Max"></div></div><div class="filter-group"><label class="check"><input data-filter="available" type="checkbox"> In stock only</label></div>`}
+document.getElementById("desktopFilters").innerHTML=filterMarkup();document.getElementById("mobileFilters").innerHTML=filterMarkup();
+function syncFilterInputs(){document.querySelectorAll("[data-filter]").forEach(i=>{let k=i.dataset.filter;i.checked=k==="available"?state.available:state[k].includes(i.value)});document.querySelectorAll("[data-price]").forEach(i=>i.value=state[i.dataset.price])}
+function readFilters(scope){scope.querySelectorAll("[data-filter]").forEach(i=>{let k=i.dataset.filter;if(k==="available")state.available=i.checked;else state[k]=[...scope.querySelectorAll(`[data-filter="${k}"]:checked`)].map(x=>x.value)});scope.querySelectorAll("[data-price]").forEach(i=>state[i.dataset.price]=i.value)}
+function filtered(){let a=products.filter(p=>(state.category==="all"||(state.category==="New"?p.new:p.category===state.category))&&(!state.min||p.price>=+state.min)&&(!state.max||p.price<=+state.max)&&(!state.compression.length||state.compression.includes(p.compression))&&(!state.rise.length||state.rise.includes(p.rise)));if(state.color.length){const map={"Deep Plum":"#32152c","Graphite":"#4b4b50","Soft Sage":"#aab9a5","Cloud":"#e7e0d4"};a=a.filter(p=>p.colors.some(c=>state.color.includes(Object.keys(map).find(k=>map[k]===c))))}if(state.sort==="low")a.sort((a,b)=>a.price-b.price);if(state.sort==="high")a.sort((a,b)=>b.price-a.price);if(state.sort==="rating")a.sort((a,b)=>b.rating-a.rating);if(state.sort==="newest")a.sort((a,b)=>b.new-a.new);return a}
+function productCard(p){let selected=wishlist.includes(p.id);return `<article class="product"><div class="product-photo">${p.badge?`<span class="badge">${p.badge}</span>`:""}<button class="heart focus ${selected?"active":""}" data-wish="${p.id}" aria-label="Save ${p.name}"><i data-lucide="heart" width="17"></i></button><img src="${p.img}" alt="${p.alt}" loading="lazy"><button class="quick focus" data-quick="${p.id}">Quick view</button></div><div class="product-info"><h3 class="product-title">${p.name}</h3><div class="meta"><span>$${p.price}</span><span class="rating">★ ${p.rating}</span></div><div class="swatches">${p.colors.map((c,i)=>`<button class="swatch ${i===0?"selected":""} focus" style="background:${c}" data-swatch="${p.id}" aria-label="Select color"></button>`).join("")}<span style="font-size:11px;color:#777;margin-left:4px">${p.colors.length} colors</span></div><button class="product-add focus" data-add="${p.id}">Add to cart</button></div></article>`}
+function banner(){return `<section class="feature-banner" aria-label="SculptFlex collection"><div class="feature-copy"><span class="eyebrow" style="color:#c8d6c1">Engineered to hold, made to move</span><h2 class="display">The SculptFlex Edit</h2><p>Second-skin sculpting with breathable, stay-put support. Your strongest foundation starts here.</p><button class="outline-btn focus" style="border-color:white;color:white" data-banner-filter>Shop SculptFlex</button></div><div class="feature-media"><img src="https://images.pexels.com/photos/6477393/pexels-photo-6477393.jpeg?auto=compress&cs=tinysrgb&w=1280" alt="Woman in leggings in a moody editorial setting" loading="lazy"></div></section>`}
+function render(){let all=filtered(),visible=all.slice(0,state.shown),html="";visible.forEach((p,i)=>{html+=productCard(p);if(i===3&&visible.length>4)html+=banner()});document.getElementById("productGrid").innerHTML=html;document.getElementById("loadMore").style.display=state.shown>=all.length?"none":"inline-flex";document.getElementById("resultSummary").innerHTML=`Showing <strong>${all.length}</strong> pieces · ${state.category==="all"?"All leggings":state.category}`;document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t.dataset.category===state.category));lucide.createIcons()}
+function updateCounts(){document.getElementById("wishlistCount").textContent=wishlist.length;document.getElementById("cartCount").textContent=cart.reduce((n,x)=>n+x.qty,0)}
+function toast(t){let e=document.getElementById("toast");e.textContent=t;e.classList.add("show");setTimeout(()=>e.classList.remove("show"),2600)}
+function addCart(p,size="M",qty=1){cart.push({id:p.id,size,qty});localStorage.setItem("lunaCart",JSON.stringify(cart));updateCounts();toast(`${p.name} added to your bag`)}
+document.addEventListener("click",e=>{let cat=e.target.closest("[data-category]");if(cat){state.category=cat.dataset.category;state.shown=8;render()}let fit=e.target.closest(".fit-filter");if(fit){state.category=fit.dataset.fit;state.shown=8;render();document.getElementById("collection").scrollIntoView()}let wish=e.target.closest("[data-wish]");if(wish){let id=+wish.dataset.wish;wishlist=wishlist.includes(id)?wishlist.filter(x=>x!==id):[...wishlist,id];localStorage.setItem("lunaWishlist",JSON.stringify(wishlist));updateCounts();render()}let add=e.target.closest("[data-add]");if(add){let p=products.find(x=>x.id===+add.dataset.add);openModal(p)}let quick=e.target.closest("[data-quick]");if(quick)openModal(products.find(x=>x.id===+quick.dataset.quick));if(e.target.closest("[data-banner-filter]")){state.compression=["High"];render();document.getElementById("collection").scrollIntoView()}});
+document.getElementById("sortSelect").addEventListener("change",e=>{state.sort=e.target.value;render()});document.getElementById("loadMore").onclick=()=>{state.shown+=4;render()};
+function openModal(p){activeProduct=p;modalSize="";quantity=1;document.getElementById("modalImage").src=p.img;document.getElementById("modalImage").alt=p.alt;document.getElementById("modalName").textContent=p.name;document.getElementById("modalPrice").textContent="$"+p.price;document.getElementById("modalBadge").textContent=p.badge||"LUNA FLEX";document.getElementById("modalSwatches").innerHTML=p.colors.map((c,i)=>`<button class="swatch ${i===0?"selected":""} focus" style="background:${c}" aria-label="Color option"></button>`).join("");document.getElementById("modalSizes").innerHTML=["XS","S","M","L","XL"].map(s=>`<button class="size-btn focus" data-size="${s}">${s}</button>`).join("");document.getElementById("qtyValue").textContent=1;document.getElementById("modalError").textContent="";document.getElementById("modalBackdrop").classList.add("show");document.getElementById("quickModal").classList.add("open");document.getElementById("modalClose").focus()}
+function closeModal(){document.getElementById("modalBackdrop").classList.remove("show");document.getElementById("quickModal").classList.remove("open")}
+document.getElementById("modalClose").onclick=closeModal;document.getElementById("modalBackdrop").onclick=closeModal;document.getElementById("modalSizes").onclick=e=>{let b=e.target.closest("[data-size]");if(!b)return;modalSize=b.dataset.size;document.querySelectorAll(".size-btn").forEach(x=>x.classList.toggle("selected",x===b));document.getElementById("modalError").textContent=""};document.getElementById("qtyMinus").onclick=()=>{quantity=Math.max(1,quantity-1);document.getElementById("qtyValue").textContent=quantity};document.getElementById("qtyPlus").onclick=()=>{quantity++;document.getElementById("qtyValue").textContent=quantity};document.getElementById("modalAdd").onclick=()=>{if(!modalSize){document.getElementById("modalError").textContent="Choose a size to add this item.";return}addCart(activeProduct,modalSize,quantity);closeModal()};
+const drawer=document.getElementById("filterDrawer"),back=document.getElementById("drawerBackdrop");function drawerOpen(){syncFilterInputs();drawer.classList.add("open");back.classList.add("show");drawer.setAttribute("aria-hidden","false")}function drawerClose(){drawer.classList.remove("open");back.classList.remove("show");drawer.setAttribute("aria-hidden","true")}document.getElementById("filterOpen").onclick=drawerOpen;document.getElementById("filterClose").onclick=drawerClose;back.onclick=drawerClose;document.querySelectorAll("[data-clear]").forEach(b=>b.onclick=()=>{state.size=[];state.color=[];state.compression=[];state.rise=[];state.available=false;state.min="";state.max="";syncFilterInputs();render()});document.querySelectorAll("[data-apply]").forEach(b=>b.onclick=()=>{readFilters(b.closest(".filter-panel"));syncFilterInputs();state.shown=8;render();drawerClose()});
+document.getElementById("dismissAnnouncement").onclick=()=>document.getElementById("announcement").style.display="none";document.getElementById("mobileMenuButton").onclick=()=>{document.querySelector(".nav").classList.toggle("mobile-open");toast("Navigation links are available in the collection sections.")};document.getElementById("prevReco").onclick=()=>document.getElementById("recommendCarousel").scrollBy({left:-320,behavior:"smooth"});document.getElementById("nextReco").onclick=()=>document.getElementById("recommendCarousel").scrollBy({left:320,behavior:"smooth"});document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeModal();drawerClose()}});
+document.getElementById("newsletterForm").addEventListener("submit",async e=>{e.preventDefault();let email=document.getElementById("newsletterEmail"),msg=document.getElementById("newsletterMessage"),btn=e.target.querySelector("button");btn.disabled=true;msg.textContent="Joining the list…";let result=await window.dataSdk.create({email:email.value,signup_date:new Date().toISOString(),source:"collection_page"});btn.disabled=false;if(result.isOk){msg.textContent="You’re on the list — welcome to LUNA FLEX.";email.value=""}else msg.textContent="We couldn’t save your signup. Please try again."});
+(async()=>{const result=await window.dataSdk.init({onDataChanged(){}});if(!result.isOk)document.getElementById("newsletterMessage").textContent="Newsletter signup is temporarily unavailable.";})();
+updateCounts();render();lucide.createIcons();
+</script>
+ </body>
+</html>

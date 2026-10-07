@@ -1,0 +1,68 @@
+{%- comment -%}
+  Bundle builder — Canva home "More layers, more ease.": a rounded dark panel. Left: copy, a summary box (chosen
+  names + running total + note) and an add button. Right: product cards you tick on and off (each with a size select
+  when the product has options). Adds every ticked piece to the bag in one go.
+
+  Discounts: the theme never invents one. "Bundle discount %" (default 0) only shows an estimate when you have set up
+  a matching automatic discount in Shopify admin — the cart and checkout always show the real price.
+{%- endcomment -%}
+{{ 'section-luna.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'luna-sections.js' | asset_url }}" defer="defer"></script>
+{%- assign s = section.settings -%}
+<section class="section color-{{ s.section_scheme }}">
+  <div class="page-width">
+    <bundle-builder class="bundle color-{{ s.color_scheme }}" data-min="{{ s.min_items }}" data-pct="{{ s.discount_percent }}">
+      <div class="bundle__intro">
+        {%- if s.kicker != blank -%}<p class="kicker kicker--accent">{{ s.kicker | escape }}</p>{%- endif -%}
+        {%- if s.heading != blank -%}<h2 class="h2">{{ s.heading | escape }}</h2>{%- endif -%}
+        {%- if s.text != blank -%}<div class="bundle__text rte">{{ s.text }}</div>{%- endif -%}
+        <div class="bundle__summary" aria-live="polite">
+          <p class="bundle__names" data-bundle-names data-empty="{{ s.empty_label | escape }}">{{ s.empty_label | escape }}</p>
+          <p class="bundle__total"><strong data-bundle-total>{{ 0 | money }}</strong> <s data-bundle-was hidden></s></p>
+          <p class="bundle__note" data-bundle-note data-ready="{{ s.ready_note | escape }}">{{ s.note | escape }}</p>
+        </div>
+        <button class="btn btn--accent" type="button" data-bundle-add disabled>{{ s.button_label | escape }}</button>
+        <p class="bundle__error" data-bundle-error hidden></p>
+      </div>
+      <ul class="bundle__items" role="list">
+        {%- capture picked -%}
+          {%- for block in section.blocks -%}
+            {%- if block.settings.product != blank -%}{%- render 'bundle-item', product: block.settings.product, attrs: block.shopify_attributes, uid: section.id -%}{%- endif -%}
+          {%- endfor -%}
+        {%- endcapture -%}
+        {%- if picked != blank -%}
+          {{ picked }}
+        {%- else -%}
+          {%- assign src = s.collection.products | default: collections.all.products -%}
+          {%- for p in src limit: 3 -%}{%- render 'bundle-item', product: p, attrs: '', uid: section.id -%}{%- endfor -%}
+        {%- endif -%}
+      </ul>
+    </bundle-builder>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Bundle builder",
+  "class": "section-bundle-builder",
+  "max_blocks": 6,
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Build your uniform" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "More layers, more ease." },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Choose the pieces that make movement feel like your own, then add them together.</p>" },
+    { "type": "collection", "id": "collection", "label": "Collection", "info": "Used until you add product blocks. Shows the first 3 products." },
+    { "type": "text", "id": "empty_label", "label": "Summary before choosing", "default": "Your bundle" },
+    { "type": "text", "id": "note", "label": "Note before the minimum is reached", "default": "Select two or more pieces to build your set." },
+    { "type": "text", "id": "ready_note", "label": "Note once the minimum is reached", "default": "Your set is ready." },
+    { "type": "range", "id": "min_items", "label": "Pieces for a complete set", "min": 1, "max": 4, "step": 1, "default": 2 },
+    { "type": "range", "id": "discount_percent", "label": "Bundle discount % (estimate only)", "min": 0, "max": 50, "step": 5, "unit": "%", "default": 0, "info": "Only set this if you created a matching automatic discount in Shopify. 0 shows the plain total." },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Add bundle to cart" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Panel color scheme", "default": "scheme-6" },
+    { "type": "color_scheme", "id": "section_scheme", "label": "Section background", "default": "scheme-1" }
+  ],
+  "blocks": [
+    { "type": "item", "name": "Product", "settings": [ { "type": "product", "id": "product", "label": "Product" } ] }
+  ],
+  "presets": [{ "name": "Bundle builder" }]
+}
+{% endschema %}

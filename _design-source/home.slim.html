@@ -1,0 +1,502 @@
+<!-- fonts: fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Raleway:wght@600;700;800&amp;display=swap -->
+<style>
+    :root { --plum:#351329; --plum2:#5f294e; --graphite:#232427; --sage:#b8c8ad; --cloud:#f6f4ef; --ink:#211d20; --line:#ded8d3; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:"DM Sans",sans-serif; color:var(--ink); background:var(--cloud); overflow-x:hidden; }
+    h1,h2,h3,.display { font-family:"Raleway",sans-serif; }
+    button,a,input { -webkit-tap-highlight-color:transparent; }
+    button:focus-visible,a:focus-visible,input:focus-visible { outline:3px solid #78946b; outline-offset:3px; }
+    .shell { width:100%; }
+    .page-width { width:100%; max-width:1280px; margin:auto; padding-left:clamp(1.25rem,4vw,4rem); padding-right:clamp(1.25rem,4vw,4rem); }
+    .elevated { box-shadow:0 24px 55px rgba(51,19,41,.14), 0 3px 9px rgba(35,36,39,.08); }
+    .soft-card { border:1px solid rgba(53,19,41,.11); box-shadow:0 15px 32px rgba(39,28,33,.08); }
+    .lift { transition:transform .3s ease,box-shadow .3s ease; }
+    .lift:hover { transform:translateY(-6px) rotateX(1deg); box-shadow:0 24px 42px rgba(53,19,41,.16); }
+    .hero-orb { position:absolute; border-radius:999px; filter:blur(1px); opacity:.85; }
+    .float-a { animation:floatA 6s ease-in-out infinite; }
+    .float-b { animation:floatB 7s ease-in-out infinite; }
+    @keyframes floatA { 50% { transform:translateY(-12px) rotate(2deg); } }
+    @keyframes floatB { 50% { transform:translateY(10px) rotate(-2deg); } }
+    .product-image { transition:transform .45s ease; }
+    .product-card:hover .product-image { transform:scale(1.05); }
+    .hide-scroll::-webkit-scrollbar { display:none; }
+    .hide-scroll { -ms-overflow-style:none; scrollbar-width:none; }
+    .modal-layer { background:rgba(25,18,22,.64); backdrop-filter:blur(9px); }
+    .review-track { transition:transform .45s ease; }
+    .swatch.active { outline:3px solid var(--plum); outline-offset:3px; }
+    .option.active { background:var(--plum); color:white; border-color:var(--plum); }
+    @media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation-duration:.01ms!important; transition-duration:.01ms!important; scroll-behavior:auto!important; } }
+  </style>
+<body data-template-id="__page-root" class="shell">
+  <div id="announcement" data-template-id="announcement-bar" class="canva-banner bg-[#351329] text-white">
+   <div class="page-width flex min-h-10 items-center justify-center gap-4 text-sm">
+    <p data-template-id="announcement-text" class="canva-text font-medium"></p><button id="dismissAnnouncement" type="button" class="rounded p-1 hover:bg-white/15" aria-label="Dismiss announcement"><i data-lucide="x" class="h-4 w-4"></i></button>
+   </div>
+  </div>
+  <header class="sticky top-0 z-40 border-b border-[#ded8d3]/80 bg-[#f6f4ef]/95 backdrop-blur">
+   <div class="page-width flex h-20 items-center justify-between gap-5"><button id="menuButton" type="button" class="rounded p-2 lg:hidden" aria-expanded="false" aria-controls="mobileNav" aria-label="Open navigation"><i data-lucide="menu"></i></button> <a href="#top" data-template-id="brand-wordmark" class="canva-link display text-xl font-extrabold tracking-[.18em] text-[#351329]"></a>
+    <nav class="hidden items-center gap-7 text-sm font-semibold lg:flex" aria-label="Main navigation"><a data-template-id="nav-shop" class="canva-link hover:text-[#5f294e]" href="#collection"></a> <a data-template-id="nav-collections" class="canva-link hover:text-[#5f294e]" href="#categories"></a> <a data-template-id="nav-about" class="canva-link hover:text-[#5f294e]" href="#technology"></a> <a data-template-id="nav-journal" class="canva-link hover:text-[#5f294e]" href="#journal"></a>
+    </nav>
+    <div class="flex items-center gap-1 sm:gap-2"><button type="button" class="rounded-full p-2 hover:bg-[#e9e2dc]" aria-label="Search"><i data-lucide="search" class="h-5 w-5"></i></button> <button type="button" class="hidden rounded-full p-2 hover:bg-[#e9e2dc] sm:block" aria-label="Account"><i data-lucide="user-round" class="h-5 w-5"></i></button> <button id="wishlistButton" type="button" class="relative rounded-full p-2 hover:bg-[#e9e2dc]" aria-label="Wishlist"><i data-lucide="heart" class="h-5 w-5"></i><span id="wishlistCount" class="absolute right-0 top-0 hidden h-4 min-w-4 rounded-full bg-[#5f294e] px-1 text-[10px] leading-4 text-white">0</span></button> <button type="button" class="relative rounded-full p-2 hover:bg-[#e9e2dc]" aria-label="Shopping cart"><i data-lucide="shopping-bag" class="h-5 w-5"></i><span id="cartCount" class="absolute right-0 top-0 h-4 min-w-4 rounded-full bg-[#5f294e] px-1 text-center text-[10px] leading-4 text-white">0</span></button>
+    </div>
+   </div>
+   <nav id="mobileNav" class="hidden border-t border-[#ded8d3] bg-[#f6f4ef] px-6 py-5 lg:hidden" aria-label="Mobile navigation">
+    <div class="flex flex-col gap-4 font-semibold"><a href="#collection">Shop</a><a href="#categories">Collections</a><a href="#technology">About</a><a href="#journal">Journal</a>
+    </div>
+   </nav>
+  </header>
+  <main id="top">
+   <section class="relative overflow-hidden bg-[#eadfe1] py-12 md:py-20">
+    <div class="hero-orb left-[-7rem] top-12 h-64 w-64 bg-[#b8c8ad]"></div>
+    <div class="hero-orb right-[-6rem] top-[-4rem] h-72 w-72 bg-[#d4bacb]"></div>
+    <div class="page-width relative grid items-center gap-12 lg:grid-cols-[.9fr_1.1fr]">
+     <div class="relative z-10">
+      <p data-template-id="hero-eyebrow" class="canva-text mb-5 text-xs font-bold uppercase tracking-[.22em] text-[#5f294e]"></p>
+      <h1 data-template-id="hero-title" class="canva-text max-w-xl text-5xl font-extrabold leading-[.98] tracking-[-.05em] text-[#351329] md:text-7xl"></h1>
+      <p data-template-id="hero-copy" class="canva-text mt-7 max-w-md text-lg leading-7 text-[#51484d]"></p>
+      <div class="mt-9 flex flex-wrap gap-3"><a href="#collection" data-template-id="hero-primary-cta" class="canva-button rounded-full bg-[#351329] px-6 py-3 font-bold text-white shadow-lg transition hover:-translate-y-1 hover:bg-[#5f294e]"></a> <a href="#fit-finder" data-template-id="hero-secondary-cta" class="canva-button rounded-full border border-[#351329] px-6 py-3 font-bold text-[#351329] transition hover:bg-white"></a>
+      </div>
+      <div class="mt-10 flex items-center gap-3 text-sm text-[#51484d]">
+       <div class="flex -space-x-2">
+        <span class="h-8 w-8 rounded-full border-2 border-[#eadfe1] bg-[#351329]"></span><span class="h-8 w-8 rounded-full border-2 border-[#eadfe1] bg-[#b8c8ad]"></span><span class="h-8 w-8 rounded-full border-2 border-[#eadfe1] bg-[#55565a]"></span>
+       </div><span>Designed to move with every version of you.</span>
+      </div>
+     </div>
+     <div class="relative mx-auto w-full max-w-2xl min-h-[440px] md:min-h-[570px]">
+      <div class="absolute inset-[8%] rounded-[3rem] bg-[#351329] shadow-[0_35px_70px_rgba(53,19,41,.3)]"></div><img data-template-id="hero-image-main" loading="lazy" class="canva-image float-a absolute left-[18%] top-[4%] h-[86%] w-[57%] rounded-[2rem] object-cover shadow-2xl"> <img data-template-id="hero-image-side" loading="lazy" class="canva-image float-b absolute right-[3%] top-[20%] h-[48%] w-[32%] rounded-[1.5rem] border-[7px] border-[#f6f4ef] object-cover shadow-xl">
+      <div data-template-id="hero-float-card" class="canva-card float-b absolute bottom-[7%] left-[3%] rounded-2xl bg-[#f6f4ef] p-4 shadow-xl">
+       <p data-template-id="hero-float-label" class="canva-text text-xs font-bold uppercase tracking-wider text-[#5f294e]"></p>
+       <p data-template-id="hero-float-value" class="canva-text mt-1 text-lg font-bold text-[#351329]"></p>
+      </div>
+      <div class="absolute right-[5%] top-[9%] rounded-full bg-[#b8c8ad] px-4 py-2 text-xs font-bold text-[#22331d] shadow-lg">
+       NEW SEASON
+      </div>
+     </div>
+    </div>
+   </section>
+   <section data-template-id="benefits-strip" class="canva-section bg-[#232427] py-5 text-white">
+    <div class="page-width grid gap-4 text-center text-xs font-bold uppercase tracking-[.12em] sm:grid-cols-2 lg:grid-cols-4">
+     <p data-template-id="benefit-1" class="canva-text"></p>
+     <p data-template-id="benefit-2" class="canva-text"></p>
+     <p data-template-id="benefit-3" class="canva-text"></p>
+     <p data-template-id="benefit-4" class="canva-text"></p>
+    </div>
+   </section>
+   <section id="categories" class="page-width py-20">
+    <div class="flex flex-wrap items-end justify-between gap-5">
+     <div>
+      <p data-template-id="category-kicker" class="canva-text text-xs font-bold uppercase tracking-[.18em] text-[#5f294e]"></p>
+      <h2 data-template-id="category-title" class="canva-text mt-2 text-4xl font-extrabold tracking-tight text-[#351329]"></h2>
+     </div>
+     <p data-template-id="category-copy" class="canva-text max-w-sm text-[#62585d]"></p>
+    </div>
+    <div class="mt-8 flex flex-wrap gap-2" role="tablist" aria-label="Shop categories"><button class="category-tab option active rounded-full border border-[#bdb4b1] px-5 py-2 font-bold" data-category="everyday">Everyday</button> <button class="category-tab option rounded-full border border-[#bdb4b1] px-5 py-2 font-bold" data-category="training">Training</button> <button class="category-tab option rounded-full border border-[#bdb4b1] px-5 py-2 font-bold" data-category="studio">Studio</button> <button class="category-tab option rounded-full border border-[#bdb4b1] px-5 py-2 font-bold" data-category="lounge">Lounge</button>
+    </div>
+    <article class="soft-card mt-7 grid overflow-hidden rounded-[2rem] bg-white md:grid-cols-2"><img id="categoryImage" data-template-id="category-image" loading="lazy" class="canva-image h-72 w-full object-cover md:h-full">
+     <div class="flex flex-col justify-center p-8 md:p-12">
+      <p id="categoryLabel" class="text-xs font-bold uppercase tracking-[.18em] text-[#5f294e]">EVERYDAY</p>
+      <h3 id="categoryHeading" class="mt-3 text-3xl font-extrabold text-[#351329]">Soft structure, all-day energy.</h3>
+      <p id="categoryDescription" class="mt-4 max-w-md leading-7 text-[#62585d]">Polished support for coffee runs, commutes, and everything that happens between.</p><a href="#collection" class="mt-7 font-bold underline decoration-[#b8c8ad] decoration-4 underline-offset-4">Shop the edit</a>
+     </div>
+    </article>
+   </section>
+   <section id="collection" data-template-id="collection-section" class="canva-section bg-[#efece7] py-20">
+    <div class="page-width">
+     <div class="flex items-end justify-between gap-4">
+      <div>
+       <p data-template-id="collection-kicker" class="canva-text text-xs font-bold uppercase tracking-[.18em] text-[#5f294e]"></p>
+       <h2 data-template-id="collection-title" class="canva-text mt-2 text-4xl font-extrabold tracking-tight text-[#351329]"></h2>
+      </div><a href="#bundle" class="hidden font-bold underline sm:block">Build your set</a>
+     </div>
+     <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <article class="product-card group">
+       <div class="relative overflow-hidden rounded-[1.5rem] bg-[#d9d0d0]">
+        <img data-template-id="product-image-1" loading="lazy" class="canva-image product-image h-80 w-full object-cover"><button class="wishlist-toggle absolute right-3 top-3 rounded-full bg-white/90 p-2" aria-label="Add Forma Legging to wishlist"><i data-lucide="heart" class="h-4 w-4"></i></button><button class="quick-view absolute bottom-3 left-3 rounded-full bg-white px-4 py-2 text-sm font-bold" data-product="Forma Legging">Quick view</button>
+       </div>
+       <h3 data-template-id="product-name-1" class="canva-text mt-4 font-bold"></h3>
+       <div class="mt-1 flex items-center justify-between">
+        <p data-template-id="product-price-1" class="canva-text font-semibold text-[#5f294e]"></p><span class="text-sm text-[#5d5558]">★★★★★ 4.9</span>
+       </div>
+       <div class="mt-3 flex gap-2">
+        <span class="h-4 w-4 rounded-full bg-[#351329]"></span><span class="h-4 w-4 rounded-full bg-[#55565a]"></span><span class="h-4 w-4 rounded-full bg-[#b8c8ad]"></span>
+       </div><button class="add-cart mt-4 w-full rounded-full bg-[#351329] px-4 py-3 font-bold text-white hover:bg-[#5f294e]" data-product="Forma Legging">Add to cart</button>
+      </article>
+      <article class="product-card group">
+       <div class="relative overflow-hidden rounded-[1.5rem] bg-[#d3d2d0]">
+        <img data-template-id="product-image-2" loading="lazy" class="canva-image product-image h-80 w-full object-cover"><button class="wishlist-toggle absolute right-3 top-3 rounded-full bg-white/90 p-2" aria-label="Add Arc Legging to wishlist"><i data-lucide="heart" class="h-4 w-4"></i></button><button class="quick-view absolute bottom-3 left-3 rounded-full bg-white px-4 py-2 text-sm font-bold" data-product="Arc Legging">Quick view</button>
+       </div>
+       <h3 data-template-id="product-name-2" class="canva-text mt-4 font-bold"></h3>
+       <div class="mt-1 flex items-center justify-between">
+        <p data-template-id="product-price-2" class="canva-text font-semibold text-[#5f294e]"></p><span class="text-sm text-[#5d5558]">★★★★★ 4.8</span>
+       </div>
+       <div class="mt-3 flex gap-2">
+        <span class="h-4 w-4 rounded-full bg-[#55565a]"></span><span class="h-4 w-4 rounded-full bg-[#351329]"></span>
+       </div><button class="add-cart mt-4 w-full rounded-full bg-[#351329] px-4 py-3 font-bold text-white hover:bg-[#5f294e]" data-product="Arc Legging">Add to cart</button>
+      </article>
+      <article class="product-card group">
+       <div class="relative overflow-hidden rounded-[1.5rem] bg-[#ccd2c7]">
+        <img data-template-id="product-image-3" loading="lazy" class="canva-image product-image h-80 w-full object-cover"><button class="wishlist-toggle absolute right-3 top-3 rounded-full bg-white/90 p-2" aria-label="Add Ease Legging to wishlist"><i data-lucide="heart" class="h-4 w-4"></i></button><button class="quick-view absolute bottom-3 left-3 rounded-full bg-white px-4 py-2 text-sm font-bold" data-product="Ease Legging">Quick view</button>
+       </div>
+       <h3 data-template-id="product-name-3" class="canva-text mt-4 font-bold"></h3>
+       <div class="mt-1 flex items-center justify-between">
+        <p data-template-id="product-price-3" class="canva-text font-semibold text-[#5f294e]"></p><span class="text-sm text-[#5d5558]">★★★★★ 4.9</span>
+       </div>
+       <div class="mt-3 flex gap-2">
+        <span class="h-4 w-4 rounded-full bg-[#b8c8ad]"></span><span class="h-4 w-4 rounded-full bg-[#351329]"></span>
+       </div><button class="add-cart mt-4 w-full rounded-full bg-[#351329] px-4 py-3 font-bold text-white hover:bg-[#5f294e]" data-product="Ease Legging">Add to cart</button>
+      </article>
+      <article class="product-card group">
+       <div class="relative overflow-hidden rounded-[1.5rem] bg-[#c8c5c5]">
+        <img data-template-id="product-image-4" loading="lazy" class="canva-image product-image h-80 w-full object-cover"><button class="wishlist-toggle absolute right-3 top-3 rounded-full bg-white/90 p-2" aria-label="Add Core Legging to wishlist"><i data-lucide="heart" class="h-4 w-4"></i></button><button class="quick-view absolute bottom-3 left-3 rounded-full bg-white px-4 py-2 text-sm font-bold" data-product="Core Legging">Quick view</button>
+       </div>
+       <h3 data-template-id="product-name-4" class="canva-text mt-4 font-bold"></h3>
+       <div class="mt-1 flex items-center justify-between">
+        <p data-template-id="product-price-4" class="canva-text font-semibold text-[#5f294e]"></p><span class="text-sm text-[#5d5558]">★★★★★ 4.7</span>
+       </div>
+       <div class="mt-3 flex gap-2">
+        <span class="h-4 w-4 rounded-full bg-[#232427]"></span><span class="h-4 w-4 rounded-full bg-[#351329]"></span>
+       </div><button class="add-cart mt-4 w-full rounded-full bg-[#351329] px-4 py-3 font-bold text-white hover:bg-[#5f294e]" data-product="Core Legging">Add to cart</button>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section class="page-width py-20">
+    <div data-template-id="spotlight-section" class="canva-section grid overflow-hidden rounded-[2.5rem] bg-[#351329] text-white lg:grid-cols-2">
+     <div class="relative min-h-[440px] overflow-hidden">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_65%_30%,#8a5273,transparent_42%)]"></div><img data-template-id="spotlight-image" loading="lazy" class="canva-image absolute inset-[9%] h-[84%] w-[74%] rounded-[2rem] object-cover shadow-2xl" style="transform:rotate(-5deg)">
+      <div class="absolute bottom-7 right-7 rounded-2xl bg-[#b8c8ad] p-4 text-[#22331d] shadow-xl">
+       <strong class="block text-2xl">4-way</strong><span class="text-xs font-bold uppercase tracking-wider">stretch knit</span>
+      </div>
+     </div>
+     <div class="flex flex-col justify-center p-8 md:p-14">
+      <p data-template-id="spotlight-kicker" class="canva-text text-xs font-bold uppercase tracking-[.18em] text-[#cfdcc7]"></p>
+      <h2 data-template-id="spotlight-title" class="canva-text mt-3 text-4xl font-extrabold tracking-tight"></h2>
+      <p data-template-id="spotlight-copy" class="canva-text mt-5 max-w-md leading-7 text-[#ece3e8]"></p>
+      <ul class="mt-7 space-y-3 text-sm">
+       <li>✓ Second-skin sculpting waistband</li>
+       <li>✓ Seamless front for confident movement</li>
+       <li>✓ Brushed interior, smooth exterior</li>
+      </ul>
+      <div class="mt-7 flex flex-wrap gap-2" aria-label="Available sizes">
+       <button class="rounded-full border border-white/40 px-4 py-2 text-sm">XS</button><button class="rounded-full border border-white/40 px-4 py-2 text-sm">S</button><button class="rounded-full border border-white bg-white px-4 py-2 text-sm text-[#351329]">M</button><button class="rounded-full border border-white/40 px-4 py-2 text-sm">L</button><button class="rounded-full border border-white/40 px-4 py-2 text-sm">XL</button>
+      </div><button class="add-cart mt-8 w-fit rounded-full bg-[#b8c8ad] px-6 py-3 font-bold text-[#22331d] hover:bg-white" data-product="Signature Forma Legging" data-template-id="spotlight-cta">View signature fit</button>
+     </div>
+    </div>
+   </section>
+   <section id="fit-finder" class="bg-[#dce4d6] py-20">
+    <div class="page-width grid gap-10 lg:grid-cols-[.8fr_1.2fr]">
+     <div>
+      <p data-template-id="fit-kicker" class="canva-text text-xs font-bold uppercase tracking-[.18em] text-[#486143]"></p>
+      <h2 data-template-id="fit-title" class="canva-text mt-3 text-4xl font-extrabold tracking-tight text-[#351329]"></h2>
+      <p data-template-id="fit-copy" class="canva-text mt-5 max-w-sm leading-7 text-[#4f5b4d]"></p>
+     </div>
+     <div class="soft-card rounded-[2rem] bg-[#f6f4ef] p-6 md:p-9">
+      <div class="grid gap-6">
+       <fieldset>
+        <legend class="font-bold">1. Your movement</legend>
+        <div class="mt-3 flex flex-wrap gap-2">
+         <button class="quiz option rounded-full border px-4 py-2" data-group="activity" data-value="Everyday">Everyday</button><button class="quiz option rounded-full border px-4 py-2" data-group="activity" data-value="Training">Training</button><button class="quiz option rounded-full border px-4 py-2" data-group="activity" data-value="Studio">Studio</button>
+        </div>
+       </fieldset>
+       <fieldset>
+        <legend class="font-bold">2. Your preferred rise</legend>
+        <div class="mt-3 flex flex-wrap gap-2">
+         <button class="quiz option rounded-full border px-4 py-2" data-group="rise" data-value="High">High rise</button><button class="quiz option rounded-full border px-4 py-2" data-group="rise" data-value="Mid">Mid rise</button>
+        </div>
+       </fieldset>
+       <fieldset>
+        <legend class="font-bold">3. Your compression</legend>
+        <div class="mt-3 flex flex-wrap gap-2">
+         <button class="quiz option rounded-full border px-4 py-2" data-group="compression" data-value="Light">Light</button><button class="quiz option rounded-full border px-4 py-2" data-group="compression" data-value="Sculpt">Sculpt</button>
+        </div>
+       </fieldset>
+      </div>
+      <div id="fitResult" class="mt-7 rounded-2xl bg-[#351329] p-5 text-white" aria-live="polite">
+       <p class="text-xs font-bold uppercase tracking-wider text-[#cfdcc7]">Your element</p>
+       <p class="mt-1 text-xl font-bold">Choose your fit preferences to reveal your match.</p>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section id="journal" class="page-width py-20">
+    <div class="grid overflow-hidden rounded-[2.5rem] bg-[#232427] text-white lg:grid-cols-2">
+     <img data-template-id="editorial-image" loading="lazy" class="canva-image h-full min-h-[380px] w-full object-cover">
+     <div class="flex flex-col justify-center p-9 md:p-16">
+      <p data-template-id="editorial-kicker" class="canva-text text-xs font-bold uppercase tracking-[.18em] text-[#b8c8ad]"></p>
+      <h2 data-template-id="editorial-title" class="canva-text mt-3 text-4xl font-extrabold tracking-tight"></h2>
+      <p data-template-id="editorial-copy" class="canva-text mt-5 max-w-md leading-7 text-[#d9d7d5]"></p><a href="#community" data-template-id="editorial-cta" class="canva-button mt-8 w-fit rounded-full bg-white px-6 py-3 font-bold text-[#232427]"></a>
+     </div>
+    </div>
+   </section>
+   <section id="technology" class="bg-[#efece7] py-20">
+    <div class="page-width">
+     <div class="max-w-xl">
+      <p data-template-id="tech-kicker" class="canva-text text-xs font-bold uppercase tracking-[.18em] text-[#5f294e]"></p>
+      <h2 data-template-id="tech-title" class="canva-text mt-3 text-4xl font-extrabold tracking-tight text-[#351329]"></h2>
+     </div>
+     <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <article class="lift soft-card rounded-[1.5rem] bg-white p-6">
+       <i data-lucide="shield-check" class="text-[#5f294e]"></i>
+       <h3 data-template-id="tech-1-title" class="canva-text mt-5 font-bold"></h3>
+       <p data-template-id="tech-1-copy" class="canva-text mt-2 text-sm leading-6 text-[#62585d]"></p>
+      </article>
+      <article class="lift soft-card rounded-[1.5rem] bg-white p-6">
+       <i data-lucide="move-diagonal-2" class="text-[#5f294e]"></i>
+       <h3 data-template-id="tech-2-title" class="canva-text mt-5 font-bold"></h3>
+       <p data-template-id="tech-2-copy" class="canva-text mt-2 text-sm leading-6 text-[#62585d]"></p>
+      </article>
+      <article class="lift soft-card rounded-[1.5rem] bg-white p-6">
+       <i data-lucide="wind" class="text-[#5f294e]"></i>
+       <h3 data-template-id="tech-3-title" class="canva-text mt-5 font-bold"></h3>
+       <p data-template-id="tech-3-copy" class="canva-text mt-2 text-sm leading-6 text-[#62585d]"></p>
+      </article>
+      <article class="lift soft-card rounded-[1.5rem] bg-white p-6">
+       <i data-lucide="refresh-cw" class="text-[#5f294e]"></i>
+       <h3 data-template-id="tech-4-title" class="canva-text mt-5 font-bold"></h3>
+       <p data-template-id="tech-4-copy" class="canva-text mt-2 text-sm leading-6 text-[#62585d]"></p>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section class="page-width py-20">
+    <div class="grid gap-10 lg:grid-cols-[.8fr_1.2fr]">
+     <div>
+      <p data-template-id="color-kicker" class="canva-text text-xs font-bold uppercase tracking-[.18em] text-[#5f294e]"></p>
+      <h2 data-template-id="color-title" class="canva-text mt-3 text-4xl font-extrabold tracking-tight text-[#351329]"></h2>
+      <p data-template-id="color-copy" class="canva-text mt-5 max-w-sm leading-7 text-[#62585d]"></p>
+     </div>
+     <div class="rounded-[2rem] bg-[#e6ded8] p-7 md:p-10">
+      <div class="flex flex-wrap gap-5">
+       <button class="color-choice swatch active h-20 w-20 rounded-full bg-[#351329]" data-color="Deep Plum" aria-label="Select Deep Plum"></button><button class="color-choice swatch h-20 w-20 rounded-full bg-[#3c3d40]" data-color="Graphite" aria-label="Select Graphite"></button><button class="color-choice swatch h-20 w-20 rounded-full bg-[#b8c8ad]" data-color="Soft Sage" aria-label="Select Soft Sage"></button><button class="color-choice swatch h-20 w-20 rounded-full border border-[#cfcac3] bg-[#f6f4ef]" data-color="Cloud" aria-label="Select Cloud"></button>
+      </div>
+      <div class="mt-9 rounded-2xl bg-[#f6f4ef] p-6">
+       <p class="text-xs font-bold uppercase tracking-wider text-[#5f294e]">Featured shade</p>
+       <p id="colorName" class="mt-2 text-3xl font-extrabold text-[#351329]">Deep Plum</p>
+       <p class="mt-2 text-[#62585d]">A saturated, grounding neutral designed to layer beautifully.</p>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="bg-[#351329] py-20 text-white">
+    <div class="page-width grid gap-10 lg:grid-cols-[.9fr_1.1fr]">
+     <div>
+      <p data-template-id="size-kicker" class="canva-text text-xs font-bold uppercase tracking-[.18em] text-[#cfdcc7]"></p>
+      <h2 data-template-id="size-title" class="canva-text mt-3 text-4xl font-extrabold tracking-tight"></h2>
+      <p data-template-id="size-copy" class="canva-text mt-5 max-w-md leading-7 text-[#ece3e8]"></p><button id="sizeGuideButton" data-template-id="size-guide-button" class="canva-button mt-7 rounded-full bg-[#b8c8ad] px-6 py-3 font-bold text-[#22331d]"></button>
+     </div>
+     <div class="overflow-hidden rounded-2xl border border-white/20">
+      <table class="w-full text-left text-sm">
+       <caption class="sr-only">
+        LUNA FLEX size chart
+       </caption>
+       <thead class="bg-white/10">
+        <tr>
+         <th class="p-4">Size</th>
+         <th class="p-4">Waist</th>
+         <th class="p-4">Hip</th>
+         <th class="p-4">Inseam</th>
+        </tr>
+       </thead>
+       <tbody class="divide-y divide-white/15 text-[#eee7eb]">
+        <tr>
+         <td class="p-4 font-bold">XS</td>
+         <td class="p-4">24–26"</td>
+         <td class="p-4">34–36"</td>
+         <td class="p-4">25"</td>
+        </tr>
+        <tr>
+         <td class="p-4 font-bold">S</td>
+         <td class="p-4">27–29"</td>
+         <td class="p-4">37–39"</td>
+         <td class="p-4">26"</td>
+        </tr>
+        <tr>
+         <td class="p-4 font-bold">M</td>
+         <td class="p-4">30–32"</td>
+         <td class="p-4">40–42"</td>
+         <td class="p-4">27"</td>
+        </tr>
+        <tr>
+         <td class="p-4 font-bold">L</td>
+         <td class="p-4">33–35"</td>
+         <td class="p-4">43–45"</td>
+         <td class="p-4">28"</td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </section>
+   <section class="page-width py-20">
+    <div class="flex items-end justify-between">
+     <div>
+      <p data-template-id="reviews-kicker" class="canva-text text-xs font-bold uppercase tracking-[.18em] text-[#5f294e]"></p>
+      <h2 data-template-id="reviews-title" class="canva-text mt-3 text-4xl font-extrabold tracking-tight text-[#351329]"></h2>
+     </div>
+     <div class="flex gap-2">
+      <button id="reviewPrev" class="rounded-full border border-[#bdb4b1] p-3" aria-label="Previous review"><i data-lucide="arrow-left" class="h-4 w-4"></i></button><button id="reviewNext" class="rounded-full bg-[#351329] p-3 text-white" aria-label="Next review"><i data-lucide="arrow-right" class="h-4 w-4"></i></button>
+     </div>
+    </div>
+    <div class="hide-scroll mt-9 overflow-hidden">
+     <div id="reviewTrack" class="review-track flex gap-5">
+      <article class="soft-card min-w-full rounded-[1.5rem] bg-[#f6f4ef] p-8 md:min-w-[calc(50%-10px)]">
+       <div class="text-[#5f294e]">
+        ★★★★★
+       </div>
+       <p data-template-id="review-1" class="canva-text mt-5 text-xl font-semibold leading-8"></p>
+       <p data-template-id="review-1-name" class="canva-text mt-6 text-sm font-bold"></p>
+      </article>
+      <article class="soft-card min-w-full rounded-[1.5rem] bg-[#f6f4ef] p-8 md:min-w-[calc(50%-10px)]">
+       <div class="text-[#5f294e]">
+        ★★★★★
+       </div>
+       <p data-template-id="review-2" class="canva-text mt-5 text-xl font-semibold leading-8"></p>
+       <p data-template-id="review-2-name" class="canva-text mt-6 text-sm font-bold"></p>
+      </article>
+      <article class="soft-card min-w-full rounded-[1.5rem] bg-[#f6f4ef] p-8 md:min-w-[calc(50%-10px)]">
+       <div class="text-[#5f294e]">
+        ★★★★★
+       </div>
+       <p data-template-id="review-3" class="canva-text mt-5 text-xl font-semibold leading-8"></p>
+       <p data-template-id="review-3-name" class="canva-text mt-6 text-sm font-bold"></p>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section id="community" class="bg-[#dce4d6] py-20">
+    <div class="page-width">
+     <div class="text-center">
+      <p data-template-id="community-kicker" class="canva-text text-xs font-bold uppercase tracking-[.18em] text-[#486143]"></p>
+      <h2 data-template-id="community-title" class="canva-text mt-3 text-4xl font-extrabold tracking-tight text-[#351329]"></h2>
+     </div>
+     <div class="mt-10 grid grid-cols-2 gap-4 md:grid-cols-4">
+      <img data-template-id="social-image-1" loading="lazy" class="canva-image elevated mt-8 h-52 w-full rounded-2xl object-cover md:h-72"><img data-template-id="social-image-2" loading="lazy" class="canva-image elevated h-64 w-full rounded-2xl object-cover md:h-80"><img data-template-id="social-image-3" loading="lazy" class="canva-image elevated mt-6 h-56 w-full rounded-2xl object-cover md:h-72"><img data-template-id="social-image-4" loading="lazy" class="canva-image elevated h-60 w-full rounded-2xl object-cover md:h-76">
+     </div>
+     <div class="mt-9 text-center">
+      <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" data-template-id="community-cta" class="canva-button inline-block rounded-full bg-[#351329] px-6 py-3 font-bold text-white"></a>
+     </div>
+    </div>
+   </section>
+   <section id="bundle" class="page-width py-20">
+    <div data-template-id="bundle-section" class="canva-section overflow-hidden rounded-[2.5rem] bg-[#232427] p-8 text-white md:p-14">
+     <div class="grid gap-10 lg:grid-cols-[.75fr_1.25fr]">
+      <div>
+       <p data-template-id="bundle-kicker" class="canva-text text-xs font-bold uppercase tracking-[.18em] text-[#b8c8ad]"></p>
+       <h2 data-template-id="bundle-title" class="canva-text mt-3 text-4xl font-extrabold tracking-tight"></h2>
+       <p data-template-id="bundle-copy" class="canva-text mt-5 leading-7 text-[#d9d7d5]"></p>
+       <div id="bundleSummary" class="mt-8 rounded-2xl bg-white/10 p-5">
+        <p class="text-sm text-[#d9d7d5]">Your bundle</p>
+        <p class="mt-1 text-2xl font-bold">$0</p>
+        <p class="mt-1 text-sm text-[#b8c8ad]">Select 2+ pieces for 15% off.</p>
+       </div><button id="bundleCart" class="mt-5 rounded-full bg-[#b8c8ad] px-6 py-3 font-bold text-[#22331d]">Add bundle to cart</button>
+      </div>
+      <div class="grid gap-4 sm:grid-cols-3">
+       <button class="bundle-item rounded-2xl border border-white/20 p-4 text-left hover:bg-white/10" data-name="Forma Legging" data-price="88"><img data-template-id="bundle-image-1" loading="lazy" class="canva-image h-36 w-full rounded-xl object-cover"><span data-template-id="bundle-name-1" class="canva-text mt-4 block font-bold"></span><span class="mt-1 block text-sm text-[#b8c8ad]">$88</span></button><button class="bundle-item rounded-2xl border border-white/20 p-4 text-left hover:bg-white/10" data-name="Align Bra" data-price="54"><img data-template-id="bundle-image-2" loading="lazy" class="canva-image h-36 w-full rounded-xl object-cover"><span data-template-id="bundle-name-2" class="canva-text mt-4 block font-bold"></span><span class="mt-1 block text-sm text-[#b8c8ad]">$54</span></button><button class="bundle-item rounded-2xl border border-white/20 p-4 text-left hover:bg-white/10" data-name="Cloud Layer" data-price="98"><img data-template-id="bundle-image-3" loading="lazy" class="canva-image h-36 w-full rounded-xl object-cover"><span data-template-id="bundle-name-3" class="canva-text mt-4 block font-bold"></span><span class="mt-1 block text-sm text-[#b8c8ad]">$98</span></button>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="bg-[#eadfe1] py-20">
+    <div class="page-width max-w-4xl text-center">
+     <p data-template-id="signup-kicker" class="canva-text text-xs font-bold uppercase tracking-[.18em] text-[#5f294e]"></p>
+     <h2 data-template-id="signup-title" class="canva-text mt-3 text-4xl font-extrabold tracking-tight text-[#351329]"></h2>
+     <p data-template-id="signup-copy" class="canva-text mx-auto mt-4 max-w-lg text-[#62585d]"></p>
+     <form id="signupForm" class="mx-auto mt-8 flex max-w-xl flex-col gap-3 sm:flex-row" novalidate>
+      <label class="sr-only" for="signupEmail">Email address</label><input id="signupEmail" type="email" required placeholder="Email address" class="min-w-0 flex-1 rounded-full border border-[#bdb4b1] bg-white px-5 py-3"><button id="signupButton" data-template-id="signup-button" class="canva-button rounded-full bg-[#351329] px-7 py-3 font-bold text-white hover:bg-[#5f294e]" type="submit"></button>
+     </form>
+     <p id="signupFeedback" class="mt-4 min-h-6 font-semibold" aria-live="polite"></p>
+    </div>
+   </section>
+  </main>
+  <footer data-template-id="footer-section" class="canva-footer bg-[#232427] py-14 text-white">
+   <div class="page-width">
+    <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-5">
+     <div class="lg:col-span-2">
+      <p data-template-id="footer-brand" class="canva-text display text-xl font-extrabold tracking-[.18em]"></p>
+      <p data-template-id="footer-copy" class="canva-text mt-4 max-w-sm leading-7 text-[#d9d7d5]"></p><a href="#signupForm" class="mt-4 inline-block font-bold text-[#b8c8ad] underline">Join the list</a>
+     </div>
+     <div>
+      <h3 data-template-id="footer-shop" class="canva-text font-bold"></h3>
+      <ul class="mt-4 space-y-2 text-sm text-[#d9d7d5]">
+       <li><a href="#collection">Leggings</a></li>
+       <li><a href="#bundle">Sets</a></li>
+       <li><a href="#categories">New arrivals</a></li>
+      </ul>
+     </div>
+     <div>
+      <h3 data-template-id="footer-help" class="canva-text font-bold"></h3>
+      <ul class="mt-4 space-y-2 text-sm text-[#d9d7d5]">
+       <li><a href="#size-guide-button">Size &amp; fit</a></li>
+       <li><a href="#footer">Shipping &amp; returns</a></li>
+       <li><a href="#footer">Contact</a></li>
+      </ul>
+     </div>
+     <div>
+      <h3 data-template-id="footer-about" class="canva-text font-bold"></h3>
+      <ul class="mt-4 space-y-2 text-sm text-[#d9d7d5]">
+       <li><a href="#technology">Our fabric</a></li>
+       <li><a href="#community">Community</a></li>
+       <li><a href="#journal">Journal</a></li>
+      </ul>
+     </div>
+    </div>
+    <div class="mt-12 flex flex-col justify-between gap-5 border-t border-white/15 pt-6 text-sm text-[#d9d7d5] sm:flex-row">
+     <p data-template-id="copyright" class="canva-text"></p>
+     <div class="flex gap-4">
+      <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a><span>Visa · MC · Amex</span>
+     </div>
+    </div>
+   </div>
+  </footer>
+  <div id="quickModal" class="modal-layer fixed inset-0 z-50 hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="quickTitle">
+   <div class="w-full max-w-md rounded-[2rem] bg-[#f6f4ef] p-7 shadow-2xl">
+    <div class="flex justify-between">
+     <h2 id="quickTitle" class="text-2xl font-extrabold text-[#351329]">Product details</h2><button class="close-modal rounded p-2" aria-label="Close product details"><i data-lucide="x"></i></button>
+    </div>
+    <p id="quickText" class="mt-5 leading-7 text-[#62585d]"></p><button id="quickAdd" class="add-cart mt-7 w-full rounded-full bg-[#351329] py-3 font-bold text-white" data-product="Legging">Add to cart</button>
+   </div>
+  </div>
+  <div id="sizeModal" class="modal-layer fixed inset-0 z-50 hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="sizeModalTitle">
+   <div class="w-full max-w-lg rounded-[2rem] bg-[#f6f4ef] p-7 shadow-2xl">
+    <div class="flex justify-between">
+     <h2 id="sizeModalTitle" class="text-2xl font-extrabold text-[#351329]">How to find your fit</h2><button class="close-size rounded p-2" aria-label="Close size guide"><i data-lucide="x"></i></button>
+    </div>
+    <div class="mt-5 space-y-4 leading-7 text-[#62585d]">
+     <p><strong class="text-[#351329]">Waist:</strong> measure at the narrowest part of your natural waist.</p>
+     <p><strong class="text-[#351329]">Hip:</strong> measure around the fullest part of your hips.</p>
+     <p><strong class="text-[#351329]">Between sizes?</strong> Choose your usual size for sculpting support, or size up for a relaxed everyday fit.</p>
+    </div>
+   </div>
+  </div>
+  <div id="toast" class="fixed bottom-5 right-5 z-[60] hidden rounded-full bg-[#232427] px-5 py-3 font-bold text-white shadow-2xl" aria-live="polite"></div>
+  <script>
+    const categories = {
+      everyday:{label:"EVERYDAY",heading:"Soft structure, all-day energy.",description:"Polished support for coffee runs, commutes, and everything that happens between."},
+      training:{label:"TRAINING",heading:"Sculpted for your strongest sets.",description:"Stay secure through squats, sprints, and every high-energy repeat."},
+      studio:{label:"STUDIO",heading:"Flow through every breath.",description:"Feather-soft stretch that moves with your practice, never against it."},
+      lounge:{label:"LOUNGE",heading:"Ease into your off-duty hours.",description:"A buttery, low-pressure fit made for long slow mornings."}
+    };
+    let cart=0,wishlist=0, review=0, bundle=[];
+    const toast=document.getElementById("toast");
+    function showToast(message){toast.textContent=message;toast.classList.remove("hidden");setTimeout(()=>toast.classList.add("hidden"),2600)}
+    document.getElementById("dismissAnnouncement").addEventListener("click",()=>document.getElementById("announcement").remove());
+    document.getElementById("menuButton").addEventListener("click",e=>{const nav=document.getElementById("mobileNav");nav.classList.toggle("hidden");e.currentTarget.setAttribute("aria-expanded",String(!nav.classList.contains("hidden")))});
+    document.querySelectorAll(".category-tab").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll(".category-tab").forEach(x=>x.classList.remove("active"));btn.classList.add("active");const data=categories[btn.dataset.category];document.getElementById("categoryLabel").textContent=data.label;document.getElementById("categoryHeading").textContent=data.heading;document.getElementById("categoryDescription").textContent=data.description;}));
+    document.querySelectorAll(".add-cart").forEach(btn=>btn.addEventListener("click",()=>{cart++;document.getElementById("cartCount").textContent=cart;showToast(btn.dataset.product+" added to cart");}));
+    document.querySelectorAll(".wishlist-toggle").forEach(btn=>btn.addEventListener("click",()=>{const selected=btn.classList.toggle("bg-[#eadfe1]");wishlist+=selected?1:-1;const count=document.getElementById("wishlistCount");count.textContent=wishlist;count.classList.toggle("hidden",wishlist===0);}));
+    document.querySelectorAll(".quick-view").forEach(btn=>btn.addEventListener("click",()=>{document.getElementById("quickTitle").textContent=btn.dataset.product;document.getElementById("quickText").textContent="High-rise support, polished stretch, and a stay-put waistband designed for movement.";document.getElementById("quickAdd").dataset.product=btn.dataset.product;document.getElementById("quickModal").classList.replace("hidden","flex");}));
+    document.querySelector(".close-modal").addEventListener("click",()=>document.getElementById("quickModal").classList.replace("flex","hidden"));
+    document.getElementById("sizeGuideButton").addEventListener("click",()=>document.getElementById("sizeModal").classList.replace("hidden","flex"));
+    document.querySelector(".close-size").addEventListener("click",()=>document.getElementById("sizeModal").classList.replace("flex","hidden"));
+    document.querySelectorAll(".color-choice").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll(".color-choice").forEach(x=>x.classList.remove("active"));btn.classList.add("active");document.getElementById("colorName").textContent=btn.dataset.color;}));
+    const answers={}; document.querySelectorAll(".quiz").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll(`.quiz[data-group="${btn.dataset.group}"]`).forEach(x=>x.classList.remove("active"));btn.classList.add("active");answers[btn.dataset.group]=btn.dataset.value;if(Object.keys(answers).length===3){const result=answers.activity==="Training"?"Arc Legging — sculpt support for powerful training.":answers.activity==="Studio"?"Ease Legging — soft, fluid flexibility for your flow.":"Forma Legging — elevated comfort for every day.";document.getElementById("fitResult").querySelector("p:last-child").textContent=result;}}));
+    function updateReview(){document.getElementById("reviewTrack").style.transform=`translateX(-${review*100}%)`} document.getElementById("reviewNext").addEventListener("click",()=>{review=(review+1)%3;updateReview()});document.getElementById("reviewPrev").addEventListener("click",()=>{review=(review+2)%3;updateReview()});
+    document.querySelectorAll(".bundle-item").forEach(btn=>btn.addEventListener("click",()=>{const item={name:btn.dataset.name,price:Number(btn.dataset.price)};const ix=bundle.findIndex(x=>x.name===item.name);if(ix>=0){bundle.splice(ix,1);btn.classList.remove("bg-white/15","ring-2","ring-[#b8c8ad]")}else{bundle.push(item);btn.classList.add("bg-white/15","ring-2","ring-[#b8c8ad]")}const subtotal=bundle.reduce((a,x)=>a+x.price,0), total=bundle.length>=2?subtotal*.85:subtotal;document.getElementById("bundleSummary").innerHTML=`<p class="text-sm text-[#d9d7d5]">${bundle.length?bundle.map(x=>x.name).join(" + "):"Your bundle"}</p><p class="mt-1 text-2xl font-bold">$${total.toFixed(0)}</p><p class="mt-1 text-sm text-[#b8c8ad]">${bundle.length>=2?"15% bundle discount applied.":"Select 2+ pieces for 15% off."}</p>`;}));
+    document.getElementById("bundleCart").addEventListener("click",()=>{if(!bundle.length){showToast("Select at least one bundle piece.");return}cart+=bundle.length;document.getElementById("cartCount").textContent=cart;showToast("Bundle added to cart");});
+    const handler={onDataChanged(){}}; window.dataSdk.init(handler);
+    document.getElementById("signupForm").addEventListener("submit",async e=>{e.preventDefault();const email=document.getElementById("signupEmail"), feedback=document.getElementById("signupFeedback"), button=document.getElementById("signupButton");if(!email.validity.valid){feedback.textContent="Please enter a valid email address.";feedback.className="mt-4 min-h-6 font-semibold text-[#9b263f]";return}button.disabled=true;button.textContent="Joining…";const result=await window.dataSdk.create({email:email.value.trim(),signup_date:new Date().toISOString(),source:"homepage_newsletter"});button.disabled=false;button.textContent="Join the list";if(result.isOk){email.value="";feedback.textContent="You’re on the list — welcome to LUNA FLEX.";feedback.className="mt-4 min-h-6 font-semibold text-[#486143]"}else{feedback.textContent="We couldn’t save that just now. Please try again.";feedback.className="mt-4 min-h-6 font-semibold text-[#9b263f]"}});
+    lucide.createIcons();
+  </script>
+ </body>
+</html>

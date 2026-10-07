@@ -1,0 +1,437 @@
+{
+  "sections": {
+    "hero": {
+      "type": "luna-hero",
+      "settings": {}
+    },
+    "benefits": {
+      "type": "trust-bar",
+      "settings": {
+        "show_icons": false,
+        "caps": true,
+        "full_width": true,
+        "color_scheme": "scheme-6"
+      },
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "icon": "none",
+            "title": "Squat-proof fabric",
+            "text": ""
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "icon": "none",
+            "title": "Four-way stretch",
+            "text": ""
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "icon": "none",
+            "title": "Moisture-wicking comfort",
+            "text": ""
+          }
+        },
+        "item_4": {
+          "type": "item",
+          "settings": {
+            "icon": "none",
+            "title": "Free shipping $75+",
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4"
+      ]
+    },
+    "movement": {
+      "type": "movement-tabs",
+      "settings": {},
+      "blocks": {
+        "tab_1": {
+          "type": "tab",
+          "settings": {
+            "tab": "Everyday",
+            "heading": "Soft structure, all-day energy.",
+            "text": "Polished support for coffee runs, commutes, and everything that happens between."
+          }
+        },
+        "tab_2": {
+          "type": "tab",
+          "settings": {
+            "tab": "Training",
+            "heading": "Sculpted for your strongest sets.",
+            "text": "Stay secure through squats, sprints, and every high-energy repeat."
+          }
+        },
+        "tab_3": {
+          "type": "tab",
+          "settings": {
+            "tab": "Studio",
+            "heading": "Flow through every breath.",
+            "text": "Feather-soft stretch that moves with your practice, never against it."
+          }
+        },
+        "tab_4": {
+          "type": "tab",
+          "settings": {
+            "tab": "Lounge",
+            "heading": "Ease into your off-duty hours.",
+            "text": "A buttery, low-pressure fit made for long slow mornings."
+          }
+        }
+      },
+      "block_order": [
+        "tab_1",
+        "tab_2",
+        "tab_3",
+        "tab_4"
+      ]
+    },
+    "collection": {
+      "type": "featured-products",
+      "settings": {
+        "kicker": "The edit",
+        "heading": "Leggings that hold their own",
+        "text": "",
+        "heading_align": "left",
+        "link_label": "Build your set",
+        "link": "#bundle",
+        "link_position": "header",
+        "limit": 4,
+        "columns": 4,
+        "layout": "grid",
+        "card_style": "plain",
+        "image_ratio": "portrait",
+        "card_button": "solid",
+        "quick_add_position": "below",
+        "show_rating": true,
+        "color_scheme": "scheme-2"
+      }
+    },
+    "spotlight": {
+      "type": "spotlight-panel",
+      "settings": {}
+    },
+    "fit_finder": {
+      "type": "fit-finder",
+      "settings": {},
+      "blocks": {
+        "result_1": {
+          "type": "result",
+          "settings": {
+            "match_1": "Training",
+            "title": "Arc Legging",
+            "text": "Sculpt support for powerful training."
+          }
+        },
+        "result_2": {
+          "type": "result",
+          "settings": {
+            "match_1": "Studio",
+            "title": "Ease Legging",
+            "text": "Soft, fluid flexibility for your flow."
+          }
+        },
+        "result_3": {
+          "type": "result",
+          "settings": {
+            "title": "Forma Legging",
+            "text": "Elevated comfort for every day."
+          }
+        }
+      },
+      "block_order": [
+        "result_1",
+        "result_2",
+        "result_3"
+      ]
+    },
+    "editorial": {
+      "type": "image-with-text",
+      "settings": {
+        "layout": "card",
+        "image_side": "left",
+        "placeholder_art": "sofa",
+        "min_height": 440,
+        "kicker": "LUNA in motion",
+        "kicker_plain": true,
+        "heading": "From studio to street",
+        "text": "<p>Pieces that perform beautifully in practice and look right at home wherever the rest of your day takes you.</p>",
+        "button_label": "See the edit",
+        "button_link": "/collections/all",
+        "button_style": "solid",
+        "color_scheme": "scheme-6",
+        "section_scheme": "scheme-1"
+      }
+    },
+    "technology": {
+      "type": "icon-columns",
+      "settings": {
+        "style": "cards",
+        "align": "left",
+        "bordered": false,
+        "kicker": "Built into every layer",
+        "heading": "Fabric that works quietly hard",
+        "color_scheme": "scheme-2"
+      },
+      "blocks": {
+        "column_1": {
+          "type": "column",
+          "settings": {
+            "icon": "shield-check",
+            "title": "Squat-proof",
+            "text": "Dense enough for confidence, light enough to forget you're wearing it."
+          }
+        },
+        "column_2": {
+          "type": "column",
+          "settings": {
+            "icon": "move",
+            "title": "Four-way stretch",
+            "text": "Responsive recovery that follows your full range of motion."
+          }
+        },
+        "column_3": {
+          "type": "column",
+          "settings": {
+            "icon": "wind",
+            "title": "Breathable knit",
+            "text": "Moisture-managing fibres keep your temperature comfortably balanced."
+          }
+        },
+        "column_4": {
+          "type": "column",
+          "settings": {
+            "icon": "refresh",
+            "title": "Durable recovery",
+            "text": "Built to bounce back, wash after wash and wear after wear."
+          }
+        }
+      },
+      "block_order": [
+        "column_1",
+        "column_2",
+        "column_3",
+        "column_4"
+      ]
+    },
+    "shades": {
+      "type": "shade-picker",
+      "settings": {},
+      "blocks": {
+        "shade_1": {
+          "type": "shade",
+          "settings": {
+            "name": "Deep Plum",
+            "colour": "#351329",
+            "text": "A saturated, grounding neutral designed to layer beautifully."
+          }
+        },
+        "shade_2": {
+          "type": "shade",
+          "settings": {
+            "name": "Graphite",
+            "colour": "#3c3d40",
+            "text": "A soft charcoal that anchors every colour you pair with it."
+          }
+        },
+        "shade_3": {
+          "type": "shade",
+          "settings": {
+            "name": "Soft Sage",
+            "colour": "#b8c8ad",
+            "text": "A calm, muted green for studio days and slow weekends."
+          }
+        },
+        "shade_4": {
+          "type": "shade",
+          "settings": {
+            "name": "Cloud",
+            "colour": "#f6f4ef",
+            "text": "A warm off-white that keeps every look light and easy."
+          }
+        }
+      },
+      "block_order": [
+        "shade_1",
+        "shade_2",
+        "shade_3",
+        "shade_4"
+      ]
+    },
+    "fit_chart": {
+      "type": "fit-chart",
+      "settings": {},
+      "blocks": {
+        "row_1": {
+          "type": "row",
+          "settings": {
+            "v1": "XS",
+            "v2": "24–26\"",
+            "v3": "34–36\"",
+            "v4": "25\""
+          }
+        },
+        "row_2": {
+          "type": "row",
+          "settings": {
+            "v1": "S",
+            "v2": "27–29\"",
+            "v3": "37–39\"",
+            "v4": "26\""
+          }
+        },
+        "row_3": {
+          "type": "row",
+          "settings": {
+            "v1": "M",
+            "v2": "30–32\"",
+            "v3": "40–42\"",
+            "v4": "27\""
+          }
+        },
+        "row_4": {
+          "type": "row",
+          "settings": {
+            "v1": "L",
+            "v2": "33–35\"",
+            "v3": "43–45\"",
+            "v4": "28\""
+          }
+        },
+        "row_5": {
+          "type": "row",
+          "settings": {
+            "v1": "XL",
+            "v2": "36–38\"",
+            "v3": "46–48\"",
+            "v4": "28\""
+          }
+        }
+      },
+      "block_order": [
+        "row_1",
+        "row_2",
+        "row_3",
+        "row_4",
+        "row_5"
+      ]
+    },
+    "reviews": {
+      "type": "testimonials",
+      "settings": {
+        "layout": "cards",
+        "kicker": "Worn, loved, repeated",
+        "heading": "What the community says",
+        "text": "",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "testimonial_1": {
+          "type": "testimonial",
+          "settings": {
+            "stars": 5,
+            "quote": "Add a real customer quote here — how the waistband felt, where they wore them.",
+            "author": "Customer name",
+            "detail": "Verified buyer"
+          }
+        },
+        "testimonial_2": {
+          "type": "testimonial",
+          "settings": {
+            "stars": 5,
+            "quote": "Swap in a second genuine review: fit, fabric, the class they took.",
+            "author": "Customer name",
+            "detail": "Verified buyer"
+          }
+        },
+        "testimonial_3": {
+          "type": "testimonial",
+          "settings": {
+            "stars": 5,
+            "quote": "A third customer voice works well. Keep it to one or two sentences.",
+            "author": "Customer name",
+            "detail": "Verified buyer"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_1",
+        "testimonial_2",
+        "testimonial_3"
+      ]
+    },
+    "community": {
+      "type": "community-wall",
+      "settings": {},
+      "blocks": {
+        "photo_1": {
+          "type": "photo",
+          "settings": {}
+        },
+        "photo_2": {
+          "type": "photo",
+          "settings": {}
+        },
+        "photo_3": {
+          "type": "photo",
+          "settings": {}
+        },
+        "photo_4": {
+          "type": "photo",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "photo_1",
+        "photo_2",
+        "photo_3",
+        "photo_4"
+      ]
+    },
+    "bundle": {
+      "type": "bundle-builder",
+      "settings": {}
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "layout": "center",
+        "field_style": "box",
+        "kicker": "The LUNA list",
+        "heading": "Get first access to new drops",
+        "text": "<p>New colour stories, limited edits, and a little movement inspiration — delivered with intention.</p>",
+        "placeholder": "Email address",
+        "button_label": "Join the list",
+        "consent": "",
+        "color_scheme": "scheme-4"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "benefits",
+    "movement",
+    "collection",
+    "spotlight",
+    "fit_finder",
+    "editorial",
+    "technology",
+    "shades",
+    "fit_chart",
+    "reviews",
+    "community",
+    "bundle",
+    "newsletter"
+  ]
+}

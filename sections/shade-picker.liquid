@@ -1,0 +1,93 @@
+{%- comment -%}
+  Shade picker — Canva home "Grounded, not basic.": copy on the left; on the right a rounded panel of large round
+  swatches. Picking one swaps the "Featured shade" card below (name, description, link to the collection filtered to
+  that colour). Pure CSS (radio + :has), keyboard friendly.
+  The link uses Shopify's storefront filters: <collection>?filter.v.option.<option>=<shade> (turn on the colour
+  filter in Search & Discovery), or a custom link per shade.
+{%- endcomment -%}
+{{ 'section-luna.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign s = section.settings
+  assign base = s.collection.url | default: routes.all_products_collection_url
+  assign opt = s.option_name | handleize
+  assign uid = 'Shade-' | append: section.id
+-%}
+<style>
+  {%- for block in section.blocks -%}
+    #{{ uid }} .shades__panel:has(#{{ uid }}-{{ forloop.index }}:checked) [data-shade-card="{{ forloop.index }}"] { display: grid; }
+  {%- endfor -%}
+</style>
+<section class="section color-{{ s.color_scheme }}" id="{{ uid }}">
+  <div class="page-width shades">
+    <div class="shades__intro">
+      {%- if s.kicker != blank -%}<p class="kicker kicker--accent">{{ s.kicker | escape }}</p>{%- endif -%}
+      {%- if s.heading != blank -%}<h2 class="h2">{{ s.heading | escape }}</h2>{%- endif -%}
+      {%- if s.text != blank -%}<div class="shades__text rte">{{ s.text }}</div>{%- endif -%}
+    </div>
+    <div class="shades__panel color-{{ s.panel_scheme }}">
+      <fieldset class="shades__list">
+        <legend class="visually-hidden">{{ s.heading | escape }}</legend>
+        {%- for block in section.blocks -%}
+          {%- assign b = block.settings -%}
+          <input class="visually-hidden shades__radio" type="radio" name="{{ uid }}" id="{{ uid }}-{{ forloop.index }}" {% if forloop.first %}checked{% endif %}>
+          <label class="shades__swatch" for="{{ uid }}-{{ forloop.index }}" style="--shade: {{ b.colour }};" {{ block.shopify_attributes }}>
+            {%- if b.image != blank -%}{{ b.image | image_url: width: 200 | image_tag: loading: 'lazy', alt: '', class: 'shades__img' }}{%- endif -%}
+            <span class="visually-hidden">{{ b.name | escape }}</span>
+          </label>
+        {%- endfor -%}
+      </fieldset>
+      {%- for block in section.blocks -%}
+        {%- assign b = block.settings -%}
+        {%- capture url -%}{%- if b.link != blank -%}{{ b.link }}{%- else -%}{{ base }}?filter.v.option.{{ opt }}={{ b.name | url_encode }}{%- endif -%}{%- endcapture -%}
+        <div class="shades__card" data-shade-card="{{ forloop.index }}">
+          <p class="shades__label">{{ s.card_label | escape }}</p>
+          <p class="shades__name">{{ b.name | escape }}</p>
+          {%- if b.text != blank -%}<p class="shades__desc">{{ b.text | escape }}</p>{%- endif -%}
+          {%- if s.link_label != blank -%}<a class="shades__link" href="{{ url }}">{{ s.link_label | replace: '[shade]', b.name | escape }}</a>{%- endif -%}
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Shade picker",
+  "class": "section-shade-picker",
+  "max_blocks": 8,
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Colour story" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Grounded, not basic." },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>A small palette of endlessly wearable shades, designed to mix intuitively.</p>" },
+    { "type": "text", "id": "card_label", "label": "Card eyebrow", "default": "Featured shade" },
+    { "type": "text", "id": "link_label", "label": "Link label", "default": "Shop [shade]", "info": "[shade] is replaced by the shade name." },
+    { "type": "collection", "id": "collection", "label": "Collection to filter", "info": "Defaults to all products." },
+    { "type": "text", "id": "option_name", "label": "Colour option name", "default": "Color", "info": "As named on your products (e.g. Color or Colour)." },
+    { "type": "color_scheme", "id": "panel_scheme", "label": "Panel color scheme", "default": "scheme-4" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Section color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [
+    {
+      "type": "shade", "name": "Shade",
+      "settings": [
+        { "type": "text", "id": "name", "label": "Name", "default": "Deep Plum" },
+        { "type": "color", "id": "colour", "label": "Colour", "default": "#351329" },
+        { "type": "image_picker", "id": "image", "label": "Fabric photo (optional)" },
+        { "type": "text", "id": "text", "label": "Description", "default": "A saturated, grounding neutral designed to layer beautifully." },
+        { "type": "url", "id": "link", "label": "Custom link" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Shade picker",
+      "blocks": [
+        { "type": "shade", "settings": { "name": "Deep Plum", "colour": "#351329", "text": "A saturated, grounding neutral designed to layer beautifully." } },
+        { "type": "shade", "settings": { "name": "Graphite", "colour": "#3c3d40", "text": "A soft charcoal that anchors every colour you pair with it." } },
+        { "type": "shade", "settings": { "name": "Soft Sage", "colour": "#b8c8ad", "text": "A calm, muted green for studio days and slow weekends." } },
+        { "type": "shade", "settings": { "name": "Cloud", "colour": "#f6f4ef", "text": "A warm off-white that keeps every look light and easy." } }
+      ]
+    }
+  ]
+}
+{% endschema %}

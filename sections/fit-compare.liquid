@@ -1,0 +1,66 @@
+{%- comment -%}
+  Fit compare — Canva collection "Compare the fits": rounded white cards side by side, each with a title, a spec list
+  (one "Label: value" per line, e.g. "Compression: Light") and an underlined link to its collection.
+{%- endcomment -%}
+{{ 'section-luna.css' | asset_url | stylesheet_tag }}
+{%- assign s = section.settings -%}
+<section class="section color-{{ s.color_scheme }}">
+  <div class="page-width">
+    {%- render 'section-heading', kicker: s.kicker, title: s.heading, text: s.text, align: 'left' -%}
+    <ul class="fcmp" role="list" style="--fcmp-n: {{ section.blocks.size | at_least: 1 | at_most: 4 }};">
+      {%- for block in section.blocks -%}
+        {%- assign b = block.settings -%}
+        <li class="fcmp__card" {{ block.shopify_attributes }} data-reveal style="--i: {{ forloop.index0 }};">
+          <h3 class="fcmp__title">{{ b.title | default: b.collection.title | escape }}</h3>
+          {%- assign rows = b.specs | newline_to_br | split: '<br />' -%}
+          <dl class="fcmp__specs">
+            {%- for r in rows -%}
+              {%- assign parts = r | strip | split: ':' -%}
+              {%- if parts.size > 1 -%}
+                <dt>{{ parts.first | strip | escape }}</dt>
+                <dd>{{ r | strip | remove_first: parts.first | remove_first: ':' | strip | escape }}</dd>
+              {%- endif -%}
+            {%- endfor -%}
+          </dl>
+          {%- if b.link_label != blank -%}<a class="fcmp__link" href="{{ b.link | default: b.collection.url | default: routes.all_products_collection_url }}">{{ b.link_label | escape }}</a>{%- endif -%}
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Fit compare",
+  "class": "section-fit-compare",
+  "max_blocks": 4,
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Find your feeling" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Compare the fits" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [
+    {
+      "type": "fit", "name": "Fit",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Title", "default": "Everyday" },
+        { "type": "textarea", "id": "specs", "label": "Specs", "info": "One per line, as Label: value", "default": "Compression: Light\nRise: High\nLength: 25\"\nBest for: Everyday movement" },
+        { "type": "collection", "id": "collection", "label": "Collection" },
+        { "type": "text", "id": "link_label", "label": "Link label", "default": "Shop Everyday" },
+        { "type": "url", "id": "link", "label": "Custom link" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Fit compare",
+      "blocks": [
+        { "type": "fit", "settings": { "title": "Everyday", "specs": "Compression: Light\nRise: High\nLength: 25\"\nBest for: Everyday movement", "link_label": "Shop Everyday" } },
+        { "type": "fit", "settings": { "title": "Training", "specs": "Compression: High\nRise: High\nLength: 25\"\nBest for: Strength & cardio", "link_label": "Shop Training" } },
+        { "type": "fit", "settings": { "title": "Studio", "specs": "Compression: Medium\nRise: Mid\nLength: 24\"\nBest for: Yoga & reformer", "link_label": "Shop Studio" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

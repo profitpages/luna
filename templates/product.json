@@ -1,0 +1,270 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "settings": {
+        "show_breadcrumb": true,
+        "sticky_bar": true,
+        "thumbs_position": "left",
+        "lifestyle_first": false,
+        "show_badge": false,
+        "show_wishlist": false,
+        "enable_zoom": true,
+        "zoom_hint": "Tap to zoom",
+        "stage_chip": "",
+        "show_float": false
+      },
+      "blocks": {
+        "kicker_1": {
+          "type": "kicker",
+          "settings": {
+            "source": "collection"
+          }
+        },
+        "title_2": {
+          "type": "title",
+          "settings": {}
+        },
+        "rating_3": {
+          "type": "rating",
+          "settings": {}
+        },
+        "price_4": {
+          "type": "price",
+          "settings": {
+            "show_stock": false,
+            "show_rating": false
+          }
+        },
+        "description_5": {
+          "type": "description",
+          "settings": {
+            "words": 30
+          }
+        },
+        "variant_picker_6": {
+          "type": "variant_picker",
+          "settings": {
+            "label_prefix": "Select your",
+            "size_guide_option": "Size",
+            "size_guide_label": "Find my size",
+            "size_guide_title": "Find your fit",
+            "size_guide_text": "<p>Between sizes? Choose your usual size for a sculpted fit, or size up for a more relaxed everyday feel.</p><ul><li>XS — waist 24–26\" · hip 34–36\"</li><li>S — waist 27–29\" · hip 37–39\"</li><li>M — waist 30–32\" · hip 40–42\"</li><li>L — waist 33–35\" · hip 43–45\"</li><li>XL — waist 36–38\" · hip 46–48\"</li></ul>"
+          }
+        },
+        "inventory_7": {
+          "type": "inventory",
+          "settings": {
+            "show_in_stock": false,
+            "in_stock_text": "",
+            "threshold": 5
+          }
+        },
+        "buy_buttons_8": {
+          "type": "buy_buttons",
+          "settings": {
+            "inline_qty": true,
+            "show_buy_now": true,
+            "show_wishlist": false
+          }
+        },
+        "reassurance_9": {
+          "type": "reassurance",
+          "settings": {
+            "text_1": "Squat-proof",
+            "icon_1": "shield-check",
+            "text_2": "Four-way stretch",
+            "icon_2": "move",
+            "text_3": "Moisture-wicking",
+            "icon_3": "droplets",
+            "text_4": "Free returns",
+            "icon_4": "return",
+            "color_scheme": "scheme-1"
+          }
+        },
+        "delivery_10": {
+          "type": "delivery",
+          "settings": {
+            "card_title": "Delivery & returns",
+            "shipping_title": "Free shipping",
+            "shipping_text": "On orders over $75",
+            "delivery_title": "Delivery",
+            "returns_title": "Returns",
+            "returns_text": "Free returns within 30 days",
+            "details_label": "Shipping details"
+          }
+        },
+        "collapsible_11": {
+          "type": "collapsible",
+          "settings": {
+            "heading": "Fabric & feel",
+            "source": "materials",
+            "content": "<p>Buttery-soft recycled nylon and elastane with an opaque, peach-skin finish.</p>",
+            "open": false
+          }
+        },
+        "collapsible_12": {
+          "type": "collapsible",
+          "settings": {
+            "heading": "Fit & compression",
+            "source": "custom",
+            "content": "<p>High rise with supportive medium compression. Designed to hug without restricting.</p>",
+            "open": false
+          }
+        },
+        "collapsible_13": {
+          "type": "collapsible",
+          "settings": {
+            "heading": "Care instructions",
+            "source": "care",
+            "content": "<p>Cold machine wash inside out. Skip fabric softener and hang dry to protect the fibres.</p>",
+            "open": false
+          }
+        },
+        "collapsible_14": {
+          "type": "collapsible",
+          "settings": {
+            "heading": "Shipping & returns",
+            "source": "custom",
+            "content": "<p>Try them at home. Unworn pieces with tags are eligible for complimentary returns within 30 days.</p>",
+            "open": false
+          }
+        }
+      },
+      "block_order": [
+        "kicker_1",
+        "title_2",
+        "rating_3",
+        "price_4",
+        "description_5",
+        "variant_picker_6",
+        "inventory_7",
+        "buy_buttons_8",
+        "reassurance_9",
+        "delivery_10",
+        "collapsible_11",
+        "collapsible_12",
+        "collapsible_13",
+        "collapsible_14"
+      ]
+    },
+    "features": {
+      "type": "multicolumn",
+      "settings": {
+        "kicker": "Designed in motion",
+        "heading": "Quiet details. Serious performance.",
+        "text": "",
+        "heading_align": "left",
+        "link_label": "",
+        "style": "image",
+        "image_ratio": "landscape",
+        "columns": 3,
+        "align": "left",
+        "mobile_swipe": true,
+        "button_label": "",
+        "color_scheme": "scheme-3"
+      },
+      "blocks": {
+        "column_1": {
+          "type": "column",
+          "settings": {
+            "title": "Sculpting waistband",
+            "text": "A doubled-over, no-dig band smooths and stays exactly where you put it.",
+            "link_label": ""
+          }
+        },
+        "column_2": {
+          "type": "column",
+          "settings": {
+            "title": "Hidden waistband pocket",
+            "text": "A discreet interior pocket holds your key or card while you move freely.",
+            "link_label": ""
+          }
+        },
+        "column_3": {
+          "type": "column",
+          "settings": {
+            "title": "Ankle-length 7/8 cut",
+            "text": "The intentionally cropped length makes every stride feel streamlined.",
+            "link_label": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_1",
+        "column_2",
+        "column_3"
+      ]
+    },
+    "fit_story": {
+      "type": "fit-story",
+      "settings": {}
+    },
+    "reviews": {
+      "type": "reviews",
+      "settings": {
+        "kicker": "Community notes",
+        "heading": "Loved in every direction.",
+        "write_label": "Write a review",
+        "color_scheme": "scheme-3"
+      }
+    },
+    "complete": {
+      "type": "frequently-bought",
+      "settings": {
+        "kicker": "Build your set",
+        "heading": "Complete the look",
+        "color_scheme": "scheme-1"
+      }
+    },
+    "recommendations": {
+      "type": "product-recommendations",
+      "settings": {
+        "intent": "related",
+        "kicker": "Keep exploring",
+        "heading": "You may also like",
+        "limit": 6,
+        "columns": 3,
+        "layout": "carousel",
+        "card_style": "boxed",
+        "image_ratio": "portrait",
+        "card_button": "solid",
+        "show_quick_add": true,
+        "color_scheme": "scheme-3"
+      }
+    },
+    "recent": {
+      "type": "recently-viewed",
+      "settings": {
+        "kicker": "",
+        "heading": "Recently viewed",
+        "link_label": "",
+        "color_scheme": "scheme-1"
+      }
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "layout": "center",
+        "field_style": "box",
+        "kicker": "LUNA letters",
+        "heading": "Get first access to new drops.",
+        "text": "<p>New colourways, movement notes, and the occasional very good offer.</p>",
+        "placeholder": "Email address",
+        "button_label": "Join the list",
+        "consent": "",
+        "color_scheme": "scheme-5"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "features",
+    "fit_story",
+    "reviews",
+    "complete",
+    "recommendations",
+    "recent",
+    "newsletter"
+  ]
+}

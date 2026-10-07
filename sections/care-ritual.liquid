@@ -1,0 +1,201 @@
+{%- comment -%}
+  Care ritual — "Make every pair last": numbered swim-care steps in rounded cards joined by a soft wave line, each
+  with a line icon, a short title and one sentence. Optional link to a full care page.
+{%- endcomment -%}
+{{ 'section-luna-more.css' | asset_url | stylesheet_tag }}
+{%- assign s = section.settings -%}
+<section class="section color-{{ s.color_scheme }}">
+  <div class="page-width">
+    {%- render 'section-heading', kicker: s.kicker, title: s.heading, text: s.text, link_label: s.link_label, link: s.link, align: 'left' -%}
+    <ol class="ritual" role="list" style="--ritual-n: {{ section.blocks.size | at_least: 1 | at_most: 5 }};">
+      {%- for block in section.blocks -%}
+        {%- assign b = block.settings -%}
+        <li class="ritual__step" {{ block.shopify_attributes }} data-reveal style="--i: {{ forloop.index0 }};">
+          <span class="ritual__num display">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+          {%- if b.icon != 'none' -%}<span class="ritual__icon">{%- render 'icon', name: b.icon, size: 26 -%}</span>{%- endif -%}
+          <h3 class="ritual__title">{{ b.title | escape }}</h3>
+          {%- if b.text != blank -%}<p class="ritual__text">{{ b.text | escape }}</p>{%- endif -%}
+        </li>
+      {%- endfor -%}
+    </ol>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Care ritual",
+  "class": "section-care-ritual",
+  "max_blocks": 5,
+  "settings": [
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "Eyebrow",
+      "default": "Care"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Make every pair last"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text"
+    },
+    {
+      "type": "text",
+      "id": "link_label",
+      "label": "Link label",
+      "default": "Full care guide"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-3"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "step",
+      "name": "Step",
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "options": [
+            {
+              "value": "waves",
+              "label": "Waves"
+            },
+            {
+              "value": "drop",
+              "label": "Water drop"
+            },
+            {
+              "value": "care-hand",
+              "label": "Hand wash"
+            },
+            {
+              "value": "care-flat",
+              "label": "Air dry"
+            },
+            {
+              "value": "sun",
+              "label": "Sun"
+            },
+            {
+              "value": "umbrella",
+              "label": "Shade"
+            },
+            {
+              "value": "shell",
+              "label": "Shell"
+            },
+            {
+              "value": "leaf",
+              "label": "Leaf"
+            },
+            {
+              "value": "sparkle",
+              "label": "Sparkle"
+            },
+            {
+              "value": "none",
+              "label": "None"
+            },
+            {
+              "value": "move",
+              "label": "Four-way stretch"
+            },
+            {
+              "value": "droplets",
+              "label": "Moisture-wicking"
+            },
+            {
+              "value": "wind",
+              "label": "Breathable"
+            },
+            {
+              "value": "refresh",
+              "label": "Recovery"
+            },
+            {
+              "value": "feather",
+              "label": "Lightweight"
+            },
+            {
+              "value": "shield-check",
+              "label": "Squat-proof"
+            },
+            {
+              "value": "return",
+              "label": "Returns"
+            }
+          ],
+          "default": "drop"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Turn inside out"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text",
+          "default": "Wash cold, inside out, after every session."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Care ritual",
+      "blocks": [
+        {
+          "type": "step",
+          "settings": {
+            "icon": "drop",
+            "title": "Turn inside out",
+            "text": "Wash cold and inside out to protect the fibres."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "icon": "care-hand",
+            "title": "Skip the softener",
+            "text": "Use a gentle cycle and skip fabric softener."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "icon": "care-flat",
+            "title": "Air dry",
+            "text": "Hang or lay flat to dry — never the tumble dryer."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "icon": "umbrella",
+            "title": "Store cool",
+            "text": "Store folded, away from heat, to keep the stretch."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

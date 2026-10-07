@@ -1,0 +1,210 @@
+===== home
+announcement-text | Free shipping on orders over $75
+benefit-1 | Squat-proof fabric
+benefit-2 | Four-way stretch
+benefit-3 | Moisture-wicking comfort
+benefit-4 | Free shipping $75+
+brand-wordmark | LUNA FLEX
+bundle-copy | Choose the pieces that make movement feel like your own. Select two or more and receive 15% off.
+bundle-kicker | Build your uniform
+bundle-name-1 | Forma Legging
+bundle-name-2 | Align Bra
+bundle-name-3 | Cloud Layer
+bundle-title | More layers, more ease.
+category-copy | Considered support for every kind of day.
+category-kicker | Find your flow
+category-title | Shop by movement
+collection-kicker | The edit
+collection-title | Leggings that hold their own
+color-copy | A small palette of endlessly wearable shades, designed to mix intuitively.
+color-kicker | Colour story
+color-title | Grounded, not basic.
+community-cta | Follow the movement
+community-kicker | @lunaflex
+community-title | In your element
+copyright | © 2026 LUNA FLEX. All rights reserved.
+editorial-copy | Pieces that perform beautifully in practice and look right at home wherever the rest of your day takes you.
+editorial-cta | See the edit
+editorial-kicker | LUNA in motion
+editorial-title | From studio to street
+fit-copy | Three quick preferences. One feel-good recommendation.
+fit-kicker | Fit finder
+fit-title | Your movement, mapped.
+footer-about | About
+footer-brand | LUNA FLEX
+footer-copy | Considered activewear for the way you actually move.
+footer-help | Help
+footer-shop | Shop
+hero-copy | Sculpting, breathable leggings made for everyday movement — from your first stretch to your last stop.
+hero-eyebrow | Made for the in-between
+hero-float-label | THE FORMA
+hero-float-value | Sculpt, without squeeze.
+hero-primary-cta | Shop leggings
+hero-secondary-cta | Explore the fit
+hero-title | Move in Your Element
+nav-about | About
+nav-collections | Collections
+nav-journal | Journal
+nav-shop | Shop
+product-name-1 | Forma Legging
+product-name-2 | Arc Legging
+product-name-3 | Ease Legging
+product-name-4 | Core Legging
+product-price-1 | $88
+product-price-2 | $92
+product-price-3 | $84
+product-price-4 | $78
+review-1 | “The waistband stays exactly where it should, even through a full reformer class.”
+review-1-name | Maya R. — verified buyer
+review-2 | “It is the rare legging that feels polished enough for errands and strong enough for lifting.”
+review-2-name | Talia K. — verified buyer
+review-3 | “Soft, sculpting and genuinely opaque. I ordered a second colour the same week.”
+review-3-name | Priya S. — verified buyer
+reviews-kicker | Worn, loved, repeated
+reviews-title | What the community says
+signup-button | Join the list
+signup-copy | New colour stories, limited edits, and a little movement inspiration — delivered with intention.
+signup-kicker | The LUNA list
+signup-title | Get first access to new drops
+size-copy | Our leggings are designed to feel sculpted, never restrictive. Use your waist and hip measurements to find your closest fit.
+size-guide-button | Open detailed fit guide
+size-kicker | Size & fit
+size-title | Made to fit real movement
+spotlight-copy | A high-rise silhouette with a clean, stay-put finish. Built to sculpt gently and move freely.
+spotlight-cta | View signature fit
+spotlight-kicker | Signature construction
+spotlight-title | The Signature Forma
+tech-1-copy | Dense enough for confidence, light enough to forget you're wearing it.
+tech-1-title | Squat-proof
+tech-2-copy | Responsive recovery that follows your full range of motion.
+tech-2-title | Four-way stretch
+tech-3-copy | Moisture-managing fibres keep your temperature comfortably balanced.
+tech-3-title | Breathable knit
+tech-4-copy | Built to bounce back, wash after wash and wear after wear.
+tech-4-title | Durable recovery
+tech-kicker | Built into every layer
+tech-title | Fabric that works quietly hard
+===== product
+accord-care | Care instructions
+accord-care-copy | Cold machine wash inside out. Skip fabric softener and hang dry to protect the fibres.
+accord-fabric | Fabric & feel
+accord-fabric-copy | Buttery-soft 75% recycled nylon and 25% elastane with an opaque, peach-skin finish.
+accord-fit | Fit & compression
+accord-fit-copy | High rise with supportive medium compression. Designed to hug without restricting.
+accord-returns | Shipping & returns
+accord-returns-copy | Try them at home. Unworn pieces with tags are eligible for complimentary returns within 30 days.
+add-cart-button | Add to cart
+announcement-text | Complimentary shipping on orders over $100
+assure-four | Free returns
+assure-one | Squat-proof
+assure-three | Moisture-wicking
+assure-two | Four-way stretch
+benefit-one | No sheer moments, even through deep squats
+benefit-three | Lightweight enough for all-day layering
+benefit-two | Seam placement that follows your natural lines
+buy-button | Buy it now
+color-label | Colour:
+complete-kicker | Build your set
+complete-title | Complete the look
+copyright | © 2026 LUNA FLEX. Made for movement.
+delivery-title | Delivery & pickup
+feature-kicker | Designed in motion
+feature-one-copy | A doubled-over, no-dig band smooths and stays exactly where you put it.
+feature-one-title | Sculpting waistband
+feature-three-copy | The intentionally cropped length makes every stride feel streamlined.
+feature-three-title | Ankle-length 7/8 cut
+feature-title | Quiet details. Serious performance.
+feature-two-copy | A discreet interior pocket holds your key or card while you move freely.
+feature-two-title | Hidden waistband pocket
+fit-copy | SculptFlex combines flexible recovery with a breathable, lived-in finish. It is performance fabric that knows how to soften into your day.
+fit-kicker | Made to move
+fit-title | A held-in feeling, never held back.
+footer-about-title | About
+footer-help-title | Help
+footer-intro | Thoughtful essentials for a body in motion.
+footer-shop-title | Shop
+gallery-tag | Tap to zoom
+low-stock-text | Low stock — Deep Plum is almost gone.
+model-note | Model is 5'9" and wears size S
+motion-label | See it in motion ↗
+nav-about | About
+nav-collections | Collections
+nav-journal | Journal
+nav-shop | Shop
+newsletter-button | Join the list
+newsletter-copy | New colourways, movement notes, and the occasional very good offer.
+newsletter-kicker | LUNA LETTERS
+newsletter-title | Get first access to new drops.
+product-description | Second-skin softness with intentional hold. A high-rise 7/8 silhouette engineered to move from reformer to real life.
+product-kicker | Performance / Sculpt collection
+product-price | $88
+product-title | SculptFlex 7/8 Legging
+rating-summary | Based on 214 considered reviews
+recent-kicker | Keep exploring
+recent-one-price | $92
+recent-one-title | ContourForm Full Length
+recent-three-price | $64
+recent-three-title | CloudSoft Bike Short
+recent-title | You may also like
+recent-two-price | $98
+recent-two-title | EaseFlow Flare
+recommend-one-price | $58
+recommend-one-title | FlexForm Bra
+recommend-three-price | $18
+recommend-three-title | Studio Socks
+recommend-two-price | $128
+recommend-two-title | AirLayer Jacket
+review-count | 4.8 · 214 reviews
+review-one-copy | The fabric is substantial without feeling heavy. I wore them through a long reformer class and they did not budge.
+review-one-name | Aisha R. · Size M
+review-three-copy | A great everyday length for me. I would happily buy another colour.
+review-three-name | Jess L. · Size L
+review-two-copy | Deep Plum is even richer in person. The waist is supportive but never rolls down.
+review-two-name | Maya T. · Size S
+reviews-kicker | Community notes
+reviews-title | Loved in every direction.
+shipping-details-copy | Orders are packed within 1–2 business days. Free standard shipping applies automatically on qualifying orders.
+shipping-details-label | Shipping details
+size-guide-kicker | Find your fit
+size-guide-note | Between sizes? Choose your usual size for a sculpted fit, or size up for a more relaxed everyday feel.
+size-guide-title | SculptFlex size guide
+size-label | Select your size
+verified-one | Verified purchase
+verified-three | Verified purchase
+verified-two | Verified purchase
+===== collection
+announcement-text | Free shipping on orders over $75
+brand-logo | LUNA FLEX
+breadcrumb-current | Leggings
+copyright | © 2026 LUNA FLEX. All rights reserved.
+fit-everyday-title | Everyday
+fit-studio-title | Studio
+fit-training-title | Training
+fits-eyebrow | Find your feeling
+fits-title | Compare the fits
+footer-about-title | About
+footer-copy | Technical essentials for a life in motion. Made for your every day, not just your workout.
+footer-help-title | Help
+footer-shop-title | Shop
+hero-copy | Sculpting, breathable and endlessly versatile—made to meet you from first stretch to final plan.
+hero-cta | Explore the edit ↓
+hero-eyebrow | The legging edit
+hero-float-tag | 4-way stretch · all day ease
+hero-title | Leggings for Every Move
+load-more-button | Load more leggings
+nav-about | About
+nav-collections | Collections
+nav-journal | Journal
+nav-shop | Shop
+recent-price-1 | $78
+recent-price-2 | $88
+recent-price-3 | $82
+recent-title-1 | Tempo Bike Short
+recent-title-2 | Contour Longline Bra
+recent-title-3 | Studio Wrap
+recommended-eyebrow | Complete the rotation
+recommended-title | Recently viewed
+signup-button | Join the list
+signup-copy | New colors, considered sets and limited releases—delivered softly to your inbox.
+signup-eyebrow | From the studio first
+signup-title | Get first access to new drops

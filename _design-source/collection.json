@@ -1,0 +1,265 @@
+{
+ "__page-root": {
+  "colors": {
+   "E": "#f5f3ef"
+  }
+ },
+ "announcement-bar": {
+  "colors": {
+   "E": "#30152b",
+   "F": "#ffffff"
+  }
+ },
+ "announcement-text": {
+  "text": "Free shipping on orders over $75",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "brand-logo": {
+  "text": "LUNA FLEX",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#30152b"
+  }
+ },
+ "breadcrumb-current": {
+  "text": "Leggings",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#30152b"
+  }
+ },
+ "copyright": {
+  "text": "© 2026 LUNA FLEX. All rights reserved.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#aaaaaa"
+  }
+ },
+ "fit-everyday-title": {
+  "text": "Everyday",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30152b"
+  }
+ },
+ "fit-studio-title": {
+  "text": "Studio",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30152b"
+  }
+ },
+ "fit-training-title": {
+  "text": "Training",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30152b"
+  }
+ },
+ "fits-eyebrow": {
+  "text": "Find your feeling",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#7d5271"
+  }
+ },
+ "fits-title": {
+  "text": "Compare the fits",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30152b"
+  }
+ },
+ "footer-about-title": {
+  "text": "About",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "footer-copy": {
+  "text": "Technical essentials for a life in motion. Made for your every day, not just your workout.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#b9afb6"
+  }
+ },
+ "footer-help-title": {
+  "text": "Help",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "footer-shop-title": {
+  "text": "Shop",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "hero-copy": {
+  "text": "Sculpting, breathable and endlessly versatile—made to meet you from first stretch to final plan.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#59555b"
+  }
+ },
+ "hero-cta": {
+  "text": "Explore the edit ↓",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#30152b",
+   "F": "#ffffff"
+  }
+ },
+ "hero-eyebrow": {
+  "text": "The legging edit",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#7d5271"
+  }
+ },
+ "hero-float-tag": {
+  "text": "4-way stretch · all day ease",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#fcfbf8",
+   "F": "#30152b"
+  }
+ },
+ "hero-image": {},
+ "hero-title": {
+  "text": "Leggings for Every Move",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30152b"
+  }
+ },
+ "load-more-button": {
+  "text": "Load more leggings",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#30152b"
+  }
+ },
+ "nav-about": {
+  "text": "About",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#25242a"
+  }
+ },
+ "nav-collections": {
+  "text": "Collections",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#25242a"
+  }
+ },
+ "nav-journal": {
+  "text": "Journal",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#25242a"
+  }
+ },
+ "nav-shop": {
+  "text": "Shop",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#25242a"
+  }
+ },
+ "recent-image-1": {},
+ "recent-image-2": {},
+ "recent-image-3": {},
+ "recent-price-1": {
+  "text": "$78",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#625e63"
+  }
+ },
+ "recent-price-2": {
+  "text": "$88",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#625e63"
+  }
+ },
+ "recent-price-3": {
+  "text": "$82",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#625e63"
+  }
+ },
+ "recent-title-1": {
+  "text": "Tempo Bike Short",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#30152b"
+  }
+ },
+ "recent-title-2": {
+  "text": "Contour Longline Bra",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#30152b"
+  }
+ },
+ "recent-title-3": {
+  "text": "Studio Wrap",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#30152b"
+  }
+ },
+ "recommended-eyebrow": {
+  "text": "Complete the rotation",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#7d5271"
+  }
+ },
+ "recommended-title": {
+  "text": "Recently viewed",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#30152b"
+  }
+ },
+ "signup-button": {
+  "text": "Join the list",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#aab9a5",
+   "F": "#243025"
+  }
+ },
+ "signup-copy": {
+  "text": "New colors, considered sets and limited releases—delivered softly to your inbox.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#e6d7e0"
+  }
+ },
+ "signup-eyebrow": {
+  "text": "From the studio first",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#c4d1be"
+  }
+ },
+ "signup-title": {
+  "text": "Get first access to new drops",
+  "img": "YAFdJpU7Kkk",
+  "colors": {
+   "F": "#ffffff"
+  }
+ }
+}

@@ -1,0 +1,177 @@
+{
+  "current": {
+    "logo_width": 150,
+    "wordmark_style": "spaced",
+    "wordmark_font": "heading",
+    "type_heading_font": "raleway_n8",
+    "type_body_font": "dm_sans_n4",
+    "heading_scale": 100,
+    "body_scale": 100,
+    "title_case": "none",
+    "heading_case": "uppercase",
+    "page_width": 1280,
+    "section_spacing": 80,
+    "radius_card": 24,
+    "radius_image": 24,
+    "radius_button": 40,
+    "button_weight": "700",
+    "animations_enable": true,
+    "reveal_enable": true,
+    "parallax_enable": true,
+    "depth": 6,
+    "shadow_intensity": 80,
+    "decor_enable": false,
+    "float_enable": true,
+    "grain_enable": false,
+    "slab_offset": 10,
+    "card_style": "plain",
+    "card_ratio": "portrait",
+    "card_quick_add": "below",
+    "card_button": "solid",
+    "card_show_type": false,
+    "card_show_rating": true,
+    "free_shipping_threshold": 75,
+    "cart_reassurance": "Free shipping over $75 · 30-day free returns",
+    "cart_gift_label": "This order is a gift",
+    "color_action": "#5f294e",
+    "color_action_label": "#ffffff",
+    "color_accent_button": "#b8c8ad",
+    "color_accent_button_label": "#22331d",
+    "color_linen": "#e6e1de",
+    "color_blush": "#eadfe1",
+    "color_champagne": "#d4bacb",
+    "color_stars": "#5f294e",
+    "color_sale": "#9b263f",
+    "color_sale_text": "#ffffff",
+    "color_badge_new": "#351329",
+    "color_low_stock": "#a24e3e",
+    "search_suggestions": "Leggings, Sports bras, Bike shorts, Sets",
+    "swatch_enable": true,
+    "swatch_map": "Deep Plum: #351329\nPlum: #5f294e\nMulberry: #6b2d5c\nGraphite: #3c3d40\nCharcoal: #36373b\nBlack: #1d1c1f\nSoft Sage: #b8c8ad\nSage: #b8c8ad\nOlive: #6e7a5a\nCloud: #f6f4ef\nStone: #d8d1c9\nMocha: #7a5c4f\nRose: #d4a5ad\nLilac: #c3b1d0\nNavy: #26324a\nWhite: #ffffff\nGrey: #9a9590\nGray: #9a9590",
+    "social_instagram": "https://instagram.com",
+    "social_tiktok": "https://tiktok.com",
+    "social_pinterest": "https://pinterest.com",
+    "color_schemes": {
+      "scheme-1": {
+        "settings": {
+          "background": "#f6f4ef",
+          "text": "#211d20",
+          "muted": "#62585d",
+          "accent": "#5f294e",
+          "card": "#ffffff",
+          "border": "#ded8d3",
+          "button": "#351329",
+          "button_label": "#ffffff",
+          "secondary_button_label": "#351329",
+          "shadow": "#351329",
+          "background_gradient": ""
+        }
+      },
+      "scheme-2": {
+        "settings": {
+          "background": "#efece7",
+          "text": "#211d20",
+          "muted": "#62585d",
+          "accent": "#5f294e",
+          "card": "#ffffff",
+          "border": "#ddd6d0",
+          "button": "#351329",
+          "button_label": "#ffffff",
+          "secondary_button_label": "#351329",
+          "shadow": "#351329",
+          "background_gradient": ""
+        }
+      },
+      "scheme-3": {
+        "settings": {
+          "background": "#dce4d6",
+          "text": "#211d20",
+          "muted": "#4f5b4d",
+          "accent": "#486143",
+          "card": "#f6f4ef",
+          "border": "#c5d1bf",
+          "button": "#351329",
+          "button_label": "#ffffff",
+          "secondary_button_label": "#351329",
+          "shadow": "#2a3a27",
+          "background_gradient": ""
+        }
+      },
+      "scheme-4": {
+        "settings": {
+          "background": "#eadfe1",
+          "text": "#211d20",
+          "muted": "#51484d",
+          "accent": "#5f294e",
+          "card": "#f6f4ef",
+          "border": "#d9c8cc",
+          "button": "#351329",
+          "button_label": "#ffffff",
+          "secondary_button_label": "#351329",
+          "shadow": "#351329",
+          "background_gradient": ""
+        }
+      },
+      "scheme-5": {
+        "settings": {
+          "background": "#351329",
+          "text": "#ffffff",
+          "muted": "#ece3e8",
+          "accent": "#cfdcc7",
+          "card": "#4a2240",
+          "border": "#5f3a55",
+          "button": "#b8c8ad",
+          "button_label": "#22331d",
+          "secondary_button_label": "#ffffff",
+          "shadow": "#120510",
+          "background_gradient": ""
+        }
+      },
+      "scheme-6": {
+        "settings": {
+          "background": "#232427",
+          "text": "#ffffff",
+          "muted": "#d9d7d5",
+          "accent": "#b8c8ad",
+          "card": "#2f3034",
+          "border": "#44454a",
+          "button": "#ffffff",
+          "button_label": "#232427",
+          "secondary_button_label": "#ffffff",
+          "shadow": "#000000",
+          "background_gradient": ""
+        }
+      },
+      "scheme-7": {
+        "settings": {
+          "background": "#b8c8ad",
+          "text": "#22331d",
+          "muted": "#3d4c39",
+          "accent": "#351329",
+          "card": "#e4ebdf",
+          "border": "#a3b597",
+          "button": "#351329",
+          "button_label": "#ffffff",
+          "secondary_button_label": "#22331d",
+          "shadow": "#22331d",
+          "background_gradient": ""
+        }
+      },
+      "scheme-8": {
+        "settings": {
+          "background": "#ffffff",
+          "text": "#211d20",
+          "muted": "#62585d",
+          "accent": "#5f294e",
+          "card": "#f6f4ef",
+          "border": "#e6e1dd",
+          "button": "#351329",
+          "button_label": "#ffffff",
+          "secondary_button_label": "#351329",
+          "shadow": "#351329",
+          "background_gradient": ""
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,673 @@
+{
+ "__page-root": {
+  "colors": {
+   "E": "#f6f3ef"
+  }
+ },
+ "accord-care": {
+  "text": "Care instructions",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "accord-care-copy": {
+  "text": "Cold machine wash inside out. Skip fabric softener and hang dry to protect the fibres.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#625e65"
+  }
+ },
+ "accord-fabric": {
+  "text": "Fabric & feel",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "accord-fabric-copy": {
+  "text": "Buttery-soft 75% recycled nylon and 25% elastane with an opaque, peach-skin finish.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#625e65"
+  }
+ },
+ "accord-fit": {
+  "text": "Fit & compression",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "accord-fit-copy": {
+  "text": "High rise with supportive medium compression. Designed to hug without restricting.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#625e65"
+  }
+ },
+ "accord-returns": {
+  "text": "Shipping & returns",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "accord-returns-copy": {
+  "text": "Try them at home. Unworn pieces with tags are eligible for complimentary returns within 30 days.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#625e65"
+  }
+ },
+ "add-cart-button": {
+  "text": "Add to cart",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#401f3a",
+   "F": "#ffffff"
+  }
+ },
+ "announcement-bar": {
+  "colors": {
+   "E": "#401f3a",
+   "F": "#ffffff"
+  }
+ },
+ "announcement-text": {
+  "text": "Complimentary shipping on orders over $100",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "assure-four": {
+  "text": "Free returns",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5d5960"
+  }
+ },
+ "assure-one": {
+  "text": "Squat-proof",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5d5960"
+  }
+ },
+ "assure-three": {
+  "text": "Moisture-wicking",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5d5960"
+  }
+ },
+ "assure-two": {
+  "text": "Four-way stretch",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5d5960"
+  }
+ },
+ "benefit-one": {
+  "text": "No sheer moments, even through deep squats",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "benefit-three": {
+  "text": "Lightweight enough for all-day layering",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "benefit-two": {
+  "text": "Seam placement that follows your natural lines",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "buy-button": {
+  "text": "Buy it now",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#401f3a"
+  }
+ },
+ "color-label": {
+  "text": "Colour:",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "complete-kicker": {
+  "text": "Build your set",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#716a72"
+  }
+ },
+ "complete-title": {
+  "text": "Complete the look",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "copyright": {
+  "text": "© 2026 LUNA FLEX. Made for movement.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#bbb3b3"
+  }
+ },
+ "delivery-card": {
+  "colors": {
+   "E": "#eee9e4"
+  }
+ },
+ "delivery-title": {
+  "text": "Delivery & pickup",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "feature-card-one": {
+  "colors": {
+   "E": "#fffdf9"
+  }
+ },
+ "feature-card-three": {
+  "colors": {
+   "E": "#fffdf9"
+  }
+ },
+ "feature-card-two": {
+  "colors": {
+   "E": "#fffdf9"
+  }
+ },
+ "feature-image-one": {},
+ "feature-image-three": {},
+ "feature-image-two": {},
+ "feature-kicker": {
+  "text": "Designed in motion",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#716a72"
+  }
+ },
+ "feature-one-copy": {
+  "text": "A doubled-over, no-dig band smooths and stays exactly where you put it.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#66616a"
+  }
+ },
+ "feature-one-title": {
+  "text": "Sculpting waistband",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#401f3a"
+  }
+ },
+ "feature-three-copy": {
+  "text": "The intentionally cropped length makes every stride feel streamlined.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#66616a"
+  }
+ },
+ "feature-three-title": {
+  "text": "Ankle-length 7/8 cut",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#401f3a"
+  }
+ },
+ "feature-title": {
+  "text": "Quiet details. Serious performance.",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "feature-two-copy": {
+  "text": "A discreet interior pocket holds your key or card while you move freely.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#66616a"
+  }
+ },
+ "feature-two-title": {
+  "text": "Hidden waistband pocket",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#401f3a"
+  }
+ },
+ "fit-copy": {
+  "text": "SculptFlex combines flexible recovery with a breathable, lived-in finish. It is performance fabric that knows how to soften into your day.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5a565d"
+  }
+ },
+ "fit-kicker": {
+  "text": "Made to move",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#716a72"
+  }
+ },
+ "fit-title": {
+  "text": "A held-in feeling, never held back.",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "footer-about-title": {
+  "text": "About",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#b9c7b5"
+  }
+ },
+ "footer-help-title": {
+  "text": "Help",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#b9c7b5"
+  }
+ },
+ "footer-intro": {
+  "text": "Thoughtful essentials for a body in motion.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#d0c9c8"
+  }
+ },
+ "footer-shop-title": {
+  "text": "Shop",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#b9c7b5"
+  }
+ },
+ "gallery-tag": {
+  "text": "Tap to zoom",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#fffdf9",
+   "F": "#401f3a"
+  }
+ },
+ "low-stock-text": {
+  "text": "Low stock — Deep Plum is almost gone.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#a24e3e"
+  }
+ },
+ "model-note": {
+  "text": "Model is 5'9\" and wears size S",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#716a72"
+  }
+ },
+ "motion-image": {},
+ "motion-label": {
+  "text": "See it in motion ↗",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#401f3a",
+   "F": "#ffffff"
+  }
+ },
+ "nav-about": {
+  "text": "About",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#201f24"
+  }
+ },
+ "nav-collections": {
+  "text": "Collections",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#201f24"
+  }
+ },
+ "nav-journal": {
+  "text": "Journal",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#201f24"
+  }
+ },
+ "nav-shop": {
+  "text": "Shop",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#201f24"
+  }
+ },
+ "newsletter-button": {
+  "text": "Join the list",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#b9c7b5",
+   "F": "#201f24"
+  }
+ },
+ "newsletter-copy": {
+  "text": "New colourways, movement notes, and the occasional very good offer.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#e7dce4"
+  }
+ },
+ "newsletter-kicker": {
+  "text": "LUNA LETTERS",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#b9c7b5"
+  }
+ },
+ "newsletter-section": {
+  "colors": {
+   "E": "#401f3a",
+   "F": "#ffffff"
+  }
+ },
+ "newsletter-title": {
+  "text": "Get first access to new drops.",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "product-back-image": {},
+ "product-description": {
+  "text": "Second-skin softness with intentional hold. A high-rise 7/8 silhouette engineered to move from reformer to real life.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5a565d"
+  }
+ },
+ "product-fabric-image": {},
+ "product-hero-image": {},
+ "product-kicker": {
+  "text": "Performance / Sculpt collection",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#716a72"
+  }
+ },
+ "product-lifestyle-image": {},
+ "product-price": {
+  "text": "$88",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "product-title": {
+  "text": "SculptFlex 7/8 Legging",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "rating-summary": {
+  "text": "Based on 214 considered reviews",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f5961"
+  }
+ },
+ "recent-image-one": {},
+ "recent-image-three": {},
+ "recent-image-two": {},
+ "recent-kicker": {
+  "text": "Keep exploring",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#716a72"
+  }
+ },
+ "recent-one-price": {
+  "text": "$92",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f5961"
+  }
+ },
+ "recent-one-title": {
+  "text": "ContourForm Full Length",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "recent-three-price": {
+  "text": "$64",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f5961"
+  }
+ },
+ "recent-three-title": {
+  "text": "CloudSoft Bike Short",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "recent-title": {
+  "text": "You may also like",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "recent-two-price": {
+  "text": "$98",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f5961"
+  }
+ },
+ "recent-two-title": {
+  "text": "EaseFlow Flare",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "recommend-image-one": {},
+ "recommend-image-three": {},
+ "recommend-image-two": {},
+ "recommend-one-price": {
+  "text": "$58",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f5961"
+  }
+ },
+ "recommend-one-title": {
+  "text": "FlexForm Bra",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "recommend-three-price": {
+  "text": "$18",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f5961"
+  }
+ },
+ "recommend-three-title": {
+  "text": "Studio Socks",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "recommend-two-price": {
+  "text": "$128",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f5961"
+  }
+ },
+ "recommend-two-title": {
+  "text": "AirLayer Jacket",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "review-avatar-one": {},
+ "review-avatar-three": {},
+ "review-avatar-two": {},
+ "review-count": {
+  "text": "4.8 · 214 reviews",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#401f3a"
+  }
+ },
+ "review-one-copy": {
+  "text": "The fabric is substantial without feeling heavy. I wore them through a long reformer class and they did not budge.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f5961"
+  }
+ },
+ "review-one-name": {
+  "text": "Aisha R. · Size M",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "review-three-copy": {
+  "text": "A great everyday length for me. I would happily buy another colour.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f5961"
+  }
+ },
+ "review-three-name": {
+  "text": "Jess L. · Size L",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "review-two-copy": {
+  "text": "Deep Plum is even richer in person. The waist is supportive but never rolls down.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f5961"
+  }
+ },
+ "review-two-name": {
+  "text": "Maya T. · Size S",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "reviews-kicker": {
+  "text": "Community notes",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#716a72"
+  }
+ },
+ "reviews-title": {
+  "text": "Loved in every direction.",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "shipping-details-copy": {
+  "text": "Orders are packed within 1–2 business days. Free standard shipping applies automatically on qualifying orders.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f5961"
+  }
+ },
+ "shipping-details-label": {
+  "text": "Shipping details",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#401f3a"
+  }
+ },
+ "size-guide-kicker": {
+  "text": "Find your fit",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#716a72"
+  }
+ },
+ "size-guide-note": {
+  "text": "Between sizes? Choose your usual size for a sculpted fit, or size up for a more relaxed everyday feel.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f5961"
+  }
+ },
+ "size-guide-title": {
+  "text": "SculptFlex size guide",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "size-label": {
+  "text": "Select your size",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#26252b"
+  }
+ },
+ "thumb-back-image": {},
+ "thumb-fabric-image": {},
+ "thumb-front-image": {},
+ "thumb-lifestyle-image": {},
+ "verified-one": {
+  "text": "Verified purchase",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#397052"
+  }
+ },
+ "verified-three": {
+  "text": "Verified purchase",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#397052"
+  }
+ },
+ "verified-two": {
+  "text": "Verified purchase",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#397052"
+  }
+ }
+}

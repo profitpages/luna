@@ -1,0 +1,665 @@
+{
+ "__page-root": {
+  "colors": {
+   "E": "#f6f4ef"
+  }
+ },
+ "announcement-bar": {
+  "colors": {
+   "E": "#351329",
+   "F": "#ffffff"
+  }
+ },
+ "announcement-text": {
+  "text": "Free shipping on orders over $75",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "benefit-1": {
+  "text": "Squat-proof fabric",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "benefit-2": {
+  "text": "Four-way stretch",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "benefit-3": {
+  "text": "Moisture-wicking comfort",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "benefit-4": {
+  "text": "Free shipping $75+",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "benefits-strip": {
+  "colors": {
+   "E": "#232427",
+   "F": "#ffffff"
+  }
+ },
+ "brand-wordmark": {
+  "text": "LUNA FLEX",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#351329"
+  }
+ },
+ "bundle-copy": {
+  "text": "Choose the pieces that make movement feel like your own. Select two or more and receive 15% off.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#d9d7d5"
+  }
+ },
+ "bundle-image-1": {},
+ "bundle-image-2": {},
+ "bundle-image-3": {},
+ "bundle-kicker": {
+  "text": "Build your uniform",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#b8c8ad"
+  }
+ },
+ "bundle-name-1": {
+  "text": "Forma Legging",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "bundle-name-2": {
+  "text": "Align Bra",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "bundle-name-3": {
+  "text": "Cloud Layer",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "bundle-section": {
+  "colors": {
+   "E": "#232427",
+   "F": "#ffffff"
+  }
+ },
+ "bundle-title": {
+  "text": "More layers, more ease.",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "category-copy": {
+  "text": "Considered support for every kind of day.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#62585d"
+  }
+ },
+ "category-image": {},
+ "category-kicker": {
+  "text": "Find your flow",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f294e"
+  }
+ },
+ "category-title": {
+  "text": "Shop by movement",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#351329"
+  }
+ },
+ "collection-kicker": {
+  "text": "The edit",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f294e"
+  }
+ },
+ "collection-section": {
+  "colors": {
+   "E": "#efece7"
+  }
+ },
+ "collection-title": {
+  "text": "Leggings that hold their own",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#351329"
+  }
+ },
+ "color-copy": {
+  "text": "A small palette of endlessly wearable shades, designed to mix intuitively.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#62585d"
+  }
+ },
+ "color-kicker": {
+  "text": "Colour story",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f294e"
+  }
+ },
+ "color-title": {
+  "text": "Grounded, not basic.",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#351329"
+  }
+ },
+ "community-cta": {
+  "text": "Follow the movement",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#351329",
+   "F": "#ffffff"
+  }
+ },
+ "community-kicker": {
+  "text": "@lunaflex",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#486143"
+  }
+ },
+ "community-title": {
+  "text": "In your element",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#351329"
+  }
+ },
+ "copyright": {
+  "text": "© 2026 LUNA FLEX. All rights reserved.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#d9d7d5"
+  }
+ },
+ "editorial-copy": {
+  "text": "Pieces that perform beautifully in practice and look right at home wherever the rest of your day takes you.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#d9d7d5"
+  }
+ },
+ "editorial-cta": {
+  "text": "See the edit",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#ffffff",
+   "F": "#232427"
+  }
+ },
+ "editorial-image": {},
+ "editorial-kicker": {
+  "text": "LUNA in motion",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#b8c8ad"
+  }
+ },
+ "editorial-title": {
+  "text": "From studio to street",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "fit-copy": {
+  "text": "Three quick preferences. One feel-good recommendation.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#4f5b4d"
+  }
+ },
+ "fit-kicker": {
+  "text": "Fit finder",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#486143"
+  }
+ },
+ "fit-title": {
+  "text": "Your movement, mapped.",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#351329"
+  }
+ },
+ "footer-about": {
+  "text": "About",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "footer-brand": {
+  "text": "LUNA FLEX",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "footer-copy": {
+  "text": "Considered activewear for the way you actually move.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#d9d7d5"
+  }
+ },
+ "footer-help": {
+  "text": "Help",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "footer-section": {
+  "colors": {
+   "E": "#232427",
+   "F": "#ffffff"
+  }
+ },
+ "footer-shop": {
+  "text": "Shop",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "hero-copy": {
+  "text": "Sculpting, breathable leggings made for everyday movement — from your first stretch to your last stop.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#51484d"
+  }
+ },
+ "hero-eyebrow": {
+  "text": "Made for the in-between",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f294e"
+  }
+ },
+ "hero-float-card": {
+  "colors": {
+   "E": "#f6f4ef"
+  }
+ },
+ "hero-float-label": {
+  "text": "THE FORMA",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f294e"
+  }
+ },
+ "hero-float-value": {
+  "text": "Sculpt, without squeeze.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#351329"
+  }
+ },
+ "hero-image-main": {},
+ "hero-image-side": {},
+ "hero-primary-cta": {
+  "text": "Shop leggings",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#351329",
+   "F": "#ffffff"
+  }
+ },
+ "hero-secondary-cta": {
+  "text": "Explore the fit",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#eadfe1",
+   "F": "#351329"
+  }
+ },
+ "hero-title": {
+  "text": "Move in Your Element",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#351329"
+  }
+ },
+ "nav-about": {
+  "text": "About",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#232427"
+  }
+ },
+ "nav-collections": {
+  "text": "Collections",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#232427"
+  }
+ },
+ "nav-journal": {
+  "text": "Journal",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#232427"
+  }
+ },
+ "nav-shop": {
+  "text": "Shop",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#232427"
+  }
+ },
+ "product-image-1": {},
+ "product-image-2": {},
+ "product-image-3": {},
+ "product-image-4": {},
+ "product-name-1": {
+  "text": "Forma Legging",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#232427"
+  }
+ },
+ "product-name-2": {
+  "text": "Arc Legging",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#232427"
+  }
+ },
+ "product-name-3": {
+  "text": "Ease Legging",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#232427"
+  }
+ },
+ "product-name-4": {
+  "text": "Core Legging",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#232427"
+  }
+ },
+ "product-price-1": {
+  "text": "$88",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f294e"
+  }
+ },
+ "product-price-2": {
+  "text": "$92",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f294e"
+  }
+ },
+ "product-price-3": {
+  "text": "$84",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f294e"
+  }
+ },
+ "product-price-4": {
+  "text": "$78",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f294e"
+  }
+ },
+ "review-1": {
+  "text": "“The waistband stays exactly where it should, even through a full reformer class.”",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#232427"
+  }
+ },
+ "review-1-name": {
+  "text": "Maya R. — verified buyer",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f294e"
+  }
+ },
+ "review-2": {
+  "text": "“It is the rare legging that feels polished enough for errands and strong enough for lifting.”",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#232427"
+  }
+ },
+ "review-2-name": {
+  "text": "Talia K. — verified buyer",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f294e"
+  }
+ },
+ "review-3": {
+  "text": "“Soft, sculpting and genuinely opaque. I ordered a second colour the same week.”",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#232427"
+  }
+ },
+ "review-3-name": {
+  "text": "Priya S. — verified buyer",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f294e"
+  }
+ },
+ "reviews-kicker": {
+  "text": "Worn, loved, repeated",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f294e"
+  }
+ },
+ "reviews-title": {
+  "text": "What the community says",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#351329"
+  }
+ },
+ "signup-button": {
+  "text": "Join the list",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#351329",
+   "F": "#ffffff"
+  }
+ },
+ "signup-copy": {
+  "text": "New colour stories, limited edits, and a little movement inspiration — delivered with intention.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#62585d"
+  }
+ },
+ "signup-kicker": {
+  "text": "The LUNA list",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f294e"
+  }
+ },
+ "signup-title": {
+  "text": "Get first access to new drops",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#351329"
+  }
+ },
+ "size-copy": {
+  "text": "Our leggings are designed to feel sculpted, never restrictive. Use your waist and hip measurements to find your closest fit.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ece3e8"
+  }
+ },
+ "size-guide-button": {
+  "text": "Open detailed fit guide",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#b8c8ad",
+   "F": "#22331d"
+  }
+ },
+ "size-kicker": {
+  "text": "Size & fit",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#cfdcc7"
+  }
+ },
+ "size-title": {
+  "text": "Made to fit real movement",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "social-image-1": {},
+ "social-image-2": {},
+ "social-image-3": {},
+ "social-image-4": {},
+ "spotlight-copy": {
+  "text": "A high-rise silhouette with a clean, stay-put finish. Built to sculpt gently and move freely.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#ece3e8"
+  }
+ },
+ "spotlight-cta": {
+  "text": "View signature fit",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "E": "#b8c8ad",
+   "F": "#22331d"
+  }
+ },
+ "spotlight-image": {},
+ "spotlight-kicker": {
+  "text": "Signature construction",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#cfdcc7"
+  }
+ },
+ "spotlight-section": {
+  "colors": {
+   "E": "#351329",
+   "F": "#ffffff"
+  }
+ },
+ "spotlight-title": {
+  "text": "The Signature Forma",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#ffffff"
+  }
+ },
+ "tech-1-copy": {
+  "text": "Dense enough for confidence, light enough to forget you're wearing it.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#62585d"
+  }
+ },
+ "tech-1-title": {
+  "text": "Squat-proof",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#232427"
+  }
+ },
+ "tech-2-copy": {
+  "text": "Responsive recovery that follows your full range of motion.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#62585d"
+  }
+ },
+ "tech-2-title": {
+  "text": "Four-way stretch",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#232427"
+  }
+ },
+ "tech-3-copy": {
+  "text": "Moisture-managing fibres keep your temperature comfortably balanced.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#62585d"
+  }
+ },
+ "tech-3-title": {
+  "text": "Breathable knit",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#232427"
+  }
+ },
+ "tech-4-copy": {
+  "text": "Built to bounce back, wash after wash and wear after wear.",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#62585d"
+  }
+ },
+ "tech-4-title": {
+  "text": "Durable recovery",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#232427"
+  }
+ },
+ "tech-kicker": {
+  "text": "Built into every layer",
+  "img": "YAD1aU3sLnI",
+  "colors": {
+   "F": "#5f294e"
+  }
+ },
+ "tech-title": {
+  "text": "Fabric that works quietly hard",
+  "img": "YAFdJhmxbVQ",
+  "colors": {
+   "F": "#351329"
+  }
+ }
+}

@@ -1,0 +1,161 @@
+{
+  "sections": {
+    "banner": {
+      "type": "collection-banner",
+      "settings": {}
+    },
+    "categories": {
+      "type": "category-bar",
+      "settings": {
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "link_1": {
+          "type": "link",
+          "settings": {
+            "label": "All leggings"
+          }
+        },
+        "link_2": {
+          "type": "link",
+          "settings": {
+            "label": "Everyday"
+          }
+        },
+        "link_3": {
+          "type": "link",
+          "settings": {
+            "label": "Training"
+          }
+        },
+        "link_4": {
+          "type": "link",
+          "settings": {
+            "label": "Studio"
+          }
+        },
+        "link_5": {
+          "type": "link",
+          "settings": {
+            "label": "Lounge"
+          }
+        },
+        "link_6": {
+          "type": "link",
+          "settings": {
+            "label": "New arrivals"
+          }
+        }
+      },
+      "block_order": [
+        "link_1",
+        "link_2",
+        "link_3",
+        "link_4",
+        "link_5",
+        "link_6"
+      ]
+    },
+    "grid": {
+      "type": "main-collection",
+      "settings": {
+        "filter_layout": "sidebar",
+        "columns": 4,
+        "columns_mobile": "2",
+        "card_style": "plain",
+        "image_ratio": "portrait",
+        "quick_add_position": "below",
+        "per_page": 12,
+        "load_more": true,
+        "show_density": false,
+        "open_filters": 4,
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "promo_1": {
+          "type": "promo",
+          "settings": {
+            "style": "split",
+            "position": 9,
+            "width": "full",
+            "kicker": "Studio to street",
+            "heading": "One legging. Every plan.",
+            "text": "<p>Sculpting support that softens into your day — from the first stretch to the last stop.</p>",
+            "link_label": "Shop the edit",
+            "link": "/collections/all?sort_by=created-descending",
+            "color_scheme": "scheme-5"
+          }
+        }
+      },
+      "block_order": [
+        "promo_1"
+      ]
+    },
+    "fits": {
+      "type": "fit-compare",
+      "settings": {},
+      "blocks": {
+        "fit_1": {
+          "type": "fit",
+          "settings": {
+            "title": "Everyday",
+            "specs": "Compression: Light\nRise: High\nLength: 25\"\nBest for: Everyday movement",
+            "link_label": "Shop Everyday"
+          }
+        },
+        "fit_2": {
+          "type": "fit",
+          "settings": {
+            "title": "Training",
+            "specs": "Compression: High\nRise: High\nLength: 25\"\nBest for: Strength & cardio",
+            "link_label": "Shop Training"
+          }
+        },
+        "fit_3": {
+          "type": "fit",
+          "settings": {
+            "title": "Studio",
+            "specs": "Compression: Medium\nRise: Mid\nLength: 24\"\nBest for: Yoga & reformer",
+            "link_label": "Shop Studio"
+          }
+        }
+      },
+      "block_order": [
+        "fit_1",
+        "fit_2",
+        "fit_3"
+      ]
+    },
+    "recent": {
+      "type": "recently-viewed",
+      "settings": {
+        "kicker": "Complete the rotation",
+        "heading": "Recently viewed",
+        "link_label": "",
+        "color_scheme": "scheme-3"
+      }
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "layout": "split",
+        "field_style": "box",
+        "kicker": "From the studio first",
+        "heading": "Get first access to new drops",
+        "text": "<p>New colors, considered sets and limited releases — delivered softly to your inbox.</p>",
+        "placeholder": "Email address",
+        "button_label": "Join the list",
+        "consent": "",
+        "color_scheme": "scheme-5"
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "categories",
+    "grid",
+    "fits",
+    "recent",
+    "newsletter"
+  ]
+}
