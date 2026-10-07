@@ -169,7 +169,7 @@
           "type": "column",
           "settings": {
             "title": "Sculpting waistband",
-            "text": "A doubled-over, no-dig band smooths and stays exactly where you put it.",
+            "text": "<p>A doubled-over, no-dig band smooths and stays exactly where you put it.</p>",
             "link_label": ""
           }
         },
@@ -177,7 +177,7 @@
           "type": "column",
           "settings": {
             "title": "Hidden waistband pocket",
-            "text": "A discreet interior pocket holds your key or card while you move freely.",
+            "text": "<p>A discreet interior pocket holds your key or card while you move freely.</p>",
             "link_label": ""
           }
         },
@@ -185,7 +185,7 @@
           "type": "column",
           "settings": {
             "title": "Ankle-length 7/8 cut",
-            "text": "The intentionally cropped length makes every stride feel streamlined.",
+            "text": "<p>The intentionally cropped length makes every stride feel streamlined.</p>",
             "link_label": ""
           }
         }

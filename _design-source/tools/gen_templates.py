@@ -119,9 +119,9 @@ write('templates/product.json', [
         "show_wishlist": False, "enable_zoom": True, "zoom_hint": "Tap to zoom", "stage_chip": "", "show_float": False}, blocks=main_blocks)),
     ("features", sec('multicolumn', 'Multicolumn', settings={"kicker": "Designed in motion", "heading": "Quiet details. Serious performance.", "text": "", "heading_align": "left",
         "link_label": "", "style": "image", "image_ratio": "landscape", "columns": 3, "align": "left", "mobile_swipe": True, "button_label": "", "color_scheme": "scheme-3"}, blocks=[
-        {"type": "column", "settings": {"title": "Sculpting waistband", "text": "A doubled-over, no-dig band smooths and stays exactly where you put it.", "link_label": ""}},
-        {"type": "column", "settings": {"title": "Hidden waistband pocket", "text": "A discreet interior pocket holds your key or card while you move freely.", "link_label": ""}},
-        {"type": "column", "settings": {"title": "Ankle-length 7/8 cut", "text": "The intentionally cropped length makes every stride feel streamlined.", "link_label": ""}}])),
+        {"type": "column", "settings": {"title": "Sculpting waistband", "text": "<p>A doubled-over, no-dig band smooths and stays exactly where you put it.</p>", "link_label": ""}},
+        {"type": "column", "settings": {"title": "Hidden waistband pocket", "text": "<p>A discreet interior pocket holds your key or card while you move freely.</p>", "link_label": ""}},
+        {"type": "column", "settings": {"title": "Ankle-length 7/8 cut", "text": "<p>The intentionally cropped length makes every stride feel streamlined.</p>", "link_label": ""}}])),
     ("fit_story", sec('fit-story')),
     ("reviews", sec('reviews', settings={"kicker": "Community notes", "heading": "Loved in every direction.", "write_label": "Write a review", "color_scheme": "scheme-3"})),
     ("complete", sec('frequently-bought', settings={"kicker": "Build your set", "heading": "Complete the look", "color_scheme": "scheme-1"})),
