@@ -374,10 +374,10 @@
     "qb_heading": "Buy more, save more",
     "qb_each": "{{ price }} each",
     "qb_save": "Save {{ amount }}",
-    "bundle_kicker": "Pairs well with",
+    "bundle_kicker": "Build your set",
     "bundle_this": "This item",
     "bundle_save": "Save {{ amount }}",
-    "bundle_total": "Total for the set",
+    "bundle_total": "Set total",
     "bundle_add": "Add the set to cart",
     "reviews_more": "More reviews",
     "reward_percent_html": "You're <strong>{{ amount }}</strong> away from {{ percent }}% off.",
@@ -387,7 +387,7 @@
     "reward_percent_short": "{{ percent }}% off",
     "reward_gift_short": "Free gift",
     "timer_default": "Your cart is reserved for {{ time }}",
-    "upsells_heading": "Complete the look",
+    "upsells_heading": "Complete your set",
     "payment_methods": "Payment methods we accept"
   }
 }
