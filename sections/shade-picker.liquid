@@ -52,40 +52,139 @@
 
 {% schema %}
 {
-  "name": "Shade picker",
+  "name": "t:sections.shade-picker.name",
   "class": "section-shade-picker",
   "max_blocks": 8,
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Colour story" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Grounded, not basic." },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>A small palette of endlessly wearable shades, designed to mix intuitively.</p>" },
-    { "type": "text", "id": "card_label", "label": "Card eyebrow", "default": "Featured shade" },
-    { "type": "text", "id": "link_label", "label": "Link label", "default": "Shop [shade]", "info": "[shade] is replaced by the shade name." },
-    { "type": "collection", "id": "collection", "label": "Collection to filter", "info": "Defaults to all products." },
-    { "type": "text", "id": "option_name", "label": "Colour option name", "default": "Color", "info": "As named on your products (e.g. Color or Colour)." },
-    { "type": "color_scheme", "id": "panel_scheme", "label": "Panel color scheme", "default": "scheme-4" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Section color scheme", "default": "scheme-1" }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.shade-picker.settings.kicker.label",
+      "default": "Colour story"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.shade-picker.settings.heading.label",
+      "default": "Grounded, not basic."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.shade-picker.settings.text.label",
+      "default": "<p>A small palette of endlessly wearable shades, designed to mix intuitively.</p>"
+    },
+    {
+      "type": "text",
+      "id": "card_label",
+      "label": "t:sections.shade-picker.settings.card_label.label",
+      "default": "Featured shade"
+    },
+    {
+      "type": "text",
+      "id": "link_label",
+      "label": "t:sections.shade-picker.settings.link_label.label",
+      "default": "Shop [shade]",
+      "info": "t:sections.shade-picker.settings.link_label.info"
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "t:sections.shade-picker.settings.collection.label",
+      "info": "t:sections.shade-picker.settings.collection.info"
+    },
+    {
+      "type": "text",
+      "id": "option_name",
+      "label": "t:sections.shade-picker.settings.option_name.label",
+      "default": "Color",
+      "info": "t:sections.shade-picker.settings.option_name.info"
+    },
+    {
+      "type": "color_scheme",
+      "id": "panel_scheme",
+      "label": "t:sections.shade-picker.settings.panel_scheme.label",
+      "default": "scheme-4"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.shade-picker.settings.color_scheme.label",
+      "default": "scheme-1"
+    }
   ],
   "blocks": [
     {
-      "type": "shade", "name": "Shade",
+      "type": "shade",
+      "name": "t:sections.shade-picker.blocks.shade.name",
       "settings": [
-        { "type": "text", "id": "name", "label": "Name", "default": "Deep Plum" },
-        { "type": "color", "id": "colour", "label": "Colour", "default": "#351329" },
-        { "type": "image_picker", "id": "image", "label": "Fabric photo (optional)" },
-        { "type": "text", "id": "text", "label": "Description", "default": "A saturated, grounding neutral designed to layer beautifully." },
-        { "type": "url", "id": "link", "label": "Custom link" }
+        {
+          "type": "text",
+          "id": "name",
+          "label": "t:sections.shade-picker.blocks.shade.settings.name.label",
+          "default": "Deep Plum"
+        },
+        {
+          "type": "color",
+          "id": "colour",
+          "label": "t:sections.shade-picker.blocks.shade.settings.colour.label",
+          "default": "#351329"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.shade-picker.blocks.shade.settings.image.label"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "t:sections.shade-picker.blocks.shade.settings.text.label",
+          "default": "A saturated, grounding neutral designed to layer beautifully."
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "t:sections.shade-picker.blocks.shade.settings.link.label"
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Shade picker",
+      "name": "t:sections.shade-picker.presets.presets__1.name",
       "blocks": [
-        { "type": "shade", "settings": { "name": "Deep Plum", "colour": "#351329", "text": "A saturated, grounding neutral designed to layer beautifully." } },
-        { "type": "shade", "settings": { "name": "Graphite", "colour": "#3c3d40", "text": "A soft charcoal that anchors every colour you pair with it." } },
-        { "type": "shade", "settings": { "name": "Soft Sage", "colour": "#b8c8ad", "text": "A calm, muted green for studio days and slow weekends." } },
-        { "type": "shade", "settings": { "name": "Cloud", "colour": "#f6f4ef", "text": "A warm off-white that keeps every look light and easy." } }
+        {
+          "type": "shade",
+          "settings": {
+            "name": "Deep Plum",
+            "colour": "#351329",
+            "text": "A saturated, grounding neutral designed to layer beautifully."
+          }
+        },
+        {
+          "type": "shade",
+          "settings": {
+            "name": "Graphite",
+            "colour": "#3c3d40",
+            "text": "A soft charcoal that anchors every colour you pair with it."
+          }
+        },
+        {
+          "type": "shade",
+          "settings": {
+            "name": "Soft Sage",
+            "colour": "#b8c8ad",
+            "text": "A calm, muted green for studio days and slow weekends."
+          }
+        },
+        {
+          "type": "shade",
+          "settings": {
+            "name": "Cloud",
+            "colour": "#f6f4ef",
+            "text": "A warm off-white that keeps every look light and easy."
+          }
+        }
       ]
     }
   ]

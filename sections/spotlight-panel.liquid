@@ -64,27 +64,115 @@
 
 {% schema %}
 {
-  "name": "Spotlight panel",
+  "name": "t:sections.spotlight-panel.name",
   "class": "section-spotlight-panel",
   "settings": [
-    { "type": "product", "id": "product", "label": "Product (optional)", "info": "Supplies the photo, the real sizes and the link." },
-    { "type": "image_picker", "id": "image", "label": "Image" },
-    { "type": "text", "id": "stat_value", "label": "Stat chip value", "default": "4-way" },
-    { "type": "text", "id": "stat_label", "label": "Stat chip label", "default": "stretch knit" },
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Signature construction" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "The Signature Forma" },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>A high-rise silhouette with a clean, stay-put finish. Built to sculpt gently and move freely.</p>" },
-    { "type": "text", "id": "point_1", "label": "Point 1", "default": "Second-skin sculpting waistband" },
-    { "type": "text", "id": "point_2", "label": "Point 2", "default": "Seamless front for confident movement" },
-    { "type": "text", "id": "point_3", "label": "Point 3", "default": "Brushed interior, smooth exterior" },
-    { "type": "checkbox", "id": "show_sizes", "label": "Show sizes", "default": true },
-    { "type": "text", "id": "sizes", "label": "Sizes when no product is chosen", "default": "XS, S, M, L, XL" },
-    { "type": "text", "id": "sizes_label", "label": "Sizes label (screen readers)", "default": "Available sizes" },
-    { "type": "text", "id": "button_label", "label": "Button label", "default": "View signature fit" },
-    { "type": "url", "id": "button_link", "label": "Button link", "info": "Defaults to the product." },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Panel color scheme", "default": "scheme-5" },
-    { "type": "color_scheme", "id": "section_scheme", "label": "Section background", "default": "scheme-1" }
+    {
+      "type": "product",
+      "id": "product",
+      "label": "t:sections.spotlight-panel.settings.product.label",
+      "info": "t:sections.spotlight-panel.settings.product.info"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.spotlight-panel.settings.image.label"
+    },
+    {
+      "type": "text",
+      "id": "stat_value",
+      "label": "t:sections.spotlight-panel.settings.stat_value.label",
+      "default": "4-way"
+    },
+    {
+      "type": "text",
+      "id": "stat_label",
+      "label": "t:sections.spotlight-panel.settings.stat_label.label",
+      "default": "stretch knit"
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.spotlight-panel.settings.kicker.label",
+      "default": "Signature construction"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.spotlight-panel.settings.heading.label",
+      "default": "The Signature Forma"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.spotlight-panel.settings.text.label",
+      "default": "<p>A high-rise silhouette with a clean, stay-put finish. Built to sculpt gently and move freely.</p>"
+    },
+    {
+      "type": "text",
+      "id": "point_1",
+      "label": "t:sections.spotlight-panel.settings.point_1.label",
+      "default": "Second-skin sculpting waistband"
+    },
+    {
+      "type": "text",
+      "id": "point_2",
+      "label": "t:sections.spotlight-panel.settings.point_2.label",
+      "default": "Seamless front for confident movement"
+    },
+    {
+      "type": "text",
+      "id": "point_3",
+      "label": "t:sections.spotlight-panel.settings.point_3.label",
+      "default": "Brushed interior, smooth exterior"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_sizes",
+      "label": "t:sections.spotlight-panel.settings.show_sizes.label",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "sizes",
+      "label": "t:sections.spotlight-panel.settings.sizes.label",
+      "default": "XS, S, M, L, XL"
+    },
+    {
+      "type": "text",
+      "id": "sizes_label",
+      "label": "t:sections.spotlight-panel.settings.sizes_label.label",
+      "default": "Available sizes"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "t:sections.spotlight-panel.settings.button_label.label",
+      "default": "View signature fit"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "t:sections.spotlight-panel.settings.button_link.label",
+      "info": "t:sections.spotlight-panel.settings.button_link.info"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.spotlight-panel.settings.color_scheme.label",
+      "default": "scheme-5"
+    },
+    {
+      "type": "color_scheme",
+      "id": "section_scheme",
+      "label": "t:sections.spotlight-panel.settings.section_scheme.label",
+      "default": "scheme-1"
+    }
   ],
-  "presets": [{ "name": "Spotlight panel" }]
+  "presets": [
+    {
+      "name": "t:sections.spotlight-panel.presets.presets__1.name"
+    }
+  ]
 }
 {% endschema %}

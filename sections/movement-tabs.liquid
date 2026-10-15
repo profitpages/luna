@@ -54,38 +54,125 @@
 
 {% schema %}
 {
-  "name": "Movement tabs",
+  "name": "t:sections.movement-tabs.name",
   "class": "section-movement-tabs",
   "max_blocks": 6,
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Find your flow" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Shop by movement" },
-    { "type": "richtext", "id": "text", "label": "Text (right)", "default": "<p>Considered support for every kind of day.</p>" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.movement-tabs.settings.kicker.label",
+      "default": "Find your flow"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.movement-tabs.settings.heading.label",
+      "default": "Shop by movement"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.movement-tabs.settings.text.label",
+      "default": "<p>Considered support for every kind of day.</p>"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.movement-tabs.settings.color_scheme.label",
+      "default": "scheme-1"
+    }
   ],
   "blocks": [
     {
-      "type": "tab", "name": "Tab",
+      "type": "tab",
+      "name": "t:sections.movement-tabs.blocks.tab.name",
       "settings": [
-        { "type": "text", "id": "tab", "label": "Tab label", "default": "Everyday" },
-        { "type": "collection", "id": "collection", "label": "Collection" },
-        { "type": "image_picker", "id": "image", "label": "Image", "info": "Defaults to the collection image." },
-        { "type": "text", "id": "label", "label": "Card eyebrow", "info": "Defaults to the tab label." },
-        { "type": "text", "id": "heading", "label": "Heading", "default": "Soft structure, all-day energy." },
-        { "type": "textarea", "id": "text", "label": "Text", "default": "Polished support for coffee runs, commutes, and everything that happens between." },
-        { "type": "text", "id": "link_label", "label": "Link label", "default": "Shop the edit" },
-        { "type": "url", "id": "link", "label": "Custom link" }
+        {
+          "type": "text",
+          "id": "tab",
+          "label": "t:sections.movement-tabs.blocks.tab.settings.tab.label",
+          "default": "Everyday"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "t:sections.movement-tabs.blocks.tab.settings.collection.label"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.movement-tabs.blocks.tab.settings.image.label",
+          "info": "t:sections.movement-tabs.blocks.tab.settings.image.info"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "t:sections.movement-tabs.blocks.tab.settings.label.label",
+          "info": "t:sections.movement-tabs.blocks.tab.settings.label.info"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "t:sections.movement-tabs.blocks.tab.settings.heading.label",
+          "default": "Soft structure, all-day energy."
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "t:sections.movement-tabs.blocks.tab.settings.text.label",
+          "default": "Polished support for coffee runs, commutes, and everything that happens between."
+        },
+        {
+          "type": "text",
+          "id": "link_label",
+          "label": "t:sections.movement-tabs.blocks.tab.settings.link_label.label",
+          "default": "Shop the edit"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "t:sections.movement-tabs.blocks.tab.settings.link.label"
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Movement tabs",
+      "name": "t:sections.movement-tabs.presets.presets__1.name",
       "blocks": [
-        { "type": "tab", "settings": { "tab": "Everyday", "heading": "Soft structure, all-day energy.", "text": "Polished support for coffee runs, commutes, and everything that happens between." } },
-        { "type": "tab", "settings": { "tab": "Training", "heading": "Sculpted for your strongest sets.", "text": "Stay secure through squats, sprints, and every high-energy repeat." } },
-        { "type": "tab", "settings": { "tab": "Studio", "heading": "Flow through every breath.", "text": "Feather-soft stretch that moves with your practice, never against it." } },
-        { "type": "tab", "settings": { "tab": "Lounge", "heading": "Ease into your off-duty hours.", "text": "A buttery, low-pressure fit made for long slow mornings." } }
+        {
+          "type": "tab",
+          "settings": {
+            "tab": "Everyday",
+            "heading": "Soft structure, all-day energy.",
+            "text": "Polished support for coffee runs, commutes, and everything that happens between."
+          }
+        },
+        {
+          "type": "tab",
+          "settings": {
+            "tab": "Training",
+            "heading": "Sculpted for your strongest sets.",
+            "text": "Stay secure through squats, sprints, and every high-energy repeat."
+          }
+        },
+        {
+          "type": "tab",
+          "settings": {
+            "tab": "Studio",
+            "heading": "Flow through every breath.",
+            "text": "Feather-soft stretch that moves with your practice, never against it."
+          }
+        },
+        {
+          "type": "tab",
+          "settings": {
+            "tab": "Lounge",
+            "heading": "Ease into your off-duty hours.",
+            "text": "A buttery, low-pressure fit made for long slow mornings."
+          }
+        }
       ]
     }
   ]

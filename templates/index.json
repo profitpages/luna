@@ -111,7 +111,7 @@
         "columns": 4,
         "layout": "grid",
         "card_style": "plain",
-        "image_ratio": "portrait",
+        "image_ratio": "adapt",
         "card_button": "solid",
         "quick_add_position": "below",
         "show_rating": true,

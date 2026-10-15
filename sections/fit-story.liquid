@@ -42,22 +42,87 @@
 
 {% schema %}
 {
-  "name": "Fit story",
+  "name": "t:sections.fit-story.name",
   "class": "section-fit-story",
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Made to move" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "A held-in feeling, never held back." },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Flexible recovery with a breathable, lived-in finish — performance fabric that knows how to soften into your day.</p>" },
-    { "type": "text", "id": "point_1", "label": "Point 1", "default": "No sheer moments, even through deep squats" },
-    { "type": "text", "id": "point_2", "label": "Point 2", "default": "Seam placement that follows your natural lines" },
-    { "type": "text", "id": "point_3", "label": "Point 3", "default": "Lightweight enough for all-day layering" },
-    { "type": "text", "id": "note", "label": "Model note", "default": "Model is 5'9\" and wears size S", "info": "A product metafield custom.model_info replaces this." },
-    { "type": "image_picker", "id": "image", "label": "Image", "info": "On product pages, defaults to the product's second image." },
-    { "type": "text", "id": "label", "label": "Label chip", "default": "See it in motion ↗" },
-    { "type": "url", "id": "label_link", "label": "Label link", "info": "e.g. a video or a reel." },
-    { "type": "color", "id": "slab_color", "label": "Offset slab color", "default": "#b8c8ad" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.fit-story.settings.kicker.label",
+      "default": "Made to move"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.fit-story.settings.heading.label",
+      "default": "A held-in feeling, never held back."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.fit-story.settings.text.label",
+      "default": "<p>Flexible recovery with a breathable, lived-in finish — performance fabric that knows how to soften into your day.</p>"
+    },
+    {
+      "type": "text",
+      "id": "point_1",
+      "label": "t:sections.fit-story.settings.point_1.label",
+      "default": "No sheer moments, even through deep squats"
+    },
+    {
+      "type": "text",
+      "id": "point_2",
+      "label": "t:sections.fit-story.settings.point_2.label",
+      "default": "Seam placement that follows your natural lines"
+    },
+    {
+      "type": "text",
+      "id": "point_3",
+      "label": "t:sections.fit-story.settings.point_3.label",
+      "default": "Lightweight enough for all-day layering"
+    },
+    {
+      "type": "text",
+      "id": "note",
+      "label": "t:sections.fit-story.settings.note.label",
+      "default": "Model is 5'9\" and wears size S",
+      "info": "t:sections.fit-story.settings.note.info"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.fit-story.settings.image.label",
+      "info": "t:sections.fit-story.settings.image.info"
+    },
+    {
+      "type": "text",
+      "id": "label",
+      "label": "t:sections.fit-story.settings.label.label",
+      "default": "See it in motion ↗"
+    },
+    {
+      "type": "url",
+      "id": "label_link",
+      "label": "t:sections.fit-story.settings.label_link.label",
+      "info": "t:sections.fit-story.settings.label_link.info"
+    },
+    {
+      "type": "color",
+      "id": "slab_color",
+      "label": "t:sections.fit-story.settings.slab_color.label",
+      "default": "#b8c8ad"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.fit-story.settings.color_scheme.label",
+      "default": "scheme-1"
+    }
   ],
-  "presets": [{ "name": "Fit story" }]
+  "presets": [
+    {
+      "name": "t:sections.fit-story.presets.presets__1.name"
+    }
+  ]
 }
 {% endschema %}

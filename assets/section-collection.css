@@ -169,7 +169,7 @@
 .coll__bar { gap: 0; margin-bottom: 0; padding-bottom: 0; }
 .coll__tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; padding: 20px 0; border: 0; }
 .coll__bar-count { margin: 0; font-size: .82rem; font-weight: 400; letter-spacing: 0; text-transform: none; color: #625e63; }
-.coll__actions { display: flex; align-items: center; gap: 10px; }
+.coll__actions { display: flex; flex-wrap: wrap; min-width: 0; max-width: 100%; align-items: center; gap: 10px; }
 .coll__sort-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .coll__sort-select { width: auto; min-height: 40px; padding: 10px 36px 10px 12px; border: 1px solid var(--border); border-radius: 10px; background-color: #fff; font-size: .82rem; }
 .coll__filter-btn { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; background: #fff; color: var(--text); font-size: .82rem; font-weight: 700; letter-spacing: 0; text-transform: none; }
@@ -218,13 +218,13 @@
   .coll--sidebar .filters { position: static; }
 }
 @media (max-width: 749px) {
-  .coll__tools { align-items: flex-start; }
+  .coll__tools { flex-direction: column; flex-wrap: nowrap; align-items: stretch; }
   .coll .product-grid { column-gap: 11px; row-gap: 18px; }
 }
 @media (max-width: 400px) {
-  .coll__tools { flex-wrap: wrap; gap: 10px; }
-  .coll__actions { flex: 1 1 100%; justify-content: space-between; }
-  .coll__sort-select { max-width: 170px; }
+  .coll__tools { gap: 10px; }
+  .coll__actions { flex: none; justify-content: space-between; }
+  .coll__sort-select { max-width: min(170px, 100%); }
 }
 
 /* Luna: full-width plum gradient feature tile in the grid (Canva "feature banner") — copy left, tilted arch photo right */

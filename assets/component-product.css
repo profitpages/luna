@@ -332,3 +332,6 @@ media-gallery { grid-template-columns: 86px minmax(0, 1fr); grid-template-areas:
   .buy__row .qty { flex: 1 1 auto; }
   .buy .buy__add { flex: 1 0 100%; order: 3; }
 }
+
+/* Unknown colour names: a neutral grey under the named colour (an invalid name leaves just the grey) */
+.variants__pill--swatch .swatch--colour { background-color: color-mix(in srgb, var(--text) 12%, var(--bg)); background-image: linear-gradient(var(--swatch), var(--swatch)); }

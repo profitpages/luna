@@ -35,28 +35,83 @@
 
 {% schema %}
 {
-  "name": "Community wall",
+  "name": "t:sections.community-wall.name",
   "class": "section-community-wall",
   "max_blocks": 8,
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "@lunaflex" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "In your element" },
-    { "type": "text", "id": "button_label", "label": "Button label", "default": "Follow the movement" },
-    { "type": "url", "id": "button_link", "label": "Button link", "info": "Defaults to your Instagram link in theme settings." },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-3" }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.community-wall.settings.kicker.label",
+      "default": "@lunaflex"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.community-wall.settings.heading.label",
+      "default": "In your element"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "t:sections.community-wall.settings.button_label.label",
+      "default": "Follow the movement"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "t:sections.community-wall.settings.button_link.label",
+      "info": "t:sections.community-wall.settings.button_link.info"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.community-wall.settings.color_scheme.label",
+      "default": "scheme-3"
+    }
   ],
   "blocks": [
     {
-      "type": "photo", "name": "Photo",
+      "type": "photo",
+      "name": "t:sections.community-wall.blocks.photo.name",
       "settings": [
-        { "type": "image_picker", "id": "image", "label": "Image" },
-        { "type": "text", "id": "handle", "label": "Handle chip", "info": "e.g. @maya.moves" },
-        { "type": "url", "id": "link", "label": "Link to post" }
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.community-wall.blocks.photo.settings.image.label"
+        },
+        {
+          "type": "text",
+          "id": "handle",
+          "label": "t:sections.community-wall.blocks.photo.settings.handle.label",
+          "info": "t:sections.community-wall.blocks.photo.settings.handle.info"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "t:sections.community-wall.blocks.photo.settings.link.label"
+        }
       ]
     }
   ],
   "presets": [
-    { "name": "Community wall", "blocks": [ { "type": "photo" }, { "type": "photo" }, { "type": "photo" }, { "type": "photo" } ] }
+    {
+      "name": "t:sections.community-wall.presets.presets__1.name",
+      "blocks": [
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        },
+        {
+          "type": "photo"
+        }
+      ]
+    }
   ]
 }
 {% endschema %}

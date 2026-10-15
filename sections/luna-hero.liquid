@@ -71,33 +71,147 @@
 
 {% schema %}
 {
-  "name": "Luna hero",
+  "name": "t:sections.luna-hero.name",
   "class": "section-luna-hero",
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Made for the in-between" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Move in Your Element" },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Sculpting, breathable leggings made for everyday movement — from your first stretch to your last stop.</p>" },
-    { "type": "text", "id": "button_label", "label": "Button label", "default": "Shop leggings" },
-    { "type": "url", "id": "button_link", "label": "Button link" },
-    { "type": "text", "id": "button2_label", "label": "Second button label", "default": "Explore the fit" },
-    { "type": "url", "id": "button2_link", "label": "Second button link" },
-    { "type": "text", "id": "note", "label": "Line under the buttons", "default": "Designed to move with every version of you." },
-    { "type": "color", "id": "dot_1", "label": "Dot 1", "default": "#351329" },
-    { "type": "color", "id": "dot_2", "label": "Dot 2", "default": "#b8c8ad" },
-    { "type": "color", "id": "dot_3", "label": "Dot 3", "default": "#55565a" },
-    { "type": "header", "content": "Photo stack" },
-    { "type": "image_picker", "id": "image", "label": "Main image" },
-    { "type": "checkbox", "id": "show_side", "label": "Show side photo", "default": true },
-    { "type": "image_picker", "id": "side_image", "label": "Side image" },
-    { "type": "text", "id": "card_label", "label": "Floating card label", "default": "The Forma" },
-    { "type": "text", "id": "card_value", "label": "Floating card text", "default": "Sculpt, without squeeze." },
-    { "type": "text", "id": "chip", "label": "Chip", "default": "New season" },
-    { "type": "checkbox", "id": "float", "label": "Gentle float animation", "default": true, "info": "Always still for visitors who turn on reduced motion." },
-    { "type": "color", "id": "slab_color", "label": "Slab color", "default": "#351329" },
-    { "type": "color", "id": "orb_a", "label": "Orb (left)", "default": "#b8c8ad" },
-    { "type": "color", "id": "orb_b", "label": "Orb (right)", "default": "#d4bacb" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-4" }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.luna-hero.settings.kicker.label",
+      "default": "Made for the in-between"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.luna-hero.settings.heading.label",
+      "default": "Move in Your Element"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.luna-hero.settings.text.label",
+      "default": "<p>Sculpting, breathable leggings made for everyday movement — from your first stretch to your last stop.</p>"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "t:sections.luna-hero.settings.button_label.label",
+      "default": "Shop leggings"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "t:sections.luna-hero.settings.button_link.label"
+    },
+    {
+      "type": "text",
+      "id": "button2_label",
+      "label": "t:sections.luna-hero.settings.button2_label.label",
+      "default": "Explore the fit"
+    },
+    {
+      "type": "url",
+      "id": "button2_link",
+      "label": "t:sections.luna-hero.settings.button2_link.label"
+    },
+    {
+      "type": "text",
+      "id": "note",
+      "label": "t:sections.luna-hero.settings.note.label",
+      "default": "Designed to move with every version of you."
+    },
+    {
+      "type": "color",
+      "id": "dot_1",
+      "label": "t:sections.luna-hero.settings.dot_1.label",
+      "default": "#351329"
+    },
+    {
+      "type": "color",
+      "id": "dot_2",
+      "label": "t:sections.luna-hero.settings.dot_2.label",
+      "default": "#b8c8ad"
+    },
+    {
+      "type": "color",
+      "id": "dot_3",
+      "label": "t:sections.luna-hero.settings.dot_3.label",
+      "default": "#55565a"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.luna-hero.settings.header__12.content"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.luna-hero.settings.image.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_side",
+      "label": "t:sections.luna-hero.settings.show_side.label",
+      "default": true
+    },
+    {
+      "type": "image_picker",
+      "id": "side_image",
+      "label": "t:sections.luna-hero.settings.side_image.label"
+    },
+    {
+      "type": "text",
+      "id": "card_label",
+      "label": "t:sections.luna-hero.settings.card_label.label",
+      "default": "The Forma"
+    },
+    {
+      "type": "text",
+      "id": "card_value",
+      "label": "t:sections.luna-hero.settings.card_value.label",
+      "default": "Sculpt, without squeeze."
+    },
+    {
+      "type": "text",
+      "id": "chip",
+      "label": "t:sections.luna-hero.settings.chip.label",
+      "default": "New season"
+    },
+    {
+      "type": "checkbox",
+      "id": "float",
+      "label": "t:sections.luna-hero.settings.float.label",
+      "default": true,
+      "info": "t:sections.luna-hero.settings.float.info"
+    },
+    {
+      "type": "color",
+      "id": "slab_color",
+      "label": "t:sections.luna-hero.settings.slab_color.label",
+      "default": "#351329"
+    },
+    {
+      "type": "color",
+      "id": "orb_a",
+      "label": "t:sections.luna-hero.settings.orb_a.label",
+      "default": "#b8c8ad"
+    },
+    {
+      "type": "color",
+      "id": "orb_b",
+      "label": "t:sections.luna-hero.settings.orb_b.label",
+      "default": "#d4bacb"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.luna-hero.settings.color_scheme.label",
+      "default": "scheme-4"
+    }
   ],
-  "presets": [{ "name": "Luna hero" }]
+  "presets": [
+    {
+      "name": "t:sections.luna-hero.presets.presets__1.name"
+    }
+  ]
 }
 {% endschema %}

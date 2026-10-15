@@ -44,37 +44,119 @@
 
 {% schema %}
 {
-  "name": "Image accordion",
+  "name": "t:sections.image-accordion.name",
   "class": "section-image-accordion",
   "max_blocks": 6,
   "settings": [
-    { "type": "text", "id": "kicker", "label": "Eyebrow", "default": "Every move" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Find your movement" },
-    { "type": "richtext", "id": "text", "label": "Text" },
-    { "type": "range", "id": "height", "label": "Panel height", "min": 360, "max": 680, "step": 20, "unit": "px", "default": 520 },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" }
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.image-accordion.settings.kicker.label",
+      "default": "Every move"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.image-accordion.settings.heading.label",
+      "default": "Find your movement"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.image-accordion.settings.text.label"
+    },
+    {
+      "type": "range",
+      "id": "height",
+      "label": "t:sections.image-accordion.settings.height.label",
+      "min": 360,
+      "max": 680,
+      "step": 20,
+      "unit": "px",
+      "default": 520
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.image-accordion.settings.color_scheme.label",
+      "default": "scheme-1"
+    }
   ],
   "blocks": [
     {
-      "type": "panel", "name": "Panel",
+      "type": "panel",
+      "name": "t:sections.image-accordion.blocks.panel.name",
       "settings": [
-        { "type": "image_picker", "id": "image", "label": "Image", "info": "Defaults to the collection image." },
-        { "type": "collection", "id": "collection", "label": "Collection" },
-        { "type": "text", "id": "title", "label": "Title", "default": "Leggings", "info": "Defaults to the collection title." },
-        { "type": "text", "id": "text", "label": "Text", "default": "Sculpting support for every session." },
-        { "type": "text", "id": "link_label", "label": "Link label", "default": "Shop now" },
-        { "type": "url", "id": "link", "label": "Custom link" }
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.image-accordion.blocks.panel.settings.image.label",
+          "info": "t:sections.image-accordion.blocks.panel.settings.image.info"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "t:sections.image-accordion.blocks.panel.settings.collection.label"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "t:sections.image-accordion.blocks.panel.settings.title.label",
+          "default": "Leggings",
+          "info": "t:sections.image-accordion.blocks.panel.settings.title.info"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "t:sections.image-accordion.blocks.panel.settings.text.label",
+          "default": "Sculpting support for every session."
+        },
+        {
+          "type": "text",
+          "id": "link_label",
+          "label": "t:sections.image-accordion.blocks.panel.settings.link_label.label",
+          "default": "Shop now"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "t:sections.image-accordion.blocks.panel.settings.link.label"
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Image accordion",
+      "name": "t:sections.image-accordion.presets.presets__1.name",
       "blocks": [
-        { "type": "panel", "settings": { "title": "Leggings", "text": "Sculpting support for every session." } },
-        { "type": "panel", "settings": { "title": "Sports bras", "text": "Hold that moves with you, never against you." } },
-        { "type": "panel", "settings": { "title": "Layers", "text": "Hoodies and wraps for the walk home." } },
-        { "type": "panel", "settings": { "title": "Accessories", "text": "Bags, socks and the little extras." } }
+        {
+          "type": "panel",
+          "settings": {
+            "title": "Leggings",
+            "text": "Sculpting support for every session."
+          }
+        },
+        {
+          "type": "panel",
+          "settings": {
+            "title": "Sports bras",
+            "text": "Hold that moves with you, never against you."
+          }
+        },
+        {
+          "type": "panel",
+          "settings": {
+            "title": "Layers",
+            "text": "Hoodies and wraps for the walk home."
+          }
+        },
+        {
+          "type": "panel",
+          "settings": {
+            "title": "Accessories",
+            "text": "Bags, socks and the little extras."
+          }
+        }
       ]
     }
   ]

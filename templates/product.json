@@ -241,7 +241,7 @@
         "columns": 3,
         "layout": "carousel",
         "card_style": "boxed",
-        "image_ratio": "portrait",
+        "image_ratio": "adapt",
         "card_button": "solid",
         "show_quick_add": true,
         "color_scheme": "scheme-3"
